@@ -1,0 +1,11 @@
+
+*Root node: HLMain/ => generated as HLMain
+
+	scade.code.suite.sctoc.get_operator_sample_time() => {SampleTime: period = 0.0, offset=0.0, periodic=True}
+	scade.code.suite.sctoc.get_compiler_object_directory() => 'win64'
+	scade.code.suite.sctoc.get_list_of_external_files('CS') => []
+	scade.code.suite.sctoc.get_list_of_external_files('AdaS', 'Obj', 'Macro', 'Type') => []
+	scade.code.suite.sctoc.get_list_of_project_files() => ['C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/EV3.xscade', 'C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/HL.xscade', 'C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/libev3.etp', 'C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Controller1.xscade', 'C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/HLMain.xscade', 'C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Operator3.xscade', 'C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/TS_Diagnostic.etp', 'C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Testev3.xscade']
+	scade.code.suite.sctoc.get_relative_path("c:/temp/blah/blah.blah", "c:/temp") => blah\blah.blah
+
+*Scade packages are:

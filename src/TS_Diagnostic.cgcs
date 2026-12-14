@@ -1,0 +1,25 @@
+[scade_version: 2025 R2]
+[scade_project: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/TS_Diagnostic.etp]
+[Code Generator]
+6ceec3b9ee8de9e4779721adc952aeb9 C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/EV3.xscade
+828ad1a11c0612a5f15539461cb61214 C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/HL.xscade
+e99c67b46f75c1c521919aa467fbd6b0 C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Controller1.xscade
+a7de684f820bc129b3fceca574e4089a C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/HLMain.xscade
+bd713396346cab01a97e5581c327b714 C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Operator3.xscade
+222074fad144fb71f5a60903a4d4ba1d C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Testev3.xscade
+087965091712fcb98fc21b1692e48eca C:/Users/tsafa/eclipse-workspace/GOR/src/HLMain.c
+3fe74141035922308a188144c25b7e93 C:/Users/tsafa/eclipse-workspace/GOR/src/HLMain.h
+7be8ce51d7b13275b7a65c4423157927 C:/Users/tsafa/eclipse-workspace/GOR/src/cmd_cg.log
+ccaf75d1a373159159c064c8a1bf1488 C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
+6150564e617f14283ea70ee4c5b00061 C:/Users/tsafa/eclipse-workspace/GOR/src/kcg_consts.c
+66a37097460e339985f65881859c958d C:/Users/tsafa/eclipse-workspace/GOR/src/kcg_consts.h
+ef50c0b74713628aff03a5ce6abcd861 C:/Users/tsafa/eclipse-workspace/GOR/src/kcg_files.txt
+3ca003983f79889e294b73f303da64ab C:/Users/tsafa/eclipse-workspace/GOR/src/kcg_imported_functions.h
+c570e85441febaa6f6d5e23e14e58b55 C:/Users/tsafa/eclipse-workspace/GOR/src/kcg_imported_types.h
+d19180f63be4484e06fa2296d0e9ffc6 C:/Users/tsafa/eclipse-workspace/GOR/src/kcg_metrics.txt
+386ac79d57a1cfb9017901c522ac36af C:/Users/tsafa/eclipse-workspace/GOR/src/kcg_sensors.h
+1bf56c2110081f349950c7372399e9e4 C:/Users/tsafa/eclipse-workspace/GOR/src/kcg_types.c
+23cd477b92db019a1630821b19d4f44e C:/Users/tsafa/eclipse-workspace/GOR/src/kcg_types.h
+6d427aba5ef6b841816c9fb5ea6611a8 C:/Users/tsafa/eclipse-workspace/GOR/src/kcg_xml_filter_out.scade
+ccbd006b0ede32b5806b5519dc3a21cb C:/Users/tsafa/eclipse-workspace/GOR/src/mapping.xml
+e23907115fc212ba1319b5fd9b23f340 C:/Users/tsafa/eclipse-workspace/GOR/src/user_macros.h

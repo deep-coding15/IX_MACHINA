@@ -1,0 +1,745 @@
+/* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
+** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
+** Generation date: 2026-12-10T16:05:22
+*************************************************************$ */
+
+/* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Operator3.xscade */
+function Drive(i_ts : bool; i_ss : int32)
+  returns (
+    o_ports_fw : int32;
+    o_speed_fw : uint8;
+    o_ports_rev : int32;
+    o_speed_rev : uint8;
+    o_ports_off : int32)
+let
+  activate IfBlock1 if i_ts #17 and i_ss #22 < SONAR_DISTANCE_MED
+    then var
+      _L5 : uint8;
+      _L4 : int32;
+      _L6 : uint8;
+      _L7 : int32;
+      _L8 : int32;
+    let
+      o_ports_fw= _L4;
+      o_speed_fw= _L5;
+      _L4= ev3::Outputs::OUT_A;
+      _L5= ev3::Outputs::NO_SPEED;
+      o_ports_rev= _L7;
+      o_speed_rev= _L6;
+      _L6= ev3::Outputs::MAX_SPEED;
+      _L7= ev3::Outputs::OUT_BC;
+      _L8= ev3::Outputs::OUT_A;
+      o_ports_off= _L8;
+    tel
+    else if i_ts
+    then var
+      _L10 : uint8;
+      _L9 : int32;
+      _L14 : uint8;
+      _L13 : int32;
+      _L15 : int32;
+    let
+      _L9= ev3::Outputs::OUT_BC;
+      o_speed_fw= _L10;
+      _L10= ev3::Outputs::AVG_SPEED;
+      o_ports_fw= _L9;
+      _L13= ev3::Outputs::OUT_A;
+      _L14= ev3::Outputs::NO_SPEED;
+      o_speed_rev= _L14;
+      o_ports_rev= _L13;
+      o_ports_off= _L15;
+      _L15= ev3::Outputs::OUT_A;
+    tel
+    else var
+      _L2 : uint8;
+      _L1 : int32;
+      _L4 : int32;
+      _L3 : uint8;
+      _L5 : int32;
+    let
+      _L1= ev3::Outputs::OUT_BC;
+      _L2= ev3::Outputs::NO_SPEED;
+      o_ports_fw= _L1;
+      o_speed_fw= _L2;
+      _L3= ev3::Outputs::NO_SPEED;
+      o_speed_rev= _L3;
+      _L4= ev3::Outputs::OUT_A;
+      o_ports_rev= _L4;
+      o_ports_off= _L5;
+      _L5= ev3::Outputs::OUT_BC;
+    tel
+  returns ..;
+tel
+
+
+/* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Testev3.xscade */
+const SONAR_DISTANCE_MED_NXT : int32 = 1275;
+
+const SONAR_DISTANCE_MED : int32 = 10;
+
+
+/* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/HLMain.xscade */
+function HLMain() returns ()
+var
+  _L14 : uint8;
+  _L12 : int32;
+  _L19 : int32;
+  _L18 : int32;
+  _L17 : int32;
+  _L16 : int32;
+  _L32 : bool;
+  _L34 : uint8;
+  _L33 : int32;
+  _L35 : int32;
+let
+  _L12, _L14, _L33, _L34, _L35= #1 Controller(_L32, _L17);
+  _L16, _L17, _L18, _L19=
+    #1 HL::ReadSensors(HL::TOUCH_PRESS, HL::NXT_US_DIST_CM, HL::NO_SEN, HL::NO_SEN);
+  ()= #1 ev3::Outputs::OnFwdSync(_L12, _L14);
+  _= _L18;
+  _= _L19;
+  _L32= #1 HL::IntToBool(_L16);
+  ()= #1 ev3::Outputs::OnRevSync(_L33, _L34);
+  ()= #1 ev3::Outputs::Off(_L35);
+tel
+
+
+/* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Controller1.xscade */
+function Controller(i_ts : bool; i_ss : int32)
+  returns (
+    o_ports_fw : int32;
+    o_speed_fw : uint8;
+    o_ports_rev : int32;
+    o_speed_rev : uint8;
+    o_ports_off : int32)
+var
+  _L2 : uint8;
+  _L1 : int32;
+  _L3 : bool;
+  _L4 : int32;
+  _L7 : uint8;
+  _L8 : int32;
+  _L9 : int32;
+let
+  _L1, _L2, _L8, _L7, _L9= #1 Drive(_L3, _L4);
+  _L3= i_ts;
+  _L4= i_ss;
+  o_ports_fw= _L1;
+  o_speed_fw= _L2;
+  o_ports_rev= _L8;
+  o_speed_rev= _L7;
+  o_ports_off= _L9;
+tel
+
+
+/* xscade source: C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/HL.xscade */
+package HL
+  type ButtonKind = enum { LEFT, RIGHT, TOP, BOTTOM, CENTER, EXIT, ALL };
+
+  type
+    SensorMode = enum {
+      NO_SEN,
+      TOUCH_PRESS,
+      NXT_US_DIST_CM,
+      COL_REFLECT,
+      COL_AMBIENT,
+      COL_COLOR,
+      US_DIST_MM,
+      GYRO_ANG,
+      GYRO_RATE,
+      IR_PROX,
+      IR_SEEK,
+      IR_REMOTE,
+      NXT_IR_SEEKER,
+      NXT_TEMP_C,
+      NXT_TEMP_F
+    };
+
+  function ReadSensors(
+      Mode1 : SensorMode;
+      Mode2 : SensorMode;
+      Mode3 : SensorMode;
+      Mode4 : SensorMode)
+    returns (S1 : int32; S2 : int32; S3 : int32; S4 : int32)
+  var
+    _L8 : int32;
+    _L7 : int32;
+    _L6 : int32;
+    _L5 : int32;
+    _L10 : int32;
+  let
+    _L5= #1 ev3::Inputs::readSensor(_L10, ev3::Inputs::IN_4);
+    _L6= #2 ev3::Inputs::readSensor(_L10, ev3::Inputs::IN_2);
+    _L7= #3 ev3::Inputs::readSensor(_L10, ev3::Inputs::IN_1);
+    _L8= #4 ev3::Inputs::readSensor(_L10, ev3::Inputs::IN_3);
+    _L10=
+      #1 ev3::Inputs::setAllSensorMode(#2 SensorModeToInt32(Mode1), #3
+        SensorModeToInt32(Mode2), #4 SensorModeToInt32(Mode3), #5
+        SensorModeToInt32(Mode4));
+    S1= _L7;
+    S2= _L6;
+    S3= _L8;
+    S4= _L5;
+  tel
+
+  function ButtonIsDown(kind : ButtonKind) returns (isDown : bool)
+  var
+    _L3 : bool;
+  let
+    _L3= #1 ev3::ButtonLED::ButtonIsDown(#4 ButtonKindToUint8(kind));
+    isDown= _L3;
+  tel
+
+  function ButtonIsUp(kind : ButtonKind) returns (isUp : bool)
+  var
+    _L3 : bool;
+  let
+    _L3= #1 ev3::ButtonLED::ButtonIsUp(#3 ButtonKindToUint8(kind));
+    isUp= _L3;
+  tel
+
+  function private SensorModeToInt32(Mode : SensorMode) returns (out : int32)
+  var
+    _L3 : int32;
+    _L1 : int32;
+    _L4 : SensorMode;
+    _L5 : int32;
+    _L6 : int32;
+    _L7 : int32;
+    _L8 : int32;
+    _L9 : int32;
+    _L10 : int32;
+    _L11 : int32;
+    _L12 : int32;
+    _L13 : int32;
+    _L14 : int32;
+    _L15 : int32;
+    _L16 : int32;
+    _L17 : int32;
+    _L18 : int32;
+  let
+    _L1= ev3::Inputs::TOUCH_PRESS;
+    _L3=
+      (#1 case _L4 of
+      | TOUCH_PRESS: _L1
+      | NO_SEN: _L5
+      | COL_REFLECT: _L6
+      | COL_AMBIENT: _L12
+      | COL_COLOR: _L7
+      | US_DIST_MM: _L8
+      | GYRO_ANG: _L9
+      | GYRO_RATE: _L10
+      | IR_PROX: _L11
+      | IR_SEEK: _L13
+      | IR_REMOTE: _L17
+      | NXT_IR_SEEKER: _L16
+      | NXT_TEMP_C: _L15
+      | NXT_TEMP_F: _L14
+      | NXT_US_DIST_CM: _L18);
+    _L4= Mode;
+    out= _L3;
+    _L5= ev3::Inputs::NO_SEN;
+    _L6= ev3::Inputs::COL_REFLECT;
+    _L7= ev3::Inputs::COL_COLOR;
+    _L8= ev3::Inputs::US_DIST_MM;
+    _L9= ev3::Inputs::GYRO_ANG;
+    _L10= ev3::Inputs::GYRO_RATE;
+    _L11= ev3::Inputs::IR_PROX;
+    _L12= ev3::Inputs::COL_AMBIENT;
+    _L13= ev3::Inputs::IR_SEEK;
+    _L14= ev3::Inputs::NXT_TEMP_F;
+    _L15= ev3::Inputs::NXT_TEMP_C;
+    _L16= ev3::Inputs::NXT_IR_SEEKER;
+    _L17= ev3::Inputs::IR_REMOTE;
+    _L18= ev3::Inputs::NXT_US_DIST_CM;
+  tel
+
+  function private ButtonKindToUint8(Kind : ButtonKind) returns (out : uint8)
+  var
+    _L1 : uint8;
+    _L2 : ButtonKind;
+    _L3 : uint8;
+    _L4 : uint8;
+    _L5 : uint8;
+    _L6 : uint8;
+    _L7 : uint8;
+    _L8 : uint8;
+    _L9 : uint8;
+  let
+    _L1=
+      (#1 case _L2 of
+      | LEFT: _L3
+      | RIGHT: _L4
+      | TOP: _L5
+      | BOTTOM: _L6
+      | CENTER: _L7
+      | EXIT: _L8
+      | _: _L9);
+    _L2= Kind;
+    out= _L1;
+    _L3= ev3::ButtonLED::BTN_LEFT;
+    _L4= ev3::ButtonLED::BTN_RIGHT;
+    _L5= ev3::ButtonLED::BTN_UP;
+    _L6= ev3::ButtonLED::BTN_DOWN;
+    _L7= ev3::ButtonLED::BTN_CENTER;
+    _L8= ev3::ButtonLED::BTN_EXIT;
+    _L9= ev3::ButtonLED::BTN_ALL;
+  tel
+
+  function IntToBool(iN : 'T) returns (oUT : bool) where 'T integer
+  var
+    _L6 : 'T;
+    _L11 : bool;
+    _L10 : bool;
+    _L9 : bool;
+  let
+    _L6= iN;
+    _L9= true;
+    _L10= (#3 case _L6 of | 1: _L9 | _: _L11);
+    oUT= _L10;
+    _L11= false;
+  tel
+
+end;
+
+
+/* xscade source: C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/EV3.xscade */
+package ev3
+  package Break
+    const MS_1 : int32 = 1;
+
+    const MS_9 : int32 = 9;
+
+    const MS_8 : int32 = 8;
+
+    const MS_7 : int32 = 7;
+
+    const MS_6 : int32 = 6;
+
+    const MS_5 : int32 = 5;
+
+    const MS_4 : int32 = 4;
+
+    const MS_3 : int32 = 3;
+
+    const MS_2 : int32 = 2;
+
+    const MS_10 : int32 = 10;
+
+    const MS_20 : int32 = 20;
+
+    const MS_30 : int32 = 30;
+
+    const MS_40 : int32 = 40;
+
+    const MS_50 : int32 = 50;
+
+    const MS_60 : int32 = 60;
+
+    const MS_70 : int32 = 70;
+
+    const MS_80 : int32 = 80;
+
+    const MS_90 : int32 = 90;
+
+    const MS_100 : int32 = 100;
+
+    const MS_150 : int32 = 150;
+
+    const MS_200 : int32 = 200;
+
+    const SEC_9 : int32 = 9000;
+
+    const SEC_8 : int32 = 8000;
+
+    const SEC_7 : int32 = 7000;
+
+    const SEC_6 : int32 = 6000;
+
+    const SEC_5 : int32 = 5000;
+
+    const SEC_4 : int32 = 4000;
+
+    const SEC_3 : int32 = 3000;
+
+    const SEC_2 : int32 = 2000;
+
+    const SEC_1 : int32 = 1000;
+
+    const MS_900 : int32 = 900;
+
+    const MS_800 : int32 = 800;
+
+    const MS_700 : int32 = 0;
+
+    const MS_600 : int32 = 600;
+
+    const MS_500 : int32 = 500;
+
+    const MS_450 : int32 = 450;
+
+    const MS_400 : int32 = 400;
+
+    const MS_350 : int32 = 350;
+
+    const MS_300 : int32 = 300;
+
+    const MS_250 : int32 = 250;
+
+    const SEC_20 : int32 = 20000;
+
+    const SEC_15 : int32 = 15000;
+
+    const SEC_10 : int32 = 10000;
+
+    const MIN_1 : int32 = 6000;
+
+    const SEC_30 : int32 = 30000;
+
+    function imported Wait(zeit_ms : uint32) returns ();
+
+  end;
+
+  package Display
+    const N1 : int32 = 8;
+
+    function imported LcdClean() returns (o : bool);
+
+    function imported LcdPrintf(color : uint8; text : te_char8) returns ();
+
+  end;
+
+  package ButtonLED
+    const LED_BLACK : uint8 = 0;
+
+    const LED_RED_PULSE : uint8 = 8;
+
+    const LED_GREEN_PULSE : uint8 = 7;
+
+    const LED_ORANGE_FLASH : uint8 = 6;
+
+    const LED_RED_FLASH : uint8 = 5;
+
+    const LED_GREEN_FLASH : uint8 = 4;
+
+    const LED_ORANGE : uint8 = 3;
+
+    const LED_RED : uint8 = 2;
+
+    const LED_GREEN : uint8 = 1;
+
+    const LED_ORANGE_PULSE : uint8 = 9;
+
+    const BTN_EXIT : uint8 = 0x20;
+
+    const BTN_RIGHT : uint8 = 0x08;
+
+    const BTN_LEFT : uint8 = 0x10;
+
+    const BTN_CENTER : uint8 = 0x02;
+
+    const BTN_UP : uint8 = 0x01;
+
+    const BTN_DOWN : uint8 = 0x04;
+
+    const BTN_ALL : uint8 = 0x3f;
+
+    function imported ButtonWaitForPress(button : uint8) returns ();
+
+    function imported ButtonIsDown(button : uint8) returns (o : bool);
+
+    function imported ButtonWaitForPressAndRelease(button : uint8) returns ();
+
+    function imported ButtonWaitForAnyPress(time : uint64) returns (o : uint8);
+
+    function imported ButtonIsUp(button : uint8) returns (o : bool);
+
+    function imported SetLedPattern(pattern : uint8) returns ();
+
+    function imported SetLedWarning(value : bool) returns ();
+
+  end;
+
+  package Initialization
+    function imported InitEV3() returns ();
+
+    function imported FreeEV3() returns ();
+
+  end;
+
+  package Sounds
+    const TONE_C2 : uint16 = 65;
+
+    const TONE_CS2 : uint16 = 69;
+
+    const TONE_D2 : uint16 = 73;
+
+    const TONE_DS2 : uint16 = 78;
+
+    const TONE_E2 : uint16 = 82;
+
+    const TONE_F2 : uint16 = 87;
+
+    const TONE_FS2 : uint16 = 92;
+
+    const TONE_A2 : uint16 = 110;
+
+    const TONE_AS2 : uint16 = 117;
+
+    const TONE_G2 : uint16 = 98;
+
+    const TONE_GS2 : uint16 = 104;
+
+    const TONE_B2 : uint16 = 123;
+
+    const NOTE_WHOLE : uint16 = 1000;
+
+    const NOTE_HALF : uint16 = NOTE_WHOLE / 2;
+
+    const NOTE_QUARTER : uint16 = NOTE_WHOLE / 4;
+
+    const NOTE_EIGHT : uint16 = NOTE_WHOLE / 8;
+
+    const NOTE_SIXTEEN : uint16 = NOTE_WHOLE / 16;
+
+    const SOUND_CLICK : uint8 = 0;
+
+    const SOUND_DOUBLE_BEEP : uint8 = 1;
+
+    const SOUND_DOWN : uint8 = 2;
+
+    const SOUND_UP : uint8 = 3;
+
+    const SOUND_LOW_BEEP : uint8 = 4;
+
+    const SOUND_FAST_UP : uint8 = 5;
+
+    const SOUND_STATE_IDLE : uint8 = 0;
+
+    const SOUND_STATE_SETUP_FILE : uint8 = 1;
+
+    const SOUND_STATE_FILE : uint8 = 2;
+
+    const SOUND_STATE_FILE_LOOPING : uint8 = 3;
+
+    const SOUND_STATE_TONE : uint8 = 4;
+
+    const SOUND_STATE_TONE_LOOPING : uint8 = 5;
+
+    const SOUND_STATE_STOP : uint8 = 6;
+
+    const M1 : uint8 = 2;
+
+    function imported PlayTones(frequencies : tone^M1) returns ();
+
+    function imported PlayTone(frequency : uint16; duration : uint16)
+      returns ();
+
+    function imported PlaySound(code : uint8) returns ();
+
+    function imported SoundState() returns (o : int16);
+
+    function imported StopSound() returns ();
+
+    function imported SoundTest() returns (o : bool);
+
+    function imported MuteSound() returns ();
+
+    function imported UnmuteSound() returns ();
+
+  end;
+
+  package Outputs
+    const OUT_A : int32 = 1;
+
+    const OUT_B : int32 = 2;
+
+    const OUT_C : int32 = 4;
+
+    const OUT_D : int32 = 8;
+
+    const OUT_AB : int32 = 3;
+
+    const OUT_AC : int32 = 5;
+
+    const OUT_AD : int32 = 9;
+
+    const OUT_BC : int32 = 6;
+
+    const OUT_BD : int32 = 10;
+
+    const OUT_CD : int32 = 12;
+
+    const OUT_ABC : int32 = 7;
+
+    const OUT_BCD : int32 = 14;
+
+    const OUT_ABCD : int32 = 15;
+
+    const OUT_ALL : int32 = 15;
+
+    const NO_SPEED : uint8 = 0;
+
+    const MIN_SPEED : uint8 = 10;
+
+    const MAX_SPEED : uint8 = 95;
+
+    const AVG_SPEED : uint8 = 50;
+
+    function imported OnFwdReg(output : int32; speed : uint8) returns ();
+
+    function imported OnRevReg(output : int32; speed : uint8) returns ();
+
+    function imported OnFwdSync(output : int32; speed : uint8) returns ();
+
+    function imported OnRevSync(output : int32; speed : uint8) returns ();
+
+    function imported Off(output : int32) returns ();
+
+    function imported RotateMotor(output : int32; speed : uint8; angle : int32)
+      returns ();
+
+    function imported MotorRotationCount(output : int32) returns (o : int32);
+
+    function imported ResetRotationCount(output : int32) returns ();
+
+    function imported MotorPower(output : int32) returns (o : uint8);
+
+  end;
+
+  package Inputs
+    const COL_AMBIENT : int32 = 3;
+
+    const COL_COLOR : int32 = 4;
+
+    const COL_REFLECT : int32 = 2;
+
+    const GYRO_ANG : int32 = 8;
+
+    const IR_PROX : int32 = 10;
+
+    const IR_REMOTE : int32 = 12;
+
+    const IR_SEEK : int32 = 11;
+
+    const NO_SEN : int32 = - 1;
+
+    const NXT_IR_SEEKER : int32 = 20;
+
+    const NXT_TEMP_C : int32 = 21;
+
+    const NXT_TEMP_F : int32 = 22;
+
+    const TOUCH_PRESS : int32 = 1;
+
+    const US_DIST_MM : int32 = 6;
+
+    const GYRO_RATE : int32 = 9;
+
+    const IN_2 : int32 = 0x1;
+
+    const IN_3 : int32 = 0x2;
+
+    const IN_4 : int32 = 0x3;
+
+    const IN_1 : int32 = 0x0;
+
+    const BEACON_CH_1 : int32 = 0;
+
+    const BEACON_CH_2 : int32 = 1;
+
+    const BEACON_CH_3 : int32 = 2;
+
+    const BEACON_CH_4 : int32 = 3;
+
+    const BEACON_OFF : int32 = 0;
+
+    const BEACON_UP_LEFT : int32 = 1;
+
+    const BEACON_DOWN_LEFT : int32 = 2;
+
+    const BEACON_UP_RIGHT : int32 = 3;
+
+    const BEACON_DOWN_RIGHT : int32 = 4;
+
+    const BEACON_UP : int32 = 5;
+
+    const BEACON_DIAG_UP_LEFT : int32 = 6;
+
+    const BEACON_DIAG_UP_RIGHT : int32 = 7;
+
+    const BEACON_DOWN : int32 = 8;
+
+    const BEACON_ON : int32 = 9;
+
+    const BEACON_LEFT : int32 = 10;
+
+    const BEACON_RIGHT : int32 = 11;
+
+    const BLACK_COLOR : int32 = 1;
+
+    const BLUE_COLOR : int32 = 2;
+
+    const GREEN_COLOR : int32 = 3;
+
+    const YELLOW_COLOR : int32 = 4;
+
+    const RED_COLOR : int32 = 5;
+
+    const WHITE_COLOR : int32 = 6;
+
+    const NXTCOLOR_IDX_RED : int32 = 0;
+
+    const NXTCOLOR_IDX_GREEN : int32 = 1;
+
+    const NXTCOLOR_IDX_BLUE : int32 = 2;
+
+    const NXTCOLOR_IDX_BLANK : int32 = 3;
+
+    const NXT_US_DIST_CM : int32 = 23;
+
+    const LIGHT_MIN : int32 = 5;
+
+    const LIGHT_MAX : int32 = 100;
+
+    const SONAR_DISTANCE_MAX : int32 = 2550;
+
+    const SONAR_DISTANCE_MIN : int32 = 0;
+
+    const MIN_PROX : int32 = 0;
+
+    const MAX_PROX : int32 = 100;
+
+    const NEG_SEEK_BEACON_MIN : int32 = 0;
+
+    const NEG_SEEK_BEACON_MAX : int32 = - 25;
+
+    const POS_SEEK_BEACON_MAX : int32 = 25;
+
+    const POS_SEEK_BEACON_MIN : int32 = 0;
+
+    function imported setAllSensorMode(
+        mode_1 : int32;
+        mode_2 : int32;
+        mode_3 : int32;
+        mode_4 : int32)
+      returns (o : int32);
+
+    function imported readSensor(chain : int32; input : int32)
+      returns (o : int32);
+
+    function imported setIRBeaconCH(input : int32; channel : int32)
+      returns (o : int32);
+
+  end;
+
+  type tone = { Frequency : uint16, Duration : uint16 };
+
+  type te_char8 = char^Display::N1;
+
+end;
+
+/* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
+** -
+** Generation date: 2026-12-10T16:05:22
+*************************************************************$ */

@@ -1,0 +1,48 @@
+$************** ANSYS(R) SCADE Suite(R) - SCADETOC - Version 2025 R2 (build 20250526T063210) **************
+** Generation date: 2026-12-14T10:46:16
+** Command: scade -code "C:\Users\tsafa\Downloads\TS_Diagnostic\TS_Diagnostic\TS_Diagnostic.etp" -root HLMain -conf EV3
+*************************************************************$
+*** EV3 Warning (W001): warning msg
+*** Generated Files Information (GENFIL): KCG- Generated files
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\mapping.xml, line 0, character 0
+ ~mapping.xml
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\kcg_metrics.txt, line 0, character 0
+ ~kcg_metrics.txt
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\HLMain.c, line 0, character 0
+ ~HLMain.c
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\HLMain.h, line 0, character 0
+ ~HLMain.h
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\kcg_types.h, line 0, character 0
+ ~kcg_types.h
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\kcg_consts.h, line 0, character 0
+ ~kcg_consts.h
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\kcg_sensors.h, line 0, character 0
+ ~kcg_sensors.h
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\kcg_imported_functions.h, line 0, character 0
+ ~kcg_imported_functions.h
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\kcg_types.c, line 0, character 0
+ ~kcg_types.c
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\kcg_consts.c, line 0, character 0
+ ~kcg_consts.c
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\kcg_xml_filter_out.scade, line 0, character 0
+ ~kcg_xml_filter_out.scade
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\config.txt, line 0, character 0
+ ~config.txt
+*** Generated Files Information (GENFIL): Code Generator Generated files
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\user_macros.h, line 0, character 0
+ ~user_macros.h
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\kcg_imported_types.h, line 0, character 0
+ ~kcg_imported_types.h
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\sc2c.log, line 0, character 0
+ ~sc2c.log
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\sc2c_integration_files.txt, line 0, character 0
+ ~sc2c_integration_files.txt
+*** Generated Files Information (GENFIL): EV3 Generated files
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\main.c, line 0, character 0
+ ~main.c
+  at file C:\Users\tsafa\eclipse-workspace\GOR\src\kcg_assign.h, line 0, character 0
+ ~kcg_assign.h
+$************** ANSYS(R) SCADE Suite(R) - SCADETOC - Version 2025 R2 (build 20250526T063210) **************
+** Generation date: 2026-12-14T10:46:19
+** sc2c.log
+*************************************************************$

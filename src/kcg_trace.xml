@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+  <Model date="" commandLine="">
+    <Option name="use_types" value="#off#"/>
+    <Option name="imported_root_package" value="#off#"/>
+    <Option name="root_package" value="#off#"/>
+    <Option name="xml_basename" value="kcg_xml_filter_out.scade"/>
+    <Option name="state_vector" value="#off#"/>
+    <Option name="static" value="#off#"/>
+    <Option name="separate_io_all" value="#off#"/>
+    <Option name="no_separate_io" value="#off#"/>
+    <Option name="separate_io" value="#off#"/>
+    <Option name="warn_error" value="#off#"/>
+    <Option name="short_circuit" value="#off#"/>
+    <Option name="wrap_c_ops" value="#off#"/>
+    <Option name="input_file" value="C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/EV3.xscade"/>
+    <Option name="input_file" value="C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/HL.xscade"/>
+    <Option name="input_file" value="C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Controller1.xscade"/>
+    <Option name="input_file" value="C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/HLMain.xscade"/>
+    <Option name="input_file" value="C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Testev3.xscade"/>
+    <Option name="input_file" value="C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Operator3.xscade"/>
+    <Option name="probes" value="#off#"/>
+    <Option name="debug" value="#off#"/>
+    <Option name="no_observe" value="#off#"/>
+    <Option name="observe" value="HL::ButtonIsUp"/>
+    <Option name="observe" value="HLMain"/>
+    <Option name="observe" value="HL::IntToBool"/>
+    <Option name="observe" value="HL::ReadSensors"/>
+    <Option name="observe" value="HL::ButtonKindToUint8"/>
+    <Option name="observe" value="Drive"/>
+    <Option name="observe" value="Controller"/>
+    <Option name="observe" value="HL::SensorModeToInt32"/>
+    <Option name="observe" value="HL::ButtonIsDown"/>
+    <Option name="user_config" value="./user_macros.h"/>
+    <Option name="input_threshold" value="#off#"/>
+    <Option name="header" value="#off#"/>
+    <Option name="significance_length" value="31"/>
+    <Option name="name_length" value="200"/>
+    <Option name="globals_prefix" value="#off#"/>
+    <Option name="keep_asserts" value="#off#"/>
+    <Option name="global_root_context" value="#off#"/>
+    <Option name="expall" value="#off#"/>
+    <Option name="noexp" value="#off#"/>
+    <Option name="exp" value="HL::ButtonIsUp"/>
+    <Option name="exp" value="HL::IntToBool"/>
+    <Option name="exp" value="HL::ReadSensors"/>
+    <Option name="exp" value="HL::ButtonKindToUint8"/>
+    <Option name="exp" value="Drive"/>
+    <Option name="exp" value="Controller"/>
+    <Option name="exp" value="HL::SensorModeToInt32"/>
+    <Option name="exp" value="HL::ButtonIsDown"/>
+    <Option name="target_dir" value="C:/Users/tsafa/eclipse-workspace/GOR/src"/>
+    <Option name="target" value="C"/>
+    <Option name="root" value="HLMain"/>
+    <Option name="auth" value="#off#"/>
+    <ExpNode scadeName="Drive"/>
+    <Constant scadeName="SONAR_DISTANCE_MED_NXT" scadeType="int32" targetName="SONAR_DISTANCE_MED_NXT" macroDef="true" targetType="kcg_int32"/>
+    <Constant scadeName="SONAR_DISTANCE_MED" scadeType="int32" targetName="SONAR_DISTANCE_MED" macroDef="true" targetType="kcg_int32"/>
+    <RootNode scadeName="HLMain" headerFile="HLMain.h" targetCycleFct="HLMain" targetInitFct="HLMain_reset" targetInitializationFct="HLMain_init">
+      <Local scadeName="_L14" scadeType="uint8" targetName="_L14" targetType="kcg_uint8" inCtx="true"/>
+      <Local scadeName="_L12" scadeType="int32" targetName="_L12" targetType="kcg_int32" inCtx="true"/>
+      <Local scadeName="_L19" scadeType="int32" targetName="_L19" targetType="kcg_int32" inCtx="true"/>
+      <Local scadeName="_L18" scadeType="int32" targetName="_L18" targetType="kcg_int32" inCtx="true"/>
+      <Local scadeName="_L17" scadeType="int32" targetName="_L17" targetType="kcg_int32" inCtx="true"/>
+      <Local scadeName="_L16" scadeType="int32" targetName="_L16" targetType="kcg_int32" inCtx="true"/>
+      <Local scadeName="_L32" scadeType="bool" targetName="_L32" targetType="kcg_bool" inCtx="true"/>
+      <Local scadeName="_L34" scadeType="uint8" targetName="_L34" targetType="kcg_uint8" inCtx="true"/>
+      <Local scadeName="_L33" scadeType="int32" targetName="_L33" targetType="kcg_int32" inCtx="true"/>
+      <Local scadeName="_L35" scadeType="int32" targetName="_L35" targetType="kcg_int32" inCtx="true"/>
+      <NodeInlining instName="1" scadeName="Controller">
+        <Input scadeName="i_ts" scadeType="bool" targetName="i_ts_Controller_1" targetType="kcg_bool" inCtx="true"/>
+        <Input scadeName="i_ss" scadeType="int32" targetName="i_ss_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <Output scadeName="o_ports_fw" scadeType="int32" targetName="o_ports_fw_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <Output scadeName="o_speed_fw" scadeType="uint8" targetName="o_speed_fw_Controller_1" targetType="kcg_uint8" inCtx="true"/>
+        <Output scadeName="o_ports_rev" scadeType="int32" targetName="o_ports_rev_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <Output scadeName="o_speed_rev" scadeType="uint8" targetName="o_speed_rev_Controller_1" targetType="kcg_uint8" inCtx="true"/>
+        <Output scadeName="o_ports_off" scadeType="int32" targetName="o_ports_off_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L2" scadeType="uint8" targetName="_L2_Controller_1" targetType="kcg_uint8" inCtx="true"/>
+        <Local scadeName="_L1" scadeType="int32" targetName="_L1_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L3" scadeType="bool" targetName="_L3_Controller_1" targetType="kcg_bool" inCtx="true"/>
+        <Local scadeName="_L4" scadeType="int32" targetName="_L4_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L7" scadeType="uint8" targetName="_L7_Controller_1" targetType="kcg_uint8" inCtx="true"/>
+        <Local scadeName="_L8" scadeType="int32" targetName="_L8_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L9" scadeType="int32" targetName="_L9_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <NodeInlining instName="1" scadeName="Drive">
+          <Input scadeName="i_ts" scadeType="bool" targetName="i_ts_Drive_1_Controller_1" targetType="kcg_bool" inCtx="true"/>
+          <Input scadeName="i_ss" scadeType="int32" targetName="i_ss_Drive_1_Controller_1" targetType="kcg_int32" inCtx="true"/>
+          <Output scadeName="o_ports_fw" scadeType="int32" targetName="o_ports_fw_Drive_1_Controller_1" targetType="kcg_int32" inCtx="true"/>
+          <Output scadeName="o_speed_fw" scadeType="uint8" targetName="o_speed_fw_Drive_1_Controller_1" targetType="kcg_uint8" inCtx="true"/>
+          <Output scadeName="o_ports_rev" scadeType="int32" targetName="o_ports_rev_Drive_1_Controller_1" targetType="kcg_int32" inCtx="true"/>
+          <Output scadeName="o_speed_rev" scadeType="uint8" targetName="o_speed_rev_Drive_1_Controller_1" targetType="kcg_uint8" inCtx="true"/>
+          <Output scadeName="o_ports_off" scadeType="int32" targetName="o_ports_off_Drive_1_Controller_1" targetType="kcg_int32" inCtx="true"/>
+          <ActivateIf scadeName="IfBlock1">
+            <Condition targetName="IfBlock1_clock_Drive_1_Controller_1" inCtx="true"/>
+            <Else>
+              <Condition targetName="else_clock_Drive_1_Controller_1_IfBlock1" inCtx="true"/>
+              <Else>
+                <Local scadeName="_L2" scadeType="uint8" targetName="_L2_Drive_1_Controller_1_else_else_IfBlock1" targetType="kcg_uint8" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_false"/>
+                <Local scadeName="_L1" scadeType="int32" targetName="_L1_Drive_1_Controller_1_else_else_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_false"/>
+                <Local scadeName="_L4" scadeType="int32" targetName="_L4_Drive_1_Controller_1_else_else_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_false"/>
+                <Local scadeName="_L3" scadeType="uint8" targetName="_L3_Drive_1_Controller_1_else_else_IfBlock1" targetType="kcg_uint8" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_false"/>
+                <Local scadeName="_L5" scadeType="int32" targetName="_L5_Drive_1_Controller_1_else_else_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_false"/>
+              </Else>
+              <Then>
+                <Local scadeName="_L10" scadeType="uint8" targetName="_L10_Drive_1_Controller_1_then_else_IfBlock1" targetType="kcg_uint8" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_true"/>
+                <Local scadeName="_L9" scadeType="int32" targetName="_L9_Drive_1_Controller_1_then_else_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_true"/>
+                <Local scadeName="_L14" scadeType="uint8" targetName="_L14_Drive_1_Controller_1_then_else_IfBlock1" targetType="kcg_uint8" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_true"/>
+                <Local scadeName="_L13" scadeType="int32" targetName="_L13_Drive_1_Controller_1_then_else_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_true"/>
+                <Local scadeName="_L15" scadeType="int32" targetName="_L15_Drive_1_Controller_1_then_else_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_true"/>
+              </Then>
+            </Else>
+            <Then>
+              <Local scadeName="_L5" scadeType="uint8" targetName="_L5_Drive_1_Controller_1_then_IfBlock1" targetType="kcg_uint8" inCtx="true" clockVar="IfBlock1_clock_Drive_1_Controller_1" clockVal="kcg_true"/>
+              <Local scadeName="_L4" scadeType="int32" targetName="_L4_Drive_1_Controller_1_then_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="IfBlock1_clock_Drive_1_Controller_1" clockVal="kcg_true"/>
+              <Local scadeName="_L6" scadeType="uint8" targetName="_L6_Drive_1_Controller_1_then_IfBlock1" targetType="kcg_uint8" inCtx="true" clockVar="IfBlock1_clock_Drive_1_Controller_1" clockVal="kcg_true"/>
+              <Local scadeName="_L7" scadeType="int32" targetName="_L7_Drive_1_Controller_1_then_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="IfBlock1_clock_Drive_1_Controller_1" clockVal="kcg_true"/>
+              <Local scadeName="_L8" scadeType="int32" targetName="_L8_Drive_1_Controller_1_then_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="IfBlock1_clock_Drive_1_Controller_1" clockVal="kcg_true"/>
+            </Then>
+          </ActivateIf>
+        </NodeInlining>
+      </NodeInlining>
+      <NodeInlining instName="1" scadeName="HL::ReadSensors">
+        <Input scadeName="Mode1" scadeType="HL::SensorMode" targetName="Mode1_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
+        <Input scadeName="Mode2" scadeType="HL::SensorMode" targetName="Mode2_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
+        <Input scadeName="Mode3" scadeType="HL::SensorMode" targetName="Mode3_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
+        <Input scadeName="Mode4" scadeType="HL::SensorMode" targetName="Mode4_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
+        <Output scadeName="S1" scadeType="int32" targetName="S1_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        <Output scadeName="S2" scadeType="int32" targetName="S2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        <Output scadeName="S3" scadeType="int32" targetName="S3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        <Output scadeName="S4" scadeType="int32" targetName="S4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L8" scadeType="int32" targetName="_L8_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L7" scadeType="int32" targetName="_L7_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L6" scadeType="int32" targetName="_L6_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L5" scadeType="int32" targetName="_L5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L10" scadeType="int32" targetName="_L10_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        <NodeInstance instName="1" scadeName="ev3::Inputs::readSensor" refName="readSensor_ev3_Inputs"/>
+        <NodeInstance instName="2" scadeName="ev3::Inputs::readSensor" refName="readSensor_ev3_Inputs"/>
+        <NodeInstance instName="3" scadeName="ev3::Inputs::readSensor" refName="readSensor_ev3_Inputs"/>
+        <NodeInstance instName="4" scadeName="ev3::Inputs::readSensor" refName="readSensor_ev3_Inputs"/>
+        <NodeInlining instName="2" scadeName="HL::SensorModeToInt32">
+          <Input scadeName="Mode" scadeType="HL::SensorMode" targetName="Mode_SensorModeToInt32_2_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
+          <Output scadeName="out" scadeType="int32" targetName="out_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L3" scadeType="int32" targetName="_L3_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L1" scadeType="int32" targetName="_L1_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L4" scadeType="HL::SensorMode" targetName="_L4_SensorModeToInt32_2_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
+          <Local scadeName="_L5" scadeType="int32" targetName="_L5_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L6" scadeType="int32" targetName="_L6_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L7" scadeType="int32" targetName="_L7_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L8" scadeType="int32" targetName="_L8_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L9" scadeType="int32" targetName="_L9_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L10" scadeType="int32" targetName="_L10_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L11" scadeType="int32" targetName="_L11_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L12" scadeType="int32" targetName="_L12_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L13" scadeType="int32" targetName="_L13_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L14" scadeType="int32" targetName="_L14_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L15" scadeType="int32" targetName="_L15_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L16" scadeType="int32" targetName="_L16_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L17" scadeType="int32" targetName="_L17_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L18" scadeType="int32" targetName="_L18_SensorModeToInt32_2_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        </NodeInlining>
+        <NodeInlining instName="3" scadeName="HL::SensorModeToInt32">
+          <Input scadeName="Mode" scadeType="HL::SensorMode" targetName="Mode_SensorModeToInt32_3_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
+          <Output scadeName="out" scadeType="int32" targetName="out_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L3" scadeType="int32" targetName="_L3_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L1" scadeType="int32" targetName="_L1_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L4" scadeType="HL::SensorMode" targetName="_L4_SensorModeToInt32_3_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
+          <Local scadeName="_L5" scadeType="int32" targetName="_L5_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L6" scadeType="int32" targetName="_L6_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L7" scadeType="int32" targetName="_L7_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L8" scadeType="int32" targetName="_L8_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L9" scadeType="int32" targetName="_L9_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L10" scadeType="int32" targetName="_L10_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L11" scadeType="int32" targetName="_L11_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L12" scadeType="int32" targetName="_L12_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L13" scadeType="int32" targetName="_L13_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L14" scadeType="int32" targetName="_L14_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L15" scadeType="int32" targetName="_L15_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L16" scadeType="int32" targetName="_L16_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L17" scadeType="int32" targetName="_L17_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L18" scadeType="int32" targetName="_L18_SensorModeToInt32_3_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        </NodeInlining>
+        <NodeInlining instName="4" scadeName="HL::SensorModeToInt32">
+          <Input scadeName="Mode" scadeType="HL::SensorMode" targetName="Mode_SensorModeToInt32_4_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
+          <Output scadeName="out" scadeType="int32" targetName="out_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L3" scadeType="int32" targetName="_L3_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L1" scadeType="int32" targetName="_L1_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L4" scadeType="HL::SensorMode" targetName="_L4_SensorModeToInt32_4_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
+          <Local scadeName="_L5" scadeType="int32" targetName="_L5_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L6" scadeType="int32" targetName="_L6_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L7" scadeType="int32" targetName="_L7_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L8" scadeType="int32" targetName="_L8_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L9" scadeType="int32" targetName="_L9_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L10" scadeType="int32" targetName="_L10_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L11" scadeType="int32" targetName="_L11_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L12" scadeType="int32" targetName="_L12_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L13" scadeType="int32" targetName="_L13_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L14" scadeType="int32" targetName="_L14_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L15" scadeType="int32" targetName="_L15_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L16" scadeType="int32" targetName="_L16_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L17" scadeType="int32" targetName="_L17_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L18" scadeType="int32" targetName="_L18_SensorModeToInt32_4_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        </NodeInlining>
+        <NodeInlining instName="5" scadeName="HL::SensorModeToInt32">
+          <Input scadeName="Mode" scadeType="HL::SensorMode" targetName="Mode_SensorModeToInt32_5_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
+          <Output scadeName="out" scadeType="int32" targetName="out_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L3" scadeType="int32" targetName="_L3_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L1" scadeType="int32" targetName="_L1_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L4" scadeType="HL::SensorMode" targetName="_L4_SensorModeToInt32_5_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
+          <Local scadeName="_L5" scadeType="int32" targetName="_L5_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L6" scadeType="int32" targetName="_L6_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L7" scadeType="int32" targetName="_L7_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L8" scadeType="int32" targetName="_L8_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L9" scadeType="int32" targetName="_L9_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L10" scadeType="int32" targetName="_L10_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L11" scadeType="int32" targetName="_L11_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L12" scadeType="int32" targetName="_L12_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L13" scadeType="int32" targetName="_L13_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L14" scadeType="int32" targetName="_L14_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L15" scadeType="int32" targetName="_L15_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L16" scadeType="int32" targetName="_L16_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L17" scadeType="int32" targetName="_L17_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+          <Local scadeName="_L18" scadeType="int32" targetName="_L18_SensorModeToInt32_5_ReadSensors_1" targetType="kcg_int32" inCtx="true"/>
+        </NodeInlining>
+        <NodeInstance instName="1" scadeName="ev3::Inputs::setAllSensorMode" refName="setAllSensorMode_ev3_Inputs"/>
+      </NodeInlining>
+      <NodeInstance instName="1" scadeName="ev3::Outputs::OnFwdSync" refName="OnFwdSync_ev3_Outputs"/>
+      <NodeInlining instName="1" scadeName="HL::IntToBool">
+        <Input scadeName="iN" scadeType="int32" targetName="iN_IntToBool_1_int32" targetType="kcg_int32" inCtx="true"/>
+        <Output scadeName="oUT" scadeType="bool" targetName="oUT_IntToBool_1_int32" targetType="kcg_bool" inCtx="true"/>
+        <Local scadeName="_L6" scadeType="int32" targetName="_L6_IntToBool_1_int32" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L11" scadeType="bool" targetName="_L11_IntToBool_1_int32" targetType="kcg_bool" inCtx="true"/>
+        <Local scadeName="_L10" scadeType="bool" targetName="_L10_IntToBool_1_int32" targetType="kcg_bool" inCtx="true"/>
+        <Local scadeName="_L9" scadeType="bool" targetName="_L9_IntToBool_1_int32" targetType="kcg_bool" inCtx="true"/>
+      </NodeInlining>
+      <NodeInstance instName="1" scadeName="ev3::Outputs::OnRevSync" refName="OnRevSync_ev3_Outputs"/>
+      <NodeInstance instName="1" scadeName="ev3::Outputs::Off" refName="Off_ev3_Outputs"/>
+      <Clock targetName="else_clock_Drive_1_Controller_1_IfBlock1" targetType="kcg_bool" inCtx="true" clockVar="IfBlock1_clock_Drive_1_Controller_1" clockVal="kcg_false"/>
+      <Clock targetName="IfBlock1_clock_Drive_1_Controller_1" targetType="kcg_bool" inCtx="true"/>
+      <OutCtxType targetName="outC_HLMain"/>
+    </RootNode>
+    <ExpNode scadeName="Controller"/>
+    <Package scadeName="HL">
+      <EnumType scadeName="ButtonKind" targetName="ButtonKind_HL">
+        <EnumVal scadeName="LEFT" targetName="LEFT_HL"/>
+        <EnumVal scadeName="RIGHT" targetName="RIGHT_HL"/>
+        <EnumVal scadeName="TOP" targetName="TOP_HL"/>
+        <EnumVal scadeName="BOTTOM" targetName="BOTTOM_HL"/>
+        <EnumVal scadeName="CENTER" targetName="CENTER_HL"/>
+        <EnumVal scadeName="EXIT" targetName="EXIT_HL"/>
+        <EnumVal scadeName="ALL" targetName="ALL_HL"/>
+      </EnumType>
+      <EnumType scadeName="SensorMode" targetName="SensorMode_HL">
+        <EnumVal scadeName="NO_SEN" targetName="NO_SEN_HL"/>
+        <EnumVal scadeName="TOUCH_PRESS" targetName="TOUCH_PRESS_HL"/>
+        <EnumVal scadeName="NXT_US_DIST_CM" targetName="NXT_US_DIST_CM_HL"/>
+        <EnumVal scadeName="COL_REFLECT" targetName="COL_REFLECT_HL"/>
+        <EnumVal scadeName="COL_AMBIENT" targetName="COL_AMBIENT_HL"/>
+        <EnumVal scadeName="COL_COLOR" targetName="COL_COLOR_HL"/>
+        <EnumVal scadeName="US_DIST_MM" targetName="US_DIST_MM_HL"/>
+        <EnumVal scadeName="GYRO_ANG" targetName="GYRO_ANG_HL"/>
+        <EnumVal scadeName="GYRO_RATE" targetName="GYRO_RATE_HL"/>
+        <EnumVal scadeName="IR_PROX" targetName="IR_PROX_HL"/>
+        <EnumVal scadeName="IR_SEEK" targetName="IR_SEEK_HL"/>
+        <EnumVal scadeName="IR_REMOTE" targetName="IR_REMOTE_HL"/>
+        <EnumVal scadeName="NXT_IR_SEEKER" targetName="NXT_IR_SEEKER_HL"/>
+        <EnumVal scadeName="NXT_TEMP_C" targetName="NXT_TEMP_C_HL"/>
+        <EnumVal scadeName="NXT_TEMP_F" targetName="NXT_TEMP_F_HL"/>
+      </EnumType>
+      <ExpNode scadeName="ReadSensors"/>
+      <ExpNode scadeName="SensorModeToInt32"/>
+      <ExpNode scadeName="IntToBool"/>
+    </Package>
+    <Package scadeName="ev3">
+      <Package scadeName="Break">
+        <Constant scadeName="MS_1" scadeType="int32" targetName="MS_1_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_9" scadeType="int32" targetName="MS_9_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_8" scadeType="int32" targetName="MS_8_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_7" scadeType="int32" targetName="MS_7_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_6" scadeType="int32" targetName="MS_6_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_5" scadeType="int32" targetName="MS_5_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_4" scadeType="int32" targetName="MS_4_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_3" scadeType="int32" targetName="MS_3_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_2" scadeType="int32" targetName="MS_2_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_10" scadeType="int32" targetName="MS_10_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_20" scadeType="int32" targetName="MS_20_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_30" scadeType="int32" targetName="MS_30_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_40" scadeType="int32" targetName="MS_40_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_50" scadeType="int32" targetName="MS_50_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_60" scadeType="int32" targetName="MS_60_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_70" scadeType="int32" targetName="MS_70_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_80" scadeType="int32" targetName="MS_80_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_90" scadeType="int32" targetName="MS_90_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_100" scadeType="int32" targetName="MS_100_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_150" scadeType="int32" targetName="MS_150_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_200" scadeType="int32" targetName="MS_200_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_9" scadeType="int32" targetName="SEC_9_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_8" scadeType="int32" targetName="SEC_8_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_7" scadeType="int32" targetName="SEC_7_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_6" scadeType="int32" targetName="SEC_6_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_5" scadeType="int32" targetName="SEC_5_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_4" scadeType="int32" targetName="SEC_4_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_3" scadeType="int32" targetName="SEC_3_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_2" scadeType="int32" targetName="SEC_2_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_1" scadeType="int32" targetName="SEC_1_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_900" scadeType="int32" targetName="MS_900_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_800" scadeType="int32" targetName="MS_800_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_700" scadeType="int32" targetName="MS_700_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_600" scadeType="int32" targetName="MS_600_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_500" scadeType="int32" targetName="MS_500_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_450" scadeType="int32" targetName="MS_450_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_400" scadeType="int32" targetName="MS_400_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_350" scadeType="int32" targetName="MS_350_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_300" scadeType="int32" targetName="MS_300_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MS_250" scadeType="int32" targetName="MS_250_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_20" scadeType="int32" targetName="SEC_20_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_15" scadeType="int32" targetName="SEC_15_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_10" scadeType="int32" targetName="SEC_10_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MIN_1" scadeType="int32" targetName="MIN_1_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SEC_30" scadeType="int32" targetName="SEC_30_ev3_Break" macroDef="true" targetType="kcg_int32"/>
+      </Package>
+      <Package scadeName="Display">
+        <Constant scadeName="N1" scadeType="int32" targetName="N1_ev3_Display" macroDef="true" targetType="kcg_int32"/>
+      </Package>
+      <Package scadeName="ButtonLED">
+        <Constant scadeName="LED_BLACK" scadeType="uint8" targetName="LED_BLACK_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="LED_RED_PULSE" scadeType="uint8" targetName="LED_RED_PULSE_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="LED_GREEN_PULSE" scadeType="uint8" targetName="LED_GREEN_PULSE_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="LED_ORANGE_FLASH" scadeType="uint8" targetName="LED_ORANGE_FLASH_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="LED_RED_FLASH" scadeType="uint8" targetName="LED_RED_FLASH_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="LED_GREEN_FLASH" scadeType="uint8" targetName="LED_GREEN_FLASH_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="LED_ORANGE" scadeType="uint8" targetName="LED_ORANGE_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="LED_RED" scadeType="uint8" targetName="LED_RED_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="LED_GREEN" scadeType="uint8" targetName="LED_GREEN_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="LED_ORANGE_PULSE" scadeType="uint8" targetName="LED_ORANGE_PULSE_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="BTN_EXIT" scadeType="uint8" targetName="BTN_EXIT_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="BTN_RIGHT" scadeType="uint8" targetName="BTN_RIGHT_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="BTN_LEFT" scadeType="uint8" targetName="BTN_LEFT_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="BTN_CENTER" scadeType="uint8" targetName="BTN_CENTER_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="BTN_UP" scadeType="uint8" targetName="BTN_UP_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="BTN_DOWN" scadeType="uint8" targetName="BTN_DOWN_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="BTN_ALL" scadeType="uint8" targetName="BTN_ALL_ev3_ButtonLED" macroDef="true" targetType="kcg_uint8"/>
+      </Package>
+      <Package scadeName="Initialization"/>
+      <Package scadeName="Sounds">
+        <Constant scadeName="TONE_C2" scadeType="uint16" targetName="TONE_C2_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="TONE_CS2" scadeType="uint16" targetName="TONE_CS2_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="TONE_D2" scadeType="uint16" targetName="TONE_D2_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="TONE_DS2" scadeType="uint16" targetName="TONE_DS2_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="TONE_E2" scadeType="uint16" targetName="TONE_E2_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="TONE_F2" scadeType="uint16" targetName="TONE_F2_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="TONE_FS2" scadeType="uint16" targetName="TONE_FS2_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="TONE_A2" scadeType="uint16" targetName="TONE_A2_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="TONE_AS2" scadeType="uint16" targetName="TONE_AS2_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="TONE_G2" scadeType="uint16" targetName="TONE_G2_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="TONE_GS2" scadeType="uint16" targetName="TONE_GS2_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="TONE_B2" scadeType="uint16" targetName="TONE_B2_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="NOTE_WHOLE" scadeType="uint16" targetName="NOTE_WHOLE_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="NOTE_HALF" scadeType="uint16" targetName="NOTE_HALF_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="NOTE_QUARTER" scadeType="uint16" targetName="NOTE_QUARTER_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="NOTE_EIGHT" scadeType="uint16" targetName="NOTE_EIGHT_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="NOTE_SIXTEEN" scadeType="uint16" targetName="NOTE_SIXTEEN_ev3_Sounds" macroDef="true" targetType="kcg_uint16"/>
+        <Constant scadeName="SOUND_CLICK" scadeType="uint8" targetName="SOUND_CLICK_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="SOUND_DOUBLE_BEEP" scadeType="uint8" targetName="SOUND_DOUBLE_BEEP_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="SOUND_DOWN" scadeType="uint8" targetName="SOUND_DOWN_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="SOUND_UP" scadeType="uint8" targetName="SOUND_UP_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="SOUND_LOW_BEEP" scadeType="uint8" targetName="SOUND_LOW_BEEP_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="SOUND_FAST_UP" scadeType="uint8" targetName="SOUND_FAST_UP_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="SOUND_STATE_IDLE" scadeType="uint8" targetName="SOUND_STATE_IDLE_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="SOUND_STATE_SETUP_FILE" scadeType="uint8" targetName="SOUND_STATE_SETUP_FILE_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="SOUND_STATE_FILE" scadeType="uint8" targetName="SOUND_STATE_FILE_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="SOUND_STATE_FILE_LOOPING" scadeType="uint8" targetName="SOUND_STATE_FILE_LOOPING_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="SOUND_STATE_TONE" scadeType="uint8" targetName="SOUND_STATE_TONE_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="SOUND_STATE_TONE_LOOPING" scadeType="uint8" targetName="SOUND_STATE_TONE_LOOPING_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="SOUND_STATE_STOP" scadeType="uint8" targetName="SOUND_STATE_STOP_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="M1" scadeType="uint8" targetName="M1_ev3_Sounds" macroDef="true" targetType="kcg_uint8"/>
+      </Package>
+      <Package scadeName="Outputs">
+        <Constant scadeName="OUT_A" scadeType="int32" targetName="OUT_A_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_B" scadeType="int32" targetName="OUT_B_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_C" scadeType="int32" targetName="OUT_C_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_D" scadeType="int32" targetName="OUT_D_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_AB" scadeType="int32" targetName="OUT_AB_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_AC" scadeType="int32" targetName="OUT_AC_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_AD" scadeType="int32" targetName="OUT_AD_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_BC" scadeType="int32" targetName="OUT_BC_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_BD" scadeType="int32" targetName="OUT_BD_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_CD" scadeType="int32" targetName="OUT_CD_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_ABC" scadeType="int32" targetName="OUT_ABC_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_BCD" scadeType="int32" targetName="OUT_BCD_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_ABCD" scadeType="int32" targetName="OUT_ABCD_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="OUT_ALL" scadeType="int32" targetName="OUT_ALL_ev3_Outputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="NO_SPEED" scadeType="uint8" targetName="NO_SPEED_ev3_Outputs" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="MIN_SPEED" scadeType="uint8" targetName="MIN_SPEED_ev3_Outputs" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="MAX_SPEED" scadeType="uint8" targetName="MAX_SPEED_ev3_Outputs" macroDef="true" targetType="kcg_uint8"/>
+        <Constant scadeName="AVG_SPEED" scadeType="uint8" targetName="AVG_SPEED_ev3_Outputs" macroDef="true" targetType="kcg_uint8"/>
+        <NoExpNode scadeName="OnFwdSync" headerFile="kcg_imported_functions.h" targetCycleFct="OnFwdSync_ev3_Outputs" imported="true">
+          <Input scadeName="output" scadeType="int32" targetName="output" targetType="kcg_int32"/>
+          <Input scadeName="speed" scadeType="uint8" targetName="speed" targetType="kcg_uint8"/>
+        </NoExpNode>
+        <NoExpNode scadeName="OnRevSync" headerFile="kcg_imported_functions.h" targetCycleFct="OnRevSync_ev3_Outputs" imported="true">
+          <Input scadeName="output" scadeType="int32" targetName="output" targetType="kcg_int32"/>
+          <Input scadeName="speed" scadeType="uint8" targetName="speed" targetType="kcg_uint8"/>
+        </NoExpNode>
+        <NoExpNode scadeName="Off" headerFile="kcg_imported_functions.h" targetCycleFct="Off_ev3_Outputs" imported="true">
+          <Input scadeName="output" scadeType="int32" targetName="output" targetType="kcg_int32"/>
+        </NoExpNode>
+      </Package>
+      <Package scadeName="Inputs">
+        <Constant scadeName="COL_AMBIENT" scadeType="int32" targetName="COL_AMBIENT_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="COL_COLOR" scadeType="int32" targetName="COL_COLOR_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="COL_REFLECT" scadeType="int32" targetName="COL_REFLECT_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="GYRO_ANG" scadeType="int32" targetName="GYRO_ANG_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="IR_PROX" scadeType="int32" targetName="IR_PROX_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="IR_REMOTE" scadeType="int32" targetName="IR_REMOTE_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="IR_SEEK" scadeType="int32" targetName="IR_SEEK_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="NO_SEN" scadeType="int32" targetName="NO_SEN_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="NXT_IR_SEEKER" scadeType="int32" targetName="NXT_IR_SEEKER_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="NXT_TEMP_C" scadeType="int32" targetName="NXT_TEMP_C_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="NXT_TEMP_F" scadeType="int32" targetName="NXT_TEMP_F_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="TOUCH_PRESS" scadeType="int32" targetName="TOUCH_PRESS_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="US_DIST_MM" scadeType="int32" targetName="US_DIST_MM_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="GYRO_RATE" scadeType="int32" targetName="GYRO_RATE_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="IN_2" scadeType="int32" targetName="IN_2_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="IN_3" scadeType="int32" targetName="IN_3_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="IN_4" scadeType="int32" targetName="IN_4_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="IN_1" scadeType="int32" targetName="IN_1_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_CH_1" scadeType="int32" targetName="BEACON_CH_1_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_CH_2" scadeType="int32" targetName="BEACON_CH_2_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_CH_3" scadeType="int32" targetName="BEACON_CH_3_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_CH_4" scadeType="int32" targetName="BEACON_CH_4_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_OFF" scadeType="int32" targetName="BEACON_OFF_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_UP_LEFT" scadeType="int32" targetName="BEACON_UP_LEFT_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_DOWN_LEFT" scadeType="int32" targetName="BEACON_DOWN_LEFT_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_UP_RIGHT" scadeType="int32" targetName="BEACON_UP_RIGHT_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_DOWN_RIGHT" scadeType="int32" targetName="BEACON_DOWN_RIGHT_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_UP" scadeType="int32" targetName="BEACON_UP_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_DIAG_UP_LEFT" scadeType="int32" targetName="BEACON_DIAG_UP_LEFT_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_DIAG_UP_RIGHT" scadeType="int32" targetName="BEACON_DIAG_UP_RIGHT_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_DOWN" scadeType="int32" targetName="BEACON_DOWN_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_ON" scadeType="int32" targetName="BEACON_ON_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_LEFT" scadeType="int32" targetName="BEACON_LEFT_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BEACON_RIGHT" scadeType="int32" targetName="BEACON_RIGHT_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BLACK_COLOR" scadeType="int32" targetName="BLACK_COLOR_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="BLUE_COLOR" scadeType="int32" targetName="BLUE_COLOR_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="GREEN_COLOR" scadeType="int32" targetName="GREEN_COLOR_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="YELLOW_COLOR" scadeType="int32" targetName="YELLOW_COLOR_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="RED_COLOR" scadeType="int32" targetName="RED_COLOR_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="WHITE_COLOR" scadeType="int32" targetName="WHITE_COLOR_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="NXTCOLOR_IDX_RED" scadeType="int32" targetName="NXTCOLOR_IDX_RED_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="NXTCOLOR_IDX_GREEN" scadeType="int32" targetName="NXTCOLOR_IDX_GREEN_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="NXTCOLOR_IDX_BLUE" scadeType="int32" targetName="NXTCOLOR_IDX_BLUE_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="NXTCOLOR_IDX_BLANK" scadeType="int32" targetName="NXTCOLOR_IDX_BLANK_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="NXT_US_DIST_CM" scadeType="int32" targetName="NXT_US_DIST_CM_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="LIGHT_MIN" scadeType="int32" targetName="LIGHT_MIN_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="LIGHT_MAX" scadeType="int32" targetName="LIGHT_MAX_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SONAR_DISTANCE_MAX" scadeType="int32" targetName="SONAR_DISTANCE_MAX_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="SONAR_DISTANCE_MIN" scadeType="int32" targetName="SONAR_DISTANCE_MIN_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MIN_PROX" scadeType="int32" targetName="MIN_PROX_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="MAX_PROX" scadeType="int32" targetName="MAX_PROX_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="NEG_SEEK_BEACON_MIN" scadeType="int32" targetName="NEG_SEEK_BEACON_MIN_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="NEG_SEEK_BEACON_MAX" scadeType="int32" targetName="NEG_SEEK_BEACON_MAX_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="POS_SEEK_BEACON_MAX" scadeType="int32" targetName="POS_SEEK_BEACON_MAX_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <Constant scadeName="POS_SEEK_BEACON_MIN" scadeType="int32" targetName="POS_SEEK_BEACON_MIN_ev3_Inputs" macroDef="true" targetType="kcg_int32"/>
+        <NoExpNode scadeName="setAllSensorMode" headerFile="kcg_imported_functions.h" targetCycleFct="setAllSensorMode_ev3_Inputs" imported="true">
+          <Input scadeName="mode_1" scadeType="int32" targetName="mode_1" targetType="kcg_int32"/>
+          <Input scadeName="mode_2" scadeType="int32" targetName="mode_2" targetType="kcg_int32"/>
+          <Input scadeName="mode_3" scadeType="int32" targetName="mode_3" targetType="kcg_int32"/>
+          <Input scadeName="mode_4" scadeType="int32" targetName="mode_4" targetType="kcg_int32"/>
+          <Output scadeName="o" scadeType="int32" targetName="o" targetType="kcg_int32"/>
+        </NoExpNode>
+        <NoExpNode scadeName="readSensor" headerFile="kcg_imported_functions.h" targetCycleFct="readSensor_ev3_Inputs" imported="true">
+          <Input scadeName="chain" scadeType="int32" targetName="chain" targetType="kcg_int32"/>
+          <Input scadeName="input" scadeType="int32" targetName="input" targetType="kcg_int32"/>
+          <Output scadeName="o" scadeType="int32" targetName="o" targetType="kcg_int32"/>
+        </NoExpNode>
+      </Package>
+      <NamedType scadeName="tone" targetName="tone_ev3" refType="tone_ev3"/>
+      <NamedType scadeName="te_char8" targetName="te_char8_ev3" refType="te_char8_ev3"/>
+    </Package>
+    <StructType targetName="tone_ev3" targetCopyFct="kcg_copy_tone_ev3" targetCompFct="kcg_comp_tone_ev3">
+      <Field scadeName="Frequency" scadeType="kcg_uint16" targetName="Frequency" targetType="kcg_uint16"/>
+      <Field scadeName="Duration" scadeType="kcg_uint16" targetName="Duration" targetType="kcg_uint16"/>
+    </StructType>
+    <ArrayType targetName="te_char8_ev3" size="8" cellType="kcg_char" targetCopyFct="kcg_copy_te_char8_ev3" targetCompFct="kcg_comp_te_char8_ev3"/>
+    <PredefType scadeName="int8" targetName="kcg_int8"/>
+    <PredefType scadeName="int16" targetName="kcg_int16"/>
+    <PredefType scadeName="int32" targetName="kcg_int32"/>
+    <PredefType scadeName="int64" targetName="kcg_int64"/>
+    <PredefType scadeName="uint8" targetName="kcg_uint8"/>
+    <PredefType scadeName="uint16" targetName="kcg_uint16"/>
+    <PredefType scadeName="uint32" targetName="kcg_uint32"/>
+    <PredefType scadeName="uint64" targetName="kcg_uint64"/>
+    <PredefType scadeName="size" targetName="kcg_size"/>
+    <PredefType scadeName="float32" targetName="kcg_float32"/>
+    <PredefType scadeName="float64" targetName="kcg_float64"/>
+    <PredefType scadeName="bool" targetName="kcg_bool"/>
+    <PredefType scadeName="char" targetName="kcg_char"/>
+  </Model>
