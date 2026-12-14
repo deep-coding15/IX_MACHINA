@@ -1,0 +1,14 @@
+# Eclipse CDT build output
+/Debug/
+/Release/
+
+# Compiled files and generated binaries
+*.o
+*.d
+*.elf
+*.hex
+*.rbf
+*.map
+
+# Generated logs
+*.log

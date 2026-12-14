@@ -1,6 +1,6 @@
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-10T16:05:22
+** Generation date: 2026-12-14T11:50:22
 *************************************************************$ */
 
 /* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Operator3.xscade */
@@ -75,7 +75,7 @@ tel
 /* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Testev3.xscade */
 const SONAR_DISTANCE_MED_NXT : int32 = 1275;
 
-const SONAR_DISTANCE_MED : int32 = 10;
+const SONAR_DISTANCE_MED : int32 = 100;
 
 
 /* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/HLMain.xscade */
@@ -94,7 +94,7 @@ var
 let
   _L12, _L14, _L33, _L34, _L35= #1 Controller(_L32, _L17);
   _L16, _L17, _L18, _L19=
-    #1 HL::ReadSensors(HL::TOUCH_PRESS, HL::NXT_US_DIST_CM, HL::NO_SEN, HL::NO_SEN);
+    #1 HL::ReadSensors(HL::TOUCH_PRESS, HL::US_DIST_MM, HL::NO_SEN, HL::NO_SEN);
   ()= #1 ev3::Outputs::OnFwdSync(_L12, _L14);
   _= _L18;
   _= _L19;
@@ -741,5 +741,5 @@ end;
 
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** -
-** Generation date: 2026-12-10T16:05:22
+** Generation date: 2026-12-14T11:50:22
 *************************************************************$ */

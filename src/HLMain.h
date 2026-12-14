@@ -1,6 +1,6 @@
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-10T16:05:25
+** Generation date: 2026-12-14T11:50:24
 *************************************************************$ */
 #ifndef _HLMain_H_
 #define _HLMain_H_
@@ -193,6 +193,6 @@ extern void HLMain_init(outC_HLMain *outC);
 #endif /* _HLMain_H_ */
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** HLMain.h
-** Generation date: 2026-12-10T16:05:25
+** Generation date: 2026-12-14T11:50:24
 *************************************************************$ */
 

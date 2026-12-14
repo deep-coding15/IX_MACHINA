@@ -1,5 +1,5 @@
 $************** ANSYS(R) SCADE Suite(R) - SCADETOC - Version 2025 R2 (build 20250526T063210) **************
-** Generation date: 2026-12-14T10:46:16
+** Generation date: 2026-12-14T11:50:30
 ** Command: scade -code "C:\Users\tsafa\Downloads\TS_Diagnostic\TS_Diagnostic\TS_Diagnostic.etp" -root HLMain -conf EV3
 *************************************************************$
 *** EV3 Warning (W001): warning msg
@@ -43,6 +43,6 @@ $************** ANSYS(R) SCADE Suite(R) - SCADETOC - Version 2025 R2 (build 2025
   at file C:\Users\tsafa\eclipse-workspace\GOR\src\kcg_assign.h, line 0, character 0
  ~kcg_assign.h
 $************** ANSYS(R) SCADE Suite(R) - SCADETOC - Version 2025 R2 (build 20250526T063210) **************
-** Generation date: 2026-12-14T10:46:19
+** Generation date: 2026-12-14T11:50:30
 ** sc2c.log
 *************************************************************$

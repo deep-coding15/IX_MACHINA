@@ -1,6 +1,6 @@
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-10T16:05:25
+** Generation date: 2026-12-14T11:50:24
 *************************************************************$ */
 
 #include "kcg_consts.h"
@@ -160,7 +160,7 @@ void HLMain(outC_HLMain *outC)
   outC->_L15_SensorModeToInt32_3_ReadSensors_1 = NXT_TEMP_C_ev3_Inputs;
   outC->_L14_SensorModeToInt32_3_ReadSensors_1 = NXT_TEMP_F_ev3_Inputs;
   outC->_L18_SensorModeToInt32_3_ReadSensors_1 = NXT_US_DIST_CM_ev3_Inputs;
-  outC->Mode2_ReadSensors_1 = NXT_US_DIST_CM_HL;
+  outC->Mode2_ReadSensors_1 = US_DIST_MM_HL;
   outC->Mode_SensorModeToInt32_3_ReadSensors_1 = outC->Mode2_ReadSensors_1;
   outC->_L4_SensorModeToInt32_3_ReadSensors_1 =
     outC->Mode_SensorModeToInt32_3_ReadSensors_1;
@@ -743,6 +743,6 @@ void HLMain_reset(outC_HLMain *outC)
 
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** HLMain.c
-** Generation date: 2026-12-10T16:05:25
+** Generation date: 2026-12-14T11:50:24
 *************************************************************$ */
 
