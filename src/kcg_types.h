@@ -1,6 +1,6 @@
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-14T11:50:24
+** Generation date: 2026-12-14T15:47:12
 *************************************************************$ */
 #ifndef _KCG_TYPES_H_
 #define _KCG_TYPES_H_
@@ -204,6 +204,22 @@ typedef enum kcg_tag_SensorMode_HL {
   NXT_TEMP_C_HL,
   NXT_TEMP_F_HL
 } SensorMode_HL;
+/* Drive/State_Machine: */
+typedef enum kcg_tag_SSM_TR_State_Machine {
+  SSM_TR_no_trans_State_Machine,
+  SSM_TR_ARRET_FORWARD_1_ARRET_State_Machine,
+  SSM_TR_ARRET_REVERSE_2_ARRET_State_Machine,
+  SSM_TR_REVERSE_FORWARD_1_REVERSE_State_Machine,
+  SSM_TR_REVERSE_ARRET_2_REVERSE_State_Machine,
+  SSM_TR_FORWARD_REVERSE_1_FORWARD_State_Machine,
+  SSM_TR_FORWARD_ARRET_2_FORWARD_State_Machine
+} SSM_TR_State_Machine;
+/* Drive/State_Machine: */
+typedef enum kcg_tag_SSM_ST_State_Machine {
+  SSM_st_ARRET_State_Machine,
+  SSM_st_REVERSE_State_Machine,
+  SSM_st_FORWARD_State_Machine
+} SSM_ST_State_Machine;
 /* ev3::te_char8/ */
 typedef kcg_char te_char8_ev3[8];
 
@@ -240,6 +256,6 @@ extern kcg_bool kcg_comp_te_char8_ev3(
 #endif /* _KCG_TYPES_H_ */
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** kcg_types.h
-** Generation date: 2026-12-14T11:50:24
+** Generation date: 2026-12-14T15:47:12
 *************************************************************$ */
 

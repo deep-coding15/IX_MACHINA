@@ -1,6 +1,6 @@
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-14T11:50:24
+** Generation date: 2026-12-14T15:47:12
 *************************************************************$ */
 #ifndef _KCG_CONSTS_H_
 #define _KCG_CONSTS_H_
@@ -517,6 +517,6 @@
 #endif /* _KCG_CONSTS_H_ */
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** kcg_consts.h
-** Generation date: 2026-12-14T11:50:24
+** Generation date: 2026-12-14T15:47:12
 *************************************************************$ */
 

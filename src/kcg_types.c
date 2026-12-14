@@ -1,6 +1,6 @@
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-14T11:50:24
+** Generation date: 2026-12-14T15:47:12
 *************************************************************$ */
 
 #include "kcg_types.h"
@@ -33,6 +33,6 @@ kcg_bool kcg_comp_tone_ev3(tone_ev3 *kcg_c1, tone_ev3 *kcg_c2)
 
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** kcg_types.c
-** Generation date: 2026-12-14T11:50:24
+** Generation date: 2026-12-14T15:47:12
 *************************************************************$ */
 

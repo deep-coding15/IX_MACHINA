@@ -1,7 +1,9 @@
 mapping.xml
 kcg_metrics.txt
 HLMain.c
+Drive.c
 HLMain.h
+Drive.h
 kcg_types.h
 kcg_consts.h
 kcg_sensors.h

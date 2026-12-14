@@ -14,10 +14,10 @@
     <Option name="wrap_c_ops" value="#off#"/>
     <Option name="input_file" value="C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/EV3.xscade"/>
     <Option name="input_file" value="C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/HL.xscade"/>
+    <Option name="input_file" value="C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Operator3.xscade"/>
     <Option name="input_file" value="C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Controller1.xscade"/>
     <Option name="input_file" value="C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/HLMain.xscade"/>
     <Option name="input_file" value="C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Testev3.xscade"/>
-    <Option name="input_file" value="C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Operator3.xscade"/>
     <Option name="probes" value="#off#"/>
     <Option name="debug" value="#off#"/>
     <Option name="no_observe" value="#off#"/>
@@ -44,7 +44,6 @@
     <Option name="exp" value="HL::IntToBool"/>
     <Option name="exp" value="HL::ReadSensors"/>
     <Option name="exp" value="HL::ButtonKindToUint8"/>
-    <Option name="exp" value="Drive"/>
     <Option name="exp" value="Controller"/>
     <Option name="exp" value="HL::SensorModeToInt32"/>
     <Option name="exp" value="HL::ButtonIsDown"/>
@@ -52,7 +51,6 @@
     <Option name="target" value="C"/>
     <Option name="root" value="HLMain"/>
     <Option name="auth" value="#off#"/>
-    <ExpNode scadeName="Drive"/>
     <Constant scadeName="SONAR_DISTANCE_MED_NXT" scadeType="int32" targetName="SONAR_DISTANCE_MED_NXT" macroDef="true" targetType="kcg_int32"/>
     <Constant scadeName="SONAR_DISTANCE_MED" scadeType="int32" targetName="SONAR_DISTANCE_MED" macroDef="true" targetType="kcg_int32"/>
     <RootNode scadeName="HLMain" headerFile="HLMain.h" targetCycleFct="HLMain" targetInitFct="HLMain_reset" targetInitializationFct="HLMain_init">
@@ -74,49 +72,16 @@
         <Output scadeName="o_ports_rev" scadeType="int32" targetName="o_ports_rev_Controller_1" targetType="kcg_int32" inCtx="true"/>
         <Output scadeName="o_speed_rev" scadeType="uint8" targetName="o_speed_rev_Controller_1" targetType="kcg_uint8" inCtx="true"/>
         <Output scadeName="o_ports_off" scadeType="int32" targetName="o_ports_off_Controller_1" targetType="kcg_int32" inCtx="true"/>
-        <Local scadeName="_L2" scadeType="uint8" targetName="_L2_Controller_1" targetType="kcg_uint8" inCtx="true"/>
-        <Local scadeName="_L1" scadeType="int32" targetName="_L1_Controller_1" targetType="kcg_int32" inCtx="true"/>
         <Local scadeName="_L3" scadeType="bool" targetName="_L3_Controller_1" targetType="kcg_bool" inCtx="true"/>
         <Local scadeName="_L4" scadeType="int32" targetName="_L4_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L9" scadeType="int32" targetName="_L9_Controller_1" targetType="kcg_int32" inCtx="true"/>
         <Local scadeName="_L7" scadeType="uint8" targetName="_L7_Controller_1" targetType="kcg_uint8" inCtx="true"/>
         <Local scadeName="_L8" scadeType="int32" targetName="_L8_Controller_1" targetType="kcg_int32" inCtx="true"/>
-        <Local scadeName="_L9" scadeType="int32" targetName="_L9_Controller_1" targetType="kcg_int32" inCtx="true"/>
-        <NodeInlining instName="1" scadeName="Drive">
-          <Input scadeName="i_ts" scadeType="bool" targetName="i_ts_Drive_1_Controller_1" targetType="kcg_bool" inCtx="true"/>
-          <Input scadeName="i_ss" scadeType="int32" targetName="i_ss_Drive_1_Controller_1" targetType="kcg_int32" inCtx="true"/>
-          <Output scadeName="o_ports_fw" scadeType="int32" targetName="o_ports_fw_Drive_1_Controller_1" targetType="kcg_int32" inCtx="true"/>
-          <Output scadeName="o_speed_fw" scadeType="uint8" targetName="o_speed_fw_Drive_1_Controller_1" targetType="kcg_uint8" inCtx="true"/>
-          <Output scadeName="o_ports_rev" scadeType="int32" targetName="o_ports_rev_Drive_1_Controller_1" targetType="kcg_int32" inCtx="true"/>
-          <Output scadeName="o_speed_rev" scadeType="uint8" targetName="o_speed_rev_Drive_1_Controller_1" targetType="kcg_uint8" inCtx="true"/>
-          <Output scadeName="o_ports_off" scadeType="int32" targetName="o_ports_off_Drive_1_Controller_1" targetType="kcg_int32" inCtx="true"/>
-          <ActivateIf scadeName="IfBlock1">
-            <Condition targetName="IfBlock1_clock_Drive_1_Controller_1" inCtx="true"/>
-            <Else>
-              <Condition targetName="else_clock_Drive_1_Controller_1_IfBlock1" inCtx="true"/>
-              <Else>
-                <Local scadeName="_L2" scadeType="uint8" targetName="_L2_Drive_1_Controller_1_else_else_IfBlock1" targetType="kcg_uint8" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_false"/>
-                <Local scadeName="_L1" scadeType="int32" targetName="_L1_Drive_1_Controller_1_else_else_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_false"/>
-                <Local scadeName="_L4" scadeType="int32" targetName="_L4_Drive_1_Controller_1_else_else_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_false"/>
-                <Local scadeName="_L3" scadeType="uint8" targetName="_L3_Drive_1_Controller_1_else_else_IfBlock1" targetType="kcg_uint8" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_false"/>
-                <Local scadeName="_L5" scadeType="int32" targetName="_L5_Drive_1_Controller_1_else_else_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_false"/>
-              </Else>
-              <Then>
-                <Local scadeName="_L10" scadeType="uint8" targetName="_L10_Drive_1_Controller_1_then_else_IfBlock1" targetType="kcg_uint8" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_true"/>
-                <Local scadeName="_L9" scadeType="int32" targetName="_L9_Drive_1_Controller_1_then_else_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_true"/>
-                <Local scadeName="_L14" scadeType="uint8" targetName="_L14_Drive_1_Controller_1_then_else_IfBlock1" targetType="kcg_uint8" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_true"/>
-                <Local scadeName="_L13" scadeType="int32" targetName="_L13_Drive_1_Controller_1_then_else_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_true"/>
-                <Local scadeName="_L15" scadeType="int32" targetName="_L15_Drive_1_Controller_1_then_else_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="else_clock_Drive_1_Controller_1_IfBlock1" clockVal="kcg_true"/>
-              </Then>
-            </Else>
-            <Then>
-              <Local scadeName="_L5" scadeType="uint8" targetName="_L5_Drive_1_Controller_1_then_IfBlock1" targetType="kcg_uint8" inCtx="true" clockVar="IfBlock1_clock_Drive_1_Controller_1" clockVal="kcg_true"/>
-              <Local scadeName="_L4" scadeType="int32" targetName="_L4_Drive_1_Controller_1_then_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="IfBlock1_clock_Drive_1_Controller_1" clockVal="kcg_true"/>
-              <Local scadeName="_L6" scadeType="uint8" targetName="_L6_Drive_1_Controller_1_then_IfBlock1" targetType="kcg_uint8" inCtx="true" clockVar="IfBlock1_clock_Drive_1_Controller_1" clockVal="kcg_true"/>
-              <Local scadeName="_L7" scadeType="int32" targetName="_L7_Drive_1_Controller_1_then_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="IfBlock1_clock_Drive_1_Controller_1" clockVal="kcg_true"/>
-              <Local scadeName="_L8" scadeType="int32" targetName="_L8_Drive_1_Controller_1_then_IfBlock1" targetType="kcg_int32" inCtx="true" clockVar="IfBlock1_clock_Drive_1_Controller_1" clockVal="kcg_true"/>
-            </Then>
-          </ActivateIf>
-        </NodeInlining>
+        <Local scadeName="_L2" scadeType="uint8" targetName="_L2_Controller_1" targetType="kcg_uint8" inCtx="true"/>
+        <Local scadeName="_L1" scadeType="int32" targetName="_L1_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <NodeInstance instName="1" scadeName="Drive" refName="Drive">
+          <OutCtxVar targetName="Context_Drive_1_Controller_1"/>
+        </NodeInstance>
       </NodeInlining>
       <NodeInlining instName="1" scadeName="HL::ReadSensors">
         <Input scadeName="Mode1" scadeType="HL::SensorMode" targetName="Mode1_ReadSensors_1" targetType="SensorMode_HL" inCtx="true"/>
@@ -233,11 +198,60 @@
       </NodeInlining>
       <NodeInstance instName="1" scadeName="ev3::Outputs::OnRevSync" refName="OnRevSync_ev3_Outputs"/>
       <NodeInstance instName="1" scadeName="ev3::Outputs::Off" refName="Off_ev3_Outputs"/>
-      <Clock targetName="else_clock_Drive_1_Controller_1_IfBlock1" targetType="kcg_bool" inCtx="true" clockVar="IfBlock1_clock_Drive_1_Controller_1" clockVal="kcg_false"/>
-      <Clock targetName="IfBlock1_clock_Drive_1_Controller_1" targetType="kcg_bool" inCtx="true"/>
       <OutCtxType targetName="outC_HLMain"/>
     </RootNode>
     <ExpNode scadeName="Controller"/>
+    <NoExpNode scadeName="Drive" headerFile="Drive.h" targetCycleFct="Drive" targetInitFct="Drive_reset" targetInitializationFct="Drive_init">
+      <Input scadeName="i_ts" scadeType="bool" targetName="i_ts" targetType="kcg_bool"/>
+      <Input scadeName="i_ss" scadeType="int32" targetName="i_ss" targetType="kcg_int32"/>
+      <Output scadeName="o_ports_fw" scadeType="int32" targetName="o_ports_fw" targetType="kcg_int32" inCtx="true"/>
+      <Output scadeName="o_speed_fw" scadeType="uint8" targetName="o_speed_fw" targetType="kcg_uint8" inCtx="true"/>
+      <Output scadeName="o_ports_rev" scadeType="int32" targetName="o_ports_rev" targetType="kcg_int32" inCtx="true"/>
+      <Output scadeName="o_speed_rev" scadeType="uint8" targetName="o_speed_rev" targetType="kcg_uint8" inCtx="true"/>
+      <Output scadeName="o_ports_off" scadeType="int32" targetName="o_ports_off" targetType="kcg_int32" inCtx="true"/>
+      <Automaton scadeName="State_Machine" targetStatesType="SSM_ST_State_Machine" targetTransitionsType="SSM_TR_State_Machine">
+        <State scadeName="ARRET" targetName="SSM_st_ARRET_State_Machine">
+          <Fork priority="1">
+            <Condition/>
+            <Transition targetName="SSM_TR_ARRET_FORWARD_1_ARRET_State_Machine" scadeDest="FORWARD" kind="strong"/>
+          </Fork>
+          <Fork priority="2">
+            <Condition/>
+            <Transition targetName="SSM_TR_ARRET_REVERSE_2_ARRET_State_Machine" scadeDest="REVERSE" kind="strong"/>
+          </Fork>
+        </State>
+        <State scadeName="REVERSE" targetName="SSM_st_REVERSE_State_Machine">
+          <Fork priority="1">
+            <Condition/>
+            <Transition targetName="SSM_TR_REVERSE_FORWARD_1_REVERSE_State_Machine" scadeDest="FORWARD" kind="strong"/>
+          </Fork>
+          <Fork priority="2">
+            <Condition/>
+            <Transition targetName="SSM_TR_REVERSE_ARRET_2_REVERSE_State_Machine" scadeDest="ARRET" kind="strong"/>
+          </Fork>
+        </State>
+        <State scadeName="FORWARD" targetName="SSM_st_FORWARD_State_Machine">
+          <Fork priority="1">
+            <Condition/>
+            <Transition targetName="SSM_TR_FORWARD_REVERSE_1_FORWARD_State_Machine" scadeDest="REVERSE" kind="strong"/>
+          </Fork>
+          <Fork priority="2">
+            <Condition/>
+            <Transition targetName="SSM_TR_FORWARD_ARRET_2_FORWARD_State_Machine" scadeDest="ARRET" kind="strong"/>
+          </Fork>
+        </State>
+        <ActiveState targetName="State_Machine_state_act" inCtx="true"/>
+        <SelectedState targetName="State_Machine_state_sel" inCtx="true"/>
+        <NextState targetName="State_Machine_state_nxt" inCtx="true" mem="true"/>
+        <ResetActiveState targetName="State_Machine_reset_act" inCtx="true" mem="true"/>
+        <ResetNextState targetName="State_Machine_reset_nxt" inCtx="true" mem="true"/>
+        <StrongTransition targetName="State_Machine_fired_strong" inCtx="true"/>
+        <WeakTransition targetName="State_Machine_fired" inCtx="true"/>
+      </Automaton>
+      <Memory targetName="State_Machine_state_nxt" targetType="SSM_ST_State_Machine" inCtx="true"/>
+      <Memory targetName="State_Machine_reset_nxt" targetType="kcg_bool" inCtx="true"/>
+      <OutCtxType targetName="outC_Drive"/>
+    </NoExpNode>
     <Package scadeName="HL">
       <EnumType scadeName="ButtonKind" targetName="ButtonKind_HL">
         <EnumVal scadeName="LEFT" targetName="LEFT_HL"/>

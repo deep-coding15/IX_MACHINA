@@ -4,6 +4,7 @@
 
 # Add inputs and outputs from these tool invocations to the build variables 
 C_SRCS += \
+../src/Drive.c \
 ../src/EV3_map_library.c \
 ../src/HLMain.c \
 ../src/kcg_consts.c \
@@ -11,6 +12,7 @@ C_SRCS += \
 ../src/main.c 
 
 C_DEPS += \
+./src/Drive.d \
 ./src/EV3_map_library.d \
 ./src/HLMain.d \
 ./src/kcg_consts.d \
@@ -18,6 +20,7 @@ C_DEPS += \
 ./src/main.d 
 
 OBJS += \
+./src/Drive.o \
 ./src/EV3_map_library.o \
 ./src/HLMain.o \
 ./src/kcg_consts.o \
@@ -37,7 +40,7 @@ src/%.o: ../src/%.c src/subdir.mk
 clean: clean-src
 
 clean-src:
-	-$(RM) ./src/EV3_map_library.d ./src/EV3_map_library.o ./src/HLMain.d ./src/HLMain.o ./src/kcg_consts.d ./src/kcg_consts.o ./src/kcg_types.d ./src/kcg_types.o ./src/main.d ./src/main.o
+	-$(RM) ./src/Drive.d ./src/Drive.o ./src/EV3_map_library.d ./src/EV3_map_library.o ./src/HLMain.d ./src/HLMain.o ./src/kcg_consts.d ./src/kcg_consts.o ./src/kcg_types.d ./src/kcg_types.o ./src/main.d ./src/main.o
 
 .PHONY: clean-src
 

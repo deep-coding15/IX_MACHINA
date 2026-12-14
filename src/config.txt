@@ -1,8 +1,8 @@
--target_dir "C:/Users/tsafa/eclipse-workspace/GOR/src" -exp HL::ButtonIsDown,HL::SensorModeToInt32,Controller,Drive,HL::ButtonKindToUint8,HL::ReadSensors,HL::IntToBool,HL::ButtonIsUp -observe HL::ButtonIsDown,HL::SensorModeToInt32,Controller,Drive,HL::ButtonKindToUint8,HL::ReadSensors,HL::IntToBool,HLMain,HL::ButtonIsUp -target C -name_length 200 -significance_length 31 -user_config "./user_macros.h" 
+-target_dir "C:/Users/tsafa/eclipse-workspace/GOR/src" -exp HL::ButtonIsDown,HL::SensorModeToInt32,Controller,HL::ButtonKindToUint8,HL::ReadSensors,HL::IntToBool,HL::ButtonIsUp -observe HL::ButtonIsDown,HL::SensorModeToInt32,Controller,Drive,HL::ButtonKindToUint8,HL::ReadSensors,HL::IntToBool,HLMain,HL::ButtonIsUp -target C -name_length 200 -significance_length 31 -user_config "./user_macros.h" 
 -root HLMain
-"C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Operator3.xscade"
 "C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Testev3.xscade"
 "C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/HLMain.xscade"
 "C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Controller1.xscade"
+"C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Operator3.xscade"
 "C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/HL.xscade"
 "C:/Program Files/ANSYS Inc/v252/SCADE/SCADE/libraries/SC65/libev3/EV3.xscade"

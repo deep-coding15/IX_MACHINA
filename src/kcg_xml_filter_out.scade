@@ -1,76 +1,7 @@
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-14T11:50:22
+** Generation date: 2026-12-14T15:47:10
 *************************************************************$ */
-
-/* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Operator3.xscade */
-function Drive(i_ts : bool; i_ss : int32)
-  returns (
-    o_ports_fw : int32;
-    o_speed_fw : uint8;
-    o_ports_rev : int32;
-    o_speed_rev : uint8;
-    o_ports_off : int32)
-let
-  activate IfBlock1 if i_ts #17 and i_ss #22 < SONAR_DISTANCE_MED
-    then var
-      _L5 : uint8;
-      _L4 : int32;
-      _L6 : uint8;
-      _L7 : int32;
-      _L8 : int32;
-    let
-      o_ports_fw= _L4;
-      o_speed_fw= _L5;
-      _L4= ev3::Outputs::OUT_A;
-      _L5= ev3::Outputs::NO_SPEED;
-      o_ports_rev= _L7;
-      o_speed_rev= _L6;
-      _L6= ev3::Outputs::MAX_SPEED;
-      _L7= ev3::Outputs::OUT_BC;
-      _L8= ev3::Outputs::OUT_A;
-      o_ports_off= _L8;
-    tel
-    else if i_ts
-    then var
-      _L10 : uint8;
-      _L9 : int32;
-      _L14 : uint8;
-      _L13 : int32;
-      _L15 : int32;
-    let
-      _L9= ev3::Outputs::OUT_BC;
-      o_speed_fw= _L10;
-      _L10= ev3::Outputs::AVG_SPEED;
-      o_ports_fw= _L9;
-      _L13= ev3::Outputs::OUT_A;
-      _L14= ev3::Outputs::NO_SPEED;
-      o_speed_rev= _L14;
-      o_ports_rev= _L13;
-      o_ports_off= _L15;
-      _L15= ev3::Outputs::OUT_A;
-    tel
-    else var
-      _L2 : uint8;
-      _L1 : int32;
-      _L4 : int32;
-      _L3 : uint8;
-      _L5 : int32;
-    let
-      _L1= ev3::Outputs::OUT_BC;
-      _L2= ev3::Outputs::NO_SPEED;
-      o_ports_fw= _L1;
-      o_speed_fw= _L2;
-      _L3= ev3::Outputs::NO_SPEED;
-      o_speed_rev= _L3;
-      _L4= ev3::Outputs::OUT_A;
-      o_ports_rev= _L4;
-      o_ports_off= _L5;
-      _L5= ev3::Outputs::OUT_BC;
-    tel
-  returns ..;
-tel
-
 
 /* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Testev3.xscade */
 const SONAR_DISTANCE_MED_NXT : int32 = 1275;
@@ -79,7 +10,7 @@ const SONAR_DISTANCE_MED : int32 = 100;
 
 
 /* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/HLMain.xscade */
-function HLMain() returns ()
+node HLMain() returns ()
 var
   _L14 : uint8;
   _L12 : int32;
@@ -105,7 +36,7 @@ tel
 
 
 /* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Controller1.xscade */
-function Controller(i_ts : bool; i_ss : int32)
+node Controller(i_ts : bool; i_ss : int32)
   returns (
     o_ports_fw : int32;
     o_speed_fw : uint8;
@@ -113,15 +44,14 @@ function Controller(i_ts : bool; i_ss : int32)
     o_speed_rev : uint8;
     o_ports_off : int32)
 var
-  _L2 : uint8;
-  _L1 : int32;
   _L3 : bool;
   _L4 : int32;
+  _L9 : int32;
   _L7 : uint8;
   _L8 : int32;
-  _L9 : int32;
+  _L2 : uint8;
+  _L1 : int32;
 let
-  _L1, _L2, _L8, _L7, _L9= #1 Drive(_L3, _L4);
   _L3= i_ts;
   _L4= i_ss;
   o_ports_fw= _L1;
@@ -129,6 +59,57 @@ let
   o_ports_rev= _L8;
   o_speed_rev= _L7;
   o_ports_off= _L9;
+  _L1, _L2, _L8, _L7, _L9= #1 Drive(_L3, _L4);
+tel
+
+
+/* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Operator3.xscade */
+node Drive(i_ts : bool; i_ss : int32)
+  returns (
+    o_ports_fw : int32;
+    o_speed_fw : uint8;
+    o_ports_rev : int32;
+    o_speed_rev : uint8;
+    o_ports_off : int32)
+let
+
+  automaton State_Machine
+    initial state ARRET
+      unless
+        if i_ts #18 and i_ss #1 >= SONAR_DISTANCE_MED restart FORWARD;
+        if i_ts #20 and i_ss #23 < SONAR_DISTANCE_MED restart REVERSE;
+      let
+        o_ports_fw= ev3::Outputs::OUT_BC;
+        o_speed_fw= ev3::Outputs::NO_SPEED;
+        o_ports_rev= ev3::Outputs::OUT_A;
+        o_speed_rev= ev3::Outputs::NO_SPEED;
+        o_ports_off= ev3::Outputs::OUT_BC;
+      tel
+
+    state REVERSE
+      unless
+        if i_ts #19 and i_ss #2 >= SONAR_DISTANCE_MED restart FORWARD;
+        if #2 not i_ts restart ARRET;
+      let
+        o_ports_fw= ev3::Outputs::OUT_A;
+        o_speed_fw= ev3::Outputs::NO_SPEED;
+        o_ports_rev= ev3::Outputs::OUT_BC;
+        o_speed_rev= ev3::Outputs::MAX_SPEED;
+        o_ports_off= ev3::Outputs::OUT_A;
+      tel
+
+    state FORWARD
+      unless
+        if i_ts #21 and i_ss #24 < SONAR_DISTANCE_MED restart REVERSE;
+        if #1 not i_ts restart ARRET;
+      let
+        o_ports_fw= ev3::Outputs::OUT_BC;
+        o_speed_fw= ev3::Outputs::AVG_SPEED;
+        o_ports_rev= ev3::Outputs::OUT_A;
+        o_speed_rev= ev3::Outputs::NO_SPEED;
+        o_ports_off= ev3::Outputs::OUT_A;
+      tel
+  returns ..;
 tel
 
 
@@ -741,5 +722,5 @@ end;
 
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** -
-** Generation date: 2026-12-14T11:50:22
+** Generation date: 2026-12-14T15:47:10
 *************************************************************$ */
