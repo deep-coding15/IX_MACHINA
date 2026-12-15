@@ -1,12 +1,14 @@
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-14T15:47:10
+** Generation date: 2026-12-15T15:07:39
 *************************************************************$ */
 
 /* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Testev3.xscade */
 const SONAR_DISTANCE_MED_NXT : int32 = 1275;
 
 const SONAR_DISTANCE_MED : int32 = 100;
+
+const SEUIL_NOIR : int32 = 30;
 
 
 /* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/HLMain.xscade */
@@ -23,20 +25,20 @@ var
   _L33 : int32;
   _L35 : int32;
 let
-  _L12, _L14, _L33, _L34, _L35= #1 Controller(_L32, _L17);
+  _L12, _L14, _L33, _L34, _L35= #1 Controller(_L32, _L18, _L19);
   _L16, _L17, _L18, _L19=
-    #1 HL::ReadSensors(HL::TOUCH_PRESS, HL::US_DIST_MM, HL::NO_SEN, HL::NO_SEN);
+    #1 HL::ReadSensors(HL::TOUCH_PRESS, HL::NO_SEN, HL::COL_REFLECT,
+      HL::COL_REFLECT);
   ()= #1 ev3::Outputs::OnFwdSync(_L12, _L14);
-  _= _L18;
-  _= _L19;
   _L32= #1 HL::IntToBool(_L16);
   ()= #1 ev3::Outputs::OnRevSync(_L33, _L34);
   ()= #1 ev3::Outputs::Off(_L35);
+  _= _L17;
 tel
 
 
 /* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Controller1.xscade */
-node Controller(i_ts : bool; i_ss : int32)
+node Controller(i_ts : bool; i_cg : int32; i_cd : int32)
   returns (
     o_ports_fw : int32;
     o_speed_fw : uint8;
@@ -45,39 +47,42 @@ node Controller(i_ts : bool; i_ss : int32)
     o_ports_off : int32)
 var
   _L3 : bool;
-  _L4 : int32;
   _L9 : int32;
   _L7 : uint8;
   _L8 : int32;
   _L2 : uint8;
   _L1 : int32;
+  _L10 : int32;
+  _L11 : int32;
 let
   _L3= i_ts;
-  _L4= i_ss;
   o_ports_fw= _L1;
   o_speed_fw= _L2;
   o_ports_rev= _L8;
   o_speed_rev= _L7;
   o_ports_off= _L9;
-  _L1, _L2, _L8, _L7, _L9= #1 Drive(_L3, _L4);
+  _L1, _L2, _L8, _L7, _L9= #1 Drive(_L3, _L10, _L11);
+  _L10= i_cg;
+  _L11= i_cd;
 tel
 
 
 /* xscade source: C:/Users/tsafa/Downloads/TS_Diagnostic/TS_Diagnostic/Operator3.xscade */
-node Drive(i_ts : bool; i_ss : int32)
+node Drive(i_ts : bool; i_cg : int32; i_cd : int32)
   returns (
     o_ports_fw : int32;
     o_speed_fw : uint8;
     o_ports_rev : int32;
     o_speed_rev : uint8;
     o_ports_off : int32)
+var
+  en_marche : bool;
 let
 
   automaton State_Machine
     initial state ARRET
       unless
-        if i_ts #18 and i_ss #1 >= SONAR_DISTANCE_MED restart FORWARD;
-        if i_ts #20 and i_ss #23 < SONAR_DISTANCE_MED restart REVERSE;
+        if en_marche restart FORWARD;
       let
         o_ports_fw= ev3::Outputs::OUT_BC;
         o_speed_fw= ev3::Outputs::NO_SPEED;
@@ -86,28 +91,85 @@ let
         o_ports_off= ev3::Outputs::OUT_BC;
       tel
 
-    state REVERSE
-      unless
-        if i_ts #19 and i_ss #2 >= SONAR_DISTANCE_MED restart FORWARD;
-        if #2 not i_ts restart ARRET;
-      let
-        o_ports_fw= ev3::Outputs::OUT_A;
-        o_speed_fw= ev3::Outputs::NO_SPEED;
-        o_ports_rev= ev3::Outputs::OUT_BC;
-        o_speed_rev= ev3::Outputs::MAX_SPEED;
-        o_ports_off= ev3::Outputs::OUT_A;
-      tel
-
     state FORWARD
       unless
-        if i_ts #21 and i_ss #24 < SONAR_DISTANCE_MED restart REVERSE;
-        if #1 not i_ts restart ARRET;
+        if #5 not en_marche restart ARRET;
       let
-        o_ports_fw= ev3::Outputs::OUT_BC;
-        o_speed_fw= ev3::Outputs::AVG_SPEED;
-        o_ports_rev= ev3::Outputs::OUT_A;
-        o_speed_rev= ev3::Outputs::NO_SPEED;
-        o_ports_off= ev3::Outputs::OUT_A;
+
+        automaton SM2
+          initial state RIGHT
+            unless
+              if i_cg #25 < SEUIL_NOIR #22 and i_cd #3 >= SEUIL_NOIR
+                restart LEFT;
+              if i_cd #27 < SEUIL_NOIR #24 and i_cg #5 >= SEUIL_NOIR
+                restart RIGHT_BLACK;
+            let
+              o_ports_fw= ev3::Outputs::OUT_BC;
+              o_speed_fw= ev3::Outputs::AVG_SPEED;
+              o_ports_rev= ev3::Outputs::OUT_A;
+              o_speed_rev= ev3::Outputs::NO_SPEED;
+              o_ports_off= ev3::Outputs::OUT_A;
+            tel
+
+          state LEFT
+            unless
+              if i_cd #28 < SEUIL_NOIR #25 and i_cg #6 >= SEUIL_NOIR
+                restart RIGHT_BLACK;
+              if i_cg #29 < SEUIL_NOIR #26 and i_cd #30 < SEUIL_NOIR #1 or
+              i_cg #7 >= SEUIL_NOIR #27 and i_cd #8 >= SEUIL_NOIR restart RIGHT;
+            let
+              o_ports_fw= ev3::Outputs::OUT_C;
+              o_speed_fw= ev3::Outputs::AVG_SPEED;
+              o_ports_rev= ev3::Outputs::OUT_A;
+              o_speed_rev= ev3::Outputs::NO_SPEED;
+              o_ports_off= ev3::Outputs::OUT_B;
+            tel
+
+          state RIGHT_BLACK
+            unless
+              if i_cg #26 < SEUIL_NOIR #23 and i_cd #4 >= SEUIL_NOIR
+                restart LEFT;
+              if i_cg #31 < SEUIL_NOIR #28 and i_cd #32 < SEUIL_NOIR #2 or
+              i_cg #9 >= SEUIL_NOIR #29 and i_cd #10 >= SEUIL_NOIR
+                restart RIGHT;
+            let
+              o_ports_fw= ev3::Outputs::OUT_B;
+              o_speed_fw= ev3::Outputs::AVG_SPEED;
+              o_ports_rev= ev3::Outputs::OUT_A;
+              o_speed_rev= ev3::Outputs::NO_SPEED;
+              o_ports_off= ev3::Outputs::OUT_C;
+            tel
+        returns ..;
+      tel
+  returns ..;
+
+  automaton SM3
+    initial state ARRET_R
+      unless
+        if i_ts restart MARCHE_P;
+      let
+        en_marche= false;
+      tel
+
+    state MARCHE_P
+      unless
+        if #3 not i_ts restart MARCHE_R;
+      let
+        en_marche= true;
+      tel
+
+    state MARCHE_R
+      unless
+        if i_ts restart ARRET_P;
+      let
+        en_marche= true;
+      tel
+
+    state ARRET_P
+      unless
+        if #4 not i_ts restart ARRET_R;
+      let
+        en_marche= false;
       tel
   returns ..;
 tel
@@ -722,5 +784,5 @@ end;
 
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** -
-** Generation date: 2026-12-14T15:47:10
+** Generation date: 2026-12-15T15:07:39
 *************************************************************$ */

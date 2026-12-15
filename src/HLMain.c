@@ -1,6 +1,6 @@
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-14T15:47:12
+** Generation date: 2026-12-15T15:07:42
 *************************************************************$ */
 
 #include "kcg_consts.h"
@@ -15,10 +15,7 @@ void HLMain(outC_HLMain *outC)
   kcg_int32 _2_op_call_ReadSensors_1;
   kcg_int32 _3_op_call_ReadSensors_1;
   kcg_int32 noname;
-  kcg_int32 _4_noname;
 
-  outC->_L9_IntToBool_1_int32 = kcg_true;
-  outC->_L11_IntToBool_1_int32 = kcg_false;
   outC->_L1_SensorModeToInt32_2_ReadSensors_1 = TOUCH_PRESS_ev3_Inputs;
   outC->_L5_SensorModeToInt32_2_ReadSensors_1 = NO_SEN_ev3_Inputs;
   outC->_L6_SensorModeToInt32_2_ReadSensors_1 = COL_REFLECT_ev3_Inputs;
@@ -122,7 +119,7 @@ void HLMain(outC_HLMain *outC)
   outC->_L15_SensorModeToInt32_3_ReadSensors_1 = NXT_TEMP_C_ev3_Inputs;
   outC->_L14_SensorModeToInt32_3_ReadSensors_1 = NXT_TEMP_F_ev3_Inputs;
   outC->_L18_SensorModeToInt32_3_ReadSensors_1 = NXT_US_DIST_CM_ev3_Inputs;
-  outC->Mode2_ReadSensors_1 = US_DIST_MM_HL;
+  outC->Mode2_ReadSensors_1 = NO_SEN_HL;
   outC->Mode_SensorModeToInt32_3_ReadSensors_1 = outC->Mode2_ReadSensors_1;
   outC->_L4_SensorModeToInt32_3_ReadSensors_1 =
     outC->Mode_SensorModeToInt32_3_ReadSensors_1;
@@ -210,7 +207,7 @@ void HLMain(outC_HLMain *outC)
   outC->_L15_SensorModeToInt32_4_ReadSensors_1 = NXT_TEMP_C_ev3_Inputs;
   outC->_L14_SensorModeToInt32_4_ReadSensors_1 = NXT_TEMP_F_ev3_Inputs;
   outC->_L18_SensorModeToInt32_4_ReadSensors_1 = NXT_US_DIST_CM_ev3_Inputs;
-  outC->Mode3_ReadSensors_1 = NO_SEN_HL;
+  outC->Mode3_ReadSensors_1 = COL_REFLECT_HL;
   outC->Mode_SensorModeToInt32_4_ReadSensors_1 = outC->Mode3_ReadSensors_1;
   outC->_L4_SensorModeToInt32_4_ReadSensors_1 =
     outC->Mode_SensorModeToInt32_4_ReadSensors_1;
@@ -298,7 +295,7 @@ void HLMain(outC_HLMain *outC)
   outC->_L15_SensorModeToInt32_5_ReadSensors_1 = NXT_TEMP_C_ev3_Inputs;
   outC->_L14_SensorModeToInt32_5_ReadSensors_1 = NXT_TEMP_F_ev3_Inputs;
   outC->_L18_SensorModeToInt32_5_ReadSensors_1 = NXT_US_DIST_CM_ev3_Inputs;
-  outC->Mode4_ReadSensors_1 = NO_SEN_HL;
+  outC->Mode4_ReadSensors_1 = COL_REFLECT_HL;
   outC->Mode_SensorModeToInt32_5_ReadSensors_1 = outC->Mode4_ReadSensors_1;
   outC->_L4_SensorModeToInt32_5_ReadSensors_1 =
     outC->Mode_SensorModeToInt32_5_ReadSensors_1;
@@ -377,6 +374,20 @@ void HLMain(outC_HLMain *outC)
       _2_op_call_ReadSensors_1,
       _1_op_call_ReadSensors_1,
       op_call_ReadSensors_1);
+  outC->_L5_ReadSensors_1 = /* @2/_L5=(ev3::Inputs::readSensor#1)/ */
+    readSensor_ev3_Inputs(outC->_L10_ReadSensors_1, IN_4_ev3_Inputs);
+  outC->S4_ReadSensors_1 = outC->_L5_ReadSensors_1;
+  outC->_L19 = outC->S4_ReadSensors_1;
+  outC->i_cd_Controller_1 = outC->_L19;
+  outC->_L11_Controller_1 = outC->i_cd_Controller_1;
+  outC->_L8_ReadSensors_1 = /* @2/_L8=(ev3::Inputs::readSensor#4)/ */
+    readSensor_ev3_Inputs(outC->_L10_ReadSensors_1, IN_3_ev3_Inputs);
+  outC->S3_ReadSensors_1 = outC->_L8_ReadSensors_1;
+  outC->_L18 = outC->S3_ReadSensors_1;
+  outC->i_cg_Controller_1 = outC->_L18;
+  outC->_L10_Controller_1 = outC->i_cg_Controller_1;
+  outC->_L9_IntToBool_1_int32 = kcg_true;
+  outC->_L11_IntToBool_1_int32 = kcg_false;
   outC->_L7_ReadSensors_1 = /* @2/_L7=(ev3::Inputs::readSensor#3)/ */
     readSensor_ev3_Inputs(outC->_L10_ReadSensors_1, IN_1_ev3_Inputs);
   outC->S1_ReadSensors_1 = outC->_L7_ReadSensors_1;
@@ -396,16 +407,11 @@ void HLMain(outC_HLMain *outC)
   outC->_L32 = outC->oUT_IntToBool_1_int32;
   outC->i_ts_Controller_1 = outC->_L32;
   outC->_L3_Controller_1 = outC->i_ts_Controller_1;
-  outC->_L6_ReadSensors_1 = /* @2/_L6=(ev3::Inputs::readSensor#2)/ */
-    readSensor_ev3_Inputs(outC->_L10_ReadSensors_1, IN_2_ev3_Inputs);
-  outC->S2_ReadSensors_1 = outC->_L6_ReadSensors_1;
-  outC->_L17 = outC->S2_ReadSensors_1;
-  outC->i_ss_Controller_1 = outC->_L17;
-  outC->_L4_Controller_1 = outC->i_ss_Controller_1;
   /* @1/_L1=(Drive#1)/ */
   Drive(
     outC->_L3_Controller_1,
-    outC->_L4_Controller_1,
+    outC->_L10_Controller_1,
+    outC->_L11_Controller_1,
     &outC->Context_Drive_1_Controller_1);
   outC->_L1_Controller_1 = outC->Context_Drive_1_Controller_1.o_ports_fw;
   outC->_L2_Controller_1 = outC->Context_Drive_1_Controller_1.o_speed_fw;
@@ -417,22 +423,17 @@ void HLMain(outC_HLMain *outC)
   outC->o_ports_rev_Controller_1 = outC->_L8_Controller_1;
   outC->o_speed_fw_Controller_1 = outC->_L2_Controller_1;
   outC->o_ports_fw_Controller_1 = outC->_L1_Controller_1;
-  outC->_L5_ReadSensors_1 = /* @2/_L5=(ev3::Inputs::readSensor#1)/ */
-    readSensor_ev3_Inputs(outC->_L10_ReadSensors_1, IN_4_ev3_Inputs);
-  outC->S4_ReadSensors_1 = outC->_L5_ReadSensors_1;
-  outC->_L8_ReadSensors_1 = /* @2/_L8=(ev3::Inputs::readSensor#4)/ */
-    readSensor_ev3_Inputs(outC->_L10_ReadSensors_1, IN_3_ev3_Inputs);
-  outC->S3_ReadSensors_1 = outC->_L8_ReadSensors_1;
+  outC->_L6_ReadSensors_1 = /* @2/_L6=(ev3::Inputs::readSensor#2)/ */
+    readSensor_ev3_Inputs(outC->_L10_ReadSensors_1, IN_2_ev3_Inputs);
+  outC->S2_ReadSensors_1 = outC->_L6_ReadSensors_1;
+  outC->_L17 = outC->S2_ReadSensors_1;
+  noname = outC->_L17;
   outC->_L35 = outC->o_ports_off_Controller_1;
   /* _=(ev3::Outputs::Off#1)/ */ Off_ev3_Outputs(outC->_L35);
   outC->_L33 = outC->o_ports_rev_Controller_1;
   outC->_L34 = outC->o_speed_rev_Controller_1;
   /* _=(ev3::Outputs::OnRevSync#1)/ */
   OnRevSync_ev3_Outputs(outC->_L33, outC->_L34);
-  outC->_L19 = outC->S4_ReadSensors_1;
-  _4_noname = outC->_L19;
-  outC->_L18 = outC->S3_ReadSensors_1;
-  noname = outC->_L18;
   outC->_L12 = outC->o_ports_fw_Controller_1;
   outC->_L14 = outC->o_speed_fw_Controller_1;
   /* _=(ev3::Outputs::OnFwdSync#1)/ */
@@ -548,14 +549,16 @@ void HLMain_init(outC_HLMain *outC)
   outC->S3_ReadSensors_1 = kcg_lit_int32(0);
   outC->S4_ReadSensors_1 = kcg_lit_int32(0);
   outC->_L3_Controller_1 = kcg_true;
-  outC->_L4_Controller_1 = kcg_lit_int32(0);
   outC->_L9_Controller_1 = kcg_lit_int32(0);
   outC->_L7_Controller_1 = kcg_lit_uint8(0);
   outC->_L8_Controller_1 = kcg_lit_int32(0);
   outC->_L2_Controller_1 = kcg_lit_uint8(0);
   outC->_L1_Controller_1 = kcg_lit_int32(0);
+  outC->_L10_Controller_1 = kcg_lit_int32(0);
+  outC->_L11_Controller_1 = kcg_lit_int32(0);
   outC->i_ts_Controller_1 = kcg_true;
-  outC->i_ss_Controller_1 = kcg_lit_int32(0);
+  outC->i_cg_Controller_1 = kcg_lit_int32(0);
+  outC->i_cd_Controller_1 = kcg_lit_int32(0);
   outC->o_ports_fw_Controller_1 = kcg_lit_int32(0);
   outC->o_speed_fw_Controller_1 = kcg_lit_uint8(0);
   outC->o_ports_rev_Controller_1 = kcg_lit_int32(0);
@@ -586,6 +589,6 @@ void HLMain_reset(outC_HLMain *outC)
 
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** HLMain.c
-** Generation date: 2026-12-14T15:47:12
+** Generation date: 2026-12-15T15:07:42
 *************************************************************$ */
 

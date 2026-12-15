@@ -53,6 +53,7 @@
     <Option name="auth" value="#off#"/>
     <Constant scadeName="SONAR_DISTANCE_MED_NXT" scadeType="int32" targetName="SONAR_DISTANCE_MED_NXT" macroDef="true" targetType="kcg_int32"/>
     <Constant scadeName="SONAR_DISTANCE_MED" scadeType="int32" targetName="SONAR_DISTANCE_MED" macroDef="true" targetType="kcg_int32"/>
+    <Constant scadeName="SEUIL_NOIR" scadeType="int32" targetName="SEUIL_NOIR" macroDef="true" targetType="kcg_int32"/>
     <RootNode scadeName="HLMain" headerFile="HLMain.h" targetCycleFct="HLMain" targetInitFct="HLMain_reset" targetInitializationFct="HLMain_init">
       <Local scadeName="_L14" scadeType="uint8" targetName="_L14" targetType="kcg_uint8" inCtx="true"/>
       <Local scadeName="_L12" scadeType="int32" targetName="_L12" targetType="kcg_int32" inCtx="true"/>
@@ -66,19 +67,21 @@
       <Local scadeName="_L35" scadeType="int32" targetName="_L35" targetType="kcg_int32" inCtx="true"/>
       <NodeInlining instName="1" scadeName="Controller">
         <Input scadeName="i_ts" scadeType="bool" targetName="i_ts_Controller_1" targetType="kcg_bool" inCtx="true"/>
-        <Input scadeName="i_ss" scadeType="int32" targetName="i_ss_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <Input scadeName="i_cg" scadeType="int32" targetName="i_cg_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <Input scadeName="i_cd" scadeType="int32" targetName="i_cd_Controller_1" targetType="kcg_int32" inCtx="true"/>
         <Output scadeName="o_ports_fw" scadeType="int32" targetName="o_ports_fw_Controller_1" targetType="kcg_int32" inCtx="true"/>
         <Output scadeName="o_speed_fw" scadeType="uint8" targetName="o_speed_fw_Controller_1" targetType="kcg_uint8" inCtx="true"/>
         <Output scadeName="o_ports_rev" scadeType="int32" targetName="o_ports_rev_Controller_1" targetType="kcg_int32" inCtx="true"/>
         <Output scadeName="o_speed_rev" scadeType="uint8" targetName="o_speed_rev_Controller_1" targetType="kcg_uint8" inCtx="true"/>
         <Output scadeName="o_ports_off" scadeType="int32" targetName="o_ports_off_Controller_1" targetType="kcg_int32" inCtx="true"/>
         <Local scadeName="_L3" scadeType="bool" targetName="_L3_Controller_1" targetType="kcg_bool" inCtx="true"/>
-        <Local scadeName="_L4" scadeType="int32" targetName="_L4_Controller_1" targetType="kcg_int32" inCtx="true"/>
         <Local scadeName="_L9" scadeType="int32" targetName="_L9_Controller_1" targetType="kcg_int32" inCtx="true"/>
         <Local scadeName="_L7" scadeType="uint8" targetName="_L7_Controller_1" targetType="kcg_uint8" inCtx="true"/>
         <Local scadeName="_L8" scadeType="int32" targetName="_L8_Controller_1" targetType="kcg_int32" inCtx="true"/>
         <Local scadeName="_L2" scadeType="uint8" targetName="_L2_Controller_1" targetType="kcg_uint8" inCtx="true"/>
         <Local scadeName="_L1" scadeType="int32" targetName="_L1_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L10" scadeType="int32" targetName="_L10_Controller_1" targetType="kcg_int32" inCtx="true"/>
+        <Local scadeName="_L11" scadeType="int32" targetName="_L11_Controller_1" targetType="kcg_int32" inCtx="true"/>
         <NodeInstance instName="1" scadeName="Drive" refName="Drive">
           <OutCtxVar targetName="Context_Drive_1_Controller_1"/>
         </NodeInstance>
@@ -203,41 +206,64 @@
     <ExpNode scadeName="Controller"/>
     <NoExpNode scadeName="Drive" headerFile="Drive.h" targetCycleFct="Drive" targetInitFct="Drive_reset" targetInitializationFct="Drive_init">
       <Input scadeName="i_ts" scadeType="bool" targetName="i_ts" targetType="kcg_bool"/>
-      <Input scadeName="i_ss" scadeType="int32" targetName="i_ss" targetType="kcg_int32"/>
+      <Input scadeName="i_cg" scadeType="int32" targetName="i_cg" targetType="kcg_int32"/>
+      <Input scadeName="i_cd" scadeType="int32" targetName="i_cd" targetType="kcg_int32"/>
       <Output scadeName="o_ports_fw" scadeType="int32" targetName="o_ports_fw" targetType="kcg_int32" inCtx="true"/>
       <Output scadeName="o_speed_fw" scadeType="uint8" targetName="o_speed_fw" targetType="kcg_uint8" inCtx="true"/>
       <Output scadeName="o_ports_rev" scadeType="int32" targetName="o_ports_rev" targetType="kcg_int32" inCtx="true"/>
       <Output scadeName="o_speed_rev" scadeType="uint8" targetName="o_speed_rev" targetType="kcg_uint8" inCtx="true"/>
       <Output scadeName="o_ports_off" scadeType="int32" targetName="o_ports_off" targetType="kcg_int32" inCtx="true"/>
+      <Local scadeName="en_marche" scadeType="bool" targetName="en_marche" targetType="kcg_bool" inCtx="true"/>
       <Automaton scadeName="State_Machine" targetStatesType="SSM_ST_State_Machine" targetTransitionsType="SSM_TR_State_Machine">
         <State scadeName="ARRET" targetName="SSM_st_ARRET_State_Machine">
           <Fork priority="1">
             <Condition/>
             <Transition targetName="SSM_TR_ARRET_FORWARD_1_ARRET_State_Machine" scadeDest="FORWARD" kind="strong"/>
           </Fork>
-          <Fork priority="2">
-            <Condition/>
-            <Transition targetName="SSM_TR_ARRET_REVERSE_2_ARRET_State_Machine" scadeDest="REVERSE" kind="strong"/>
-          </Fork>
-        </State>
-        <State scadeName="REVERSE" targetName="SSM_st_REVERSE_State_Machine">
-          <Fork priority="1">
-            <Condition/>
-            <Transition targetName="SSM_TR_REVERSE_FORWARD_1_REVERSE_State_Machine" scadeDest="FORWARD" kind="strong"/>
-          </Fork>
-          <Fork priority="2">
-            <Condition/>
-            <Transition targetName="SSM_TR_REVERSE_ARRET_2_REVERSE_State_Machine" scadeDest="ARRET" kind="strong"/>
-          </Fork>
         </State>
         <State scadeName="FORWARD" targetName="SSM_st_FORWARD_State_Machine">
+          <Automaton scadeName="SM2" targetStatesType="SSM_ST_SM2_FORWARD_State_Machine" targetTransitionsType="SSM_TR_SM2_FORWARD_State_Machine">
+            <State scadeName="RIGHT" targetName="SSM_st_RIGHT_SM2_FORWARD_State_Machine">
+              <Fork priority="1">
+                <Condition/>
+                <Transition targetName="SSM_TR_RIGHT_LEFT_1_RIGHT_SM2_FORWARD_State_Machine" scadeDest="LEFT" kind="strong"/>
+              </Fork>
+              <Fork priority="2">
+                <Condition/>
+                <Transition targetName="SSM_TR_RIGHT_RIGHT_BLACK_2_RIGHT_SM2_FORWARD_State_Machine" scadeDest="RIGHT_BLACK" kind="strong"/>
+              </Fork>
+            </State>
+            <State scadeName="LEFT" targetName="SSM_st_LEFT_SM2_FORWARD_State_Machine">
+              <Fork priority="1">
+                <Condition/>
+                <Transition targetName="SSM_TR_LEFT_RIGHT_BLACK_1_LEFT_SM2_FORWARD_State_Machine" scadeDest="RIGHT_BLACK" kind="strong"/>
+              </Fork>
+              <Fork priority="2">
+                <Condition/>
+                <Transition targetName="SSM_TR_LEFT_RIGHT_2_LEFT_SM2_FORWARD_State_Machine" scadeDest="RIGHT" kind="strong"/>
+              </Fork>
+            </State>
+            <State scadeName="RIGHT_BLACK" targetName="SSM_st_RIGHT_BLACK_SM2_FORWARD_State_Machine">
+              <Fork priority="1">
+                <Condition/>
+                <Transition targetName="SSM_TR_RIGHT_BLACK_LEFT_1_RIGHT_BLACK_SM2_FORWARD_State_Machine" scadeDest="LEFT" kind="strong"/>
+              </Fork>
+              <Fork priority="2">
+                <Condition/>
+                <Transition targetName="SSM_TR_RIGHT_BLACK_RIGHT_2_RIGHT_BLACK_SM2_FORWARD_State_Machine" scadeDest="RIGHT" kind="strong"/>
+              </Fork>
+            </State>
+            <ActiveState targetName="SM2_state_act_FORWARD_State_Machine" inCtx="true"/>
+            <SelectedState targetName="SM2_state_sel_FORWARD_State_Machine" inCtx="true"/>
+            <NextState targetName="SM2_state_nxt_FORWARD_State_Machine" inCtx="true" mem="true"/>
+            <ResetActiveState targetName="SM2_reset_act_FORWARD_State_Machine" inCtx="true" mem="true"/>
+            <ResetNextState targetName="SM2_reset_nxt_FORWARD_State_Machine" inCtx="true" mem="true"/>
+            <StrongTransition targetName="SM2_fired_strong_FORWARD_State_Machine" inCtx="true"/>
+            <WeakTransition targetName="SM2_fired_FORWARD_State_Machine" inCtx="true"/>
+          </Automaton>
           <Fork priority="1">
             <Condition/>
-            <Transition targetName="SSM_TR_FORWARD_REVERSE_1_FORWARD_State_Machine" scadeDest="REVERSE" kind="strong"/>
-          </Fork>
-          <Fork priority="2">
-            <Condition/>
-            <Transition targetName="SSM_TR_FORWARD_ARRET_2_FORWARD_State_Machine" scadeDest="ARRET" kind="strong"/>
+            <Transition targetName="SSM_TR_FORWARD_ARRET_1_FORWARD_State_Machine" scadeDest="ARRET" kind="strong"/>
           </Fork>
         </State>
         <ActiveState targetName="State_Machine_state_act" inCtx="true"/>
@@ -248,8 +274,47 @@
         <StrongTransition targetName="State_Machine_fired_strong" inCtx="true"/>
         <WeakTransition targetName="State_Machine_fired" inCtx="true"/>
       </Automaton>
+      <Automaton scadeName="SM3" targetStatesType="SSM_ST_SM3" targetTransitionsType="SSM_TR_SM3">
+        <State scadeName="ARRET_R" targetName="SSM_st_ARRET_R_SM3">
+          <Fork priority="1">
+            <Condition/>
+            <Transition targetName="SSM_TR_ARRET_R_MARCHE_P_1_ARRET_R_SM3" scadeDest="MARCHE_P" kind="strong"/>
+          </Fork>
+        </State>
+        <State scadeName="MARCHE_P" targetName="SSM_st_MARCHE_P_SM3">
+          <Fork priority="1">
+            <Condition/>
+            <Transition targetName="SSM_TR_MARCHE_P_MARCHE_R_1_MARCHE_P_SM3" scadeDest="MARCHE_R" kind="strong"/>
+          </Fork>
+        </State>
+        <State scadeName="MARCHE_R" targetName="SSM_st_MARCHE_R_SM3">
+          <Fork priority="1">
+            <Condition/>
+            <Transition targetName="SSM_TR_MARCHE_R_ARRET_P_1_MARCHE_R_SM3" scadeDest="ARRET_P" kind="strong"/>
+          </Fork>
+        </State>
+        <State scadeName="ARRET_P" targetName="SSM_st_ARRET_P_SM3">
+          <Fork priority="1">
+            <Condition/>
+            <Transition targetName="SSM_TR_ARRET_P_ARRET_R_1_ARRET_P_SM3" scadeDest="ARRET_R" kind="strong"/>
+          </Fork>
+        </State>
+        <ActiveState targetName="SM3_state_act" inCtx="true"/>
+        <SelectedState targetName="SM3_state_sel" inCtx="true"/>
+        <NextState targetName="SM3_state_nxt" inCtx="true" mem="true"/>
+        <ResetActiveState targetName="SM3_reset_act" inCtx="true" mem="true"/>
+        <ResetNextState targetName="SM3_reset_nxt" inCtx="true" mem="true"/>
+        <StrongTransition targetName="SM3_fired_strong" inCtx="true"/>
+        <WeakTransition targetName="SM3_fired" inCtx="true"/>
+      </Automaton>
+      <Init targetName="init" targetType="kcg_bool" inCtx="true"/>
+      <Memory targetName="SM2_reset_nxt_FORWARD_State_Machine" targetType="kcg_bool" inCtx="true"/>
+      <Memory targetName="SM2_state_nxt_FORWARD_State_Machine" targetType="SSM_ST_SM2_FORWARD_State_Machine" inCtx="true"/>
       <Memory targetName="State_Machine_state_nxt" targetType="SSM_ST_State_Machine" inCtx="true"/>
       <Memory targetName="State_Machine_reset_nxt" targetType="kcg_bool" inCtx="true"/>
+      <Memory targetName="SM3_state_nxt" targetType="SSM_ST_SM3" inCtx="true"/>
+      <Memory targetName="SM3_reset_nxt" targetType="kcg_bool" inCtx="true"/>
+      <Clock targetName="State_Machine_state_act" targetType="SSM_ST_State_Machine" inCtx="true"/>
       <OutCtxType targetName="outC_Drive"/>
     </NoExpNode>
     <Package scadeName="HL">

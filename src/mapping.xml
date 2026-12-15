@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <!--$********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-14T15:47:12
+** Generation date: 2026-12-15T15:07:42
 *************************************************************$-->
 <mapping>
   <config>
@@ -78,1302 +78,1437 @@
     <predefType id="17" name="size"/>
     <constant id="18" name="SONAR_DISTANCE_MED_NXT" imported="false" type="9"/>
     <constant id="19" name="SONAR_DISTANCE_MED" imported="false" type="9"/>
-    <operator id="20" name="HLMain" imported="false" root="true" expanded="false">
-      <local id="21" name="_L14" clock="false" type="11"/>
-      <local id="22" name="_L12" clock="false" type="9"/>
-      <local id="23" name="_L19" clock="false" type="9"/>
-      <local id="24" name="_L18" clock="false" type="9"/>
-      <local id="25" name="_L17" clock="false" type="9"/>
-      <local id="26" name="_L16" clock="false" type="9"/>
-      <local id="27" name="_L32" clock="false" type="5"/>
-      <local id="28" name="_L34" clock="false" type="11"/>
-      <local id="29" name="_L33" clock="false" type="9"/>
-      <local id="30" name="_L35" clock="false" type="9"/>
-      <instance id="31" name="1" op="156" expanded="true">
-        <input id="32" name="i_ts" clock="false" type="5"/>
-        <input id="33" name="i_ss" clock="false" type="9"/>
-        <output id="34" name="o_ports_fw" clock="false" type="9"/>
-        <output id="35" name="o_speed_fw" clock="false" type="11"/>
-        <output id="36" name="o_ports_rev" clock="false" type="9"/>
-        <output id="37" name="o_speed_rev" clock="false" type="11"/>
-        <output id="38" name="o_ports_off" clock="false" type="9"/>
-        <local id="39" name="_L3" clock="false" type="5"/>
-        <local id="40" name="_L4" clock="false" type="9"/>
-        <local id="41" name="_L9" clock="false" type="9"/>
-        <local id="42" name="_L7" clock="false" type="11"/>
-        <local id="43" name="_L8" clock="false" type="9"/>
-        <local id="44" name="_L2" clock="false" type="11"/>
-        <local id="45" name="_L1" clock="false" type="9"/>
-        <instance id="46" name="1" op="157" expanded="false"/>
+    <constant id="20" name="SEUIL_NOIR" imported="false" type="9"/>
+    <operator id="21" name="HLMain" imported="false" root="true" expanded="false">
+      <local id="22" name="_L14" clock="false" type="11"/>
+      <local id="23" name="_L12" clock="false" type="9"/>
+      <local id="24" name="_L19" clock="false" type="9"/>
+      <local id="25" name="_L18" clock="false" type="9"/>
+      <local id="26" name="_L17" clock="false" type="9"/>
+      <local id="27" name="_L16" clock="false" type="9"/>
+      <local id="28" name="_L32" clock="false" type="5"/>
+      <local id="29" name="_L34" clock="false" type="11"/>
+      <local id="30" name="_L33" clock="false" type="9"/>
+      <local id="31" name="_L35" clock="false" type="9"/>
+      <instance id="32" name="1" op="159" expanded="true">
+        <input id="33" name="i_ts" clock="false" type="5"/>
+        <input id="34" name="i_cg" clock="false" type="9"/>
+        <input id="35" name="i_cd" clock="false" type="9"/>
+        <output id="36" name="o_ports_fw" clock="false" type="9"/>
+        <output id="37" name="o_speed_fw" clock="false" type="11"/>
+        <output id="38" name="o_ports_rev" clock="false" type="9"/>
+        <output id="39" name="o_speed_rev" clock="false" type="11"/>
+        <output id="40" name="o_ports_off" clock="false" type="9"/>
+        <local id="41" name="_L3" clock="false" type="5"/>
+        <local id="42" name="_L9" clock="false" type="9"/>
+        <local id="43" name="_L7" clock="false" type="11"/>
+        <local id="44" name="_L8" clock="false" type="9"/>
+        <local id="45" name="_L2" clock="false" type="11"/>
+        <local id="46" name="_L1" clock="false" type="9"/>
+        <local id="47" name="_L10" clock="false" type="9"/>
+        <local id="48" name="_L11" clock="false" type="9"/>
+        <instance id="49" name="1" op="160" expanded="false"/>
       </instance>
-      <instance id="47" name="1" op="206" expanded="true">
-        <input id="48" name="Mode1" clock="false" type="190"/>
-        <input id="49" name="Mode2" clock="false" type="190"/>
-        <input id="50" name="Mode3" clock="false" type="190"/>
-        <input id="51" name="Mode4" clock="false" type="190"/>
-        <output id="52" name="S1" clock="false" type="9"/>
-        <output id="53" name="S2" clock="false" type="9"/>
-        <output id="54" name="S3" clock="false" type="9"/>
-        <output id="55" name="S4" clock="false" type="9"/>
-        <local id="56" name="_L8" clock="false" type="9"/>
-        <local id="57" name="_L7" clock="false" type="9"/>
-        <local id="58" name="_L6" clock="false" type="9"/>
-        <local id="59" name="_L5" clock="false" type="9"/>
-        <local id="60" name="_L10" clock="false" type="9"/>
-        <instance id="61" name="1" op="400" expanded="false"/>
-        <instance id="62" name="2" op="400" expanded="false"/>
-        <instance id="63" name="3" op="400" expanded="false"/>
-        <instance id="64" name="4" op="400" expanded="false"/>
-        <instance id="65" name="2" op="207" expanded="true">
-          <input id="66" name="Mode" clock="false" type="190"/>
-          <output id="67" name="out" clock="false" type="9"/>
-          <local id="68" name="_L3" clock="false" type="9"/>
-          <local id="69" name="_L1" clock="false" type="9"/>
-          <local id="70" name="_L4" clock="false" type="190"/>
-          <local id="71" name="_L5" clock="false" type="9"/>
-          <local id="72" name="_L6" clock="false" type="9"/>
-          <local id="73" name="_L7" clock="false" type="9"/>
-          <local id="74" name="_L8" clock="false" type="9"/>
-          <local id="75" name="_L9" clock="false" type="9"/>
-          <local id="76" name="_L10" clock="false" type="9"/>
-          <local id="77" name="_L11" clock="false" type="9"/>
-          <local id="78" name="_L12" clock="false" type="9"/>
-          <local id="79" name="_L13" clock="false" type="9"/>
-          <local id="80" name="_L14" clock="false" type="9"/>
-          <local id="81" name="_L15" clock="false" type="9"/>
-          <local id="82" name="_L16" clock="false" type="9"/>
-          <local id="83" name="_L17" clock="false" type="9"/>
-          <local id="84" name="_L18" clock="false" type="9"/>
+      <instance id="50" name="1" op="231" expanded="true">
+        <input id="51" name="Mode1" clock="false" type="215"/>
+        <input id="52" name="Mode2" clock="false" type="215"/>
+        <input id="53" name="Mode3" clock="false" type="215"/>
+        <input id="54" name="Mode4" clock="false" type="215"/>
+        <output id="55" name="S1" clock="false" type="9"/>
+        <output id="56" name="S2" clock="false" type="9"/>
+        <output id="57" name="S3" clock="false" type="9"/>
+        <output id="58" name="S4" clock="false" type="9"/>
+        <local id="59" name="_L8" clock="false" type="9"/>
+        <local id="60" name="_L7" clock="false" type="9"/>
+        <local id="61" name="_L6" clock="false" type="9"/>
+        <local id="62" name="_L5" clock="false" type="9"/>
+        <local id="63" name="_L10" clock="false" type="9"/>
+        <instance id="64" name="1" op="425" expanded="false"/>
+        <instance id="65" name="2" op="425" expanded="false"/>
+        <instance id="66" name="3" op="425" expanded="false"/>
+        <instance id="67" name="4" op="425" expanded="false"/>
+        <instance id="68" name="2" op="232" expanded="true">
+          <input id="69" name="Mode" clock="false" type="215"/>
+          <output id="70" name="out" clock="false" type="9"/>
+          <local id="71" name="_L3" clock="false" type="9"/>
+          <local id="72" name="_L1" clock="false" type="9"/>
+          <local id="73" name="_L4" clock="false" type="215"/>
+          <local id="74" name="_L5" clock="false" type="9"/>
+          <local id="75" name="_L6" clock="false" type="9"/>
+          <local id="76" name="_L7" clock="false" type="9"/>
+          <local id="77" name="_L8" clock="false" type="9"/>
+          <local id="78" name="_L9" clock="false" type="9"/>
+          <local id="79" name="_L10" clock="false" type="9"/>
+          <local id="80" name="_L11" clock="false" type="9"/>
+          <local id="81" name="_L12" clock="false" type="9"/>
+          <local id="82" name="_L13" clock="false" type="9"/>
+          <local id="83" name="_L14" clock="false" type="9"/>
+          <local id="84" name="_L15" clock="false" type="9"/>
+          <local id="85" name="_L16" clock="false" type="9"/>
+          <local id="86" name="_L17" clock="false" type="9"/>
+          <local id="87" name="_L18" clock="false" type="9"/>
         </instance>
-        <instance id="85" name="3" op="207" expanded="true">
-          <input id="86" name="Mode" clock="false" type="190"/>
-          <output id="87" name="out" clock="false" type="9"/>
-          <local id="88" name="_L3" clock="false" type="9"/>
-          <local id="89" name="_L1" clock="false" type="9"/>
-          <local id="90" name="_L4" clock="false" type="190"/>
-          <local id="91" name="_L5" clock="false" type="9"/>
-          <local id="92" name="_L6" clock="false" type="9"/>
-          <local id="93" name="_L7" clock="false" type="9"/>
-          <local id="94" name="_L8" clock="false" type="9"/>
-          <local id="95" name="_L9" clock="false" type="9"/>
-          <local id="96" name="_L10" clock="false" type="9"/>
-          <local id="97" name="_L11" clock="false" type="9"/>
-          <local id="98" name="_L12" clock="false" type="9"/>
-          <local id="99" name="_L13" clock="false" type="9"/>
-          <local id="100" name="_L14" clock="false" type="9"/>
-          <local id="101" name="_L15" clock="false" type="9"/>
-          <local id="102" name="_L16" clock="false" type="9"/>
-          <local id="103" name="_L17" clock="false" type="9"/>
-          <local id="104" name="_L18" clock="false" type="9"/>
+        <instance id="88" name="3" op="232" expanded="true">
+          <input id="89" name="Mode" clock="false" type="215"/>
+          <output id="90" name="out" clock="false" type="9"/>
+          <local id="91" name="_L3" clock="false" type="9"/>
+          <local id="92" name="_L1" clock="false" type="9"/>
+          <local id="93" name="_L4" clock="false" type="215"/>
+          <local id="94" name="_L5" clock="false" type="9"/>
+          <local id="95" name="_L6" clock="false" type="9"/>
+          <local id="96" name="_L7" clock="false" type="9"/>
+          <local id="97" name="_L8" clock="false" type="9"/>
+          <local id="98" name="_L9" clock="false" type="9"/>
+          <local id="99" name="_L10" clock="false" type="9"/>
+          <local id="100" name="_L11" clock="false" type="9"/>
+          <local id="101" name="_L12" clock="false" type="9"/>
+          <local id="102" name="_L13" clock="false" type="9"/>
+          <local id="103" name="_L14" clock="false" type="9"/>
+          <local id="104" name="_L15" clock="false" type="9"/>
+          <local id="105" name="_L16" clock="false" type="9"/>
+          <local id="106" name="_L17" clock="false" type="9"/>
+          <local id="107" name="_L18" clock="false" type="9"/>
         </instance>
-        <instance id="105" name="4" op="207" expanded="true">
-          <input id="106" name="Mode" clock="false" type="190"/>
-          <output id="107" name="out" clock="false" type="9"/>
-          <local id="108" name="_L3" clock="false" type="9"/>
-          <local id="109" name="_L1" clock="false" type="9"/>
-          <local id="110" name="_L4" clock="false" type="190"/>
-          <local id="111" name="_L5" clock="false" type="9"/>
-          <local id="112" name="_L6" clock="false" type="9"/>
-          <local id="113" name="_L7" clock="false" type="9"/>
-          <local id="114" name="_L8" clock="false" type="9"/>
-          <local id="115" name="_L9" clock="false" type="9"/>
-          <local id="116" name="_L10" clock="false" type="9"/>
-          <local id="117" name="_L11" clock="false" type="9"/>
-          <local id="118" name="_L12" clock="false" type="9"/>
-          <local id="119" name="_L13" clock="false" type="9"/>
-          <local id="120" name="_L14" clock="false" type="9"/>
-          <local id="121" name="_L15" clock="false" type="9"/>
-          <local id="122" name="_L16" clock="false" type="9"/>
-          <local id="123" name="_L17" clock="false" type="9"/>
-          <local id="124" name="_L18" clock="false" type="9"/>
+        <instance id="108" name="4" op="232" expanded="true">
+          <input id="109" name="Mode" clock="false" type="215"/>
+          <output id="110" name="out" clock="false" type="9"/>
+          <local id="111" name="_L3" clock="false" type="9"/>
+          <local id="112" name="_L1" clock="false" type="9"/>
+          <local id="113" name="_L4" clock="false" type="215"/>
+          <local id="114" name="_L5" clock="false" type="9"/>
+          <local id="115" name="_L6" clock="false" type="9"/>
+          <local id="116" name="_L7" clock="false" type="9"/>
+          <local id="117" name="_L8" clock="false" type="9"/>
+          <local id="118" name="_L9" clock="false" type="9"/>
+          <local id="119" name="_L10" clock="false" type="9"/>
+          <local id="120" name="_L11" clock="false" type="9"/>
+          <local id="121" name="_L12" clock="false" type="9"/>
+          <local id="122" name="_L13" clock="false" type="9"/>
+          <local id="123" name="_L14" clock="false" type="9"/>
+          <local id="124" name="_L15" clock="false" type="9"/>
+          <local id="125" name="_L16" clock="false" type="9"/>
+          <local id="126" name="_L17" clock="false" type="9"/>
+          <local id="127" name="_L18" clock="false" type="9"/>
         </instance>
-        <instance id="125" name="5" op="207" expanded="true">
-          <input id="126" name="Mode" clock="false" type="190"/>
-          <output id="127" name="out" clock="false" type="9"/>
-          <local id="128" name="_L3" clock="false" type="9"/>
-          <local id="129" name="_L1" clock="false" type="9"/>
-          <local id="130" name="_L4" clock="false" type="190"/>
-          <local id="131" name="_L5" clock="false" type="9"/>
-          <local id="132" name="_L6" clock="false" type="9"/>
-          <local id="133" name="_L7" clock="false" type="9"/>
-          <local id="134" name="_L8" clock="false" type="9"/>
-          <local id="135" name="_L9" clock="false" type="9"/>
-          <local id="136" name="_L10" clock="false" type="9"/>
-          <local id="137" name="_L11" clock="false" type="9"/>
-          <local id="138" name="_L12" clock="false" type="9"/>
-          <local id="139" name="_L13" clock="false" type="9"/>
-          <local id="140" name="_L14" clock="false" type="9"/>
-          <local id="141" name="_L15" clock="false" type="9"/>
-          <local id="142" name="_L16" clock="false" type="9"/>
-          <local id="143" name="_L17" clock="false" type="9"/>
-          <local id="144" name="_L18" clock="false" type="9"/>
+        <instance id="128" name="5" op="232" expanded="true">
+          <input id="129" name="Mode" clock="false" type="215"/>
+          <output id="130" name="out" clock="false" type="9"/>
+          <local id="131" name="_L3" clock="false" type="9"/>
+          <local id="132" name="_L1" clock="false" type="9"/>
+          <local id="133" name="_L4" clock="false" type="215"/>
+          <local id="134" name="_L5" clock="false" type="9"/>
+          <local id="135" name="_L6" clock="false" type="9"/>
+          <local id="136" name="_L7" clock="false" type="9"/>
+          <local id="137" name="_L8" clock="false" type="9"/>
+          <local id="138" name="_L9" clock="false" type="9"/>
+          <local id="139" name="_L10" clock="false" type="9"/>
+          <local id="140" name="_L11" clock="false" type="9"/>
+          <local id="141" name="_L12" clock="false" type="9"/>
+          <local id="142" name="_L13" clock="false" type="9"/>
+          <local id="143" name="_L14" clock="false" type="9"/>
+          <local id="144" name="_L15" clock="false" type="9"/>
+          <local id="145" name="_L16" clock="false" type="9"/>
+          <local id="146" name="_L17" clock="false" type="9"/>
+          <local id="147" name="_L18" clock="false" type="9"/>
         </instance>
-        <instance id="145" name="1" op="394" expanded="false"/>
+        <instance id="148" name="1" op="419" expanded="false"/>
       </instance>
-      <instance id="146" name="1" op="330" expanded="false"/>
-      <instance id="147" name="1" op="209" expanded="true">
-        <input id="148" name="iN" clock="false" type="9"/>
-        <output id="149" name="oUT" clock="false" type="5"/>
-        <local id="150" name="_L6" clock="false" type="9"/>
-        <local id="151" name="_L11" clock="false" type="5"/>
-        <local id="152" name="_L10" clock="false" type="5"/>
-        <local id="153" name="_L9" clock="false" type="5"/>
+      <instance id="149" name="1" op="355" expanded="false"/>
+      <instance id="150" name="1" op="234" expanded="true">
+        <input id="151" name="iN" clock="false" type="9"/>
+        <output id="152" name="oUT" clock="false" type="5"/>
+        <local id="153" name="_L6" clock="false" type="9"/>
+        <local id="154" name="_L11" clock="false" type="5"/>
+        <local id="155" name="_L10" clock="false" type="5"/>
+        <local id="156" name="_L9" clock="false" type="5"/>
       </instance>
-      <instance id="154" name="1" op="333" expanded="false"/>
-      <instance id="155" name="1" op="336" expanded="false"/>
+      <instance id="157" name="1" op="358" expanded="false"/>
+      <instance id="158" name="1" op="361" expanded="false"/>
     </operator>
-    <operator id="156" name="Controller" imported="false" root="false" expanded="true"/>
-    <operator id="157" name="Drive" imported="false" root="false" expanded="false">
-      <input id="158" name="i_ts" clock="false" type="5"/>
-      <input id="159" name="i_ss" clock="false" type="9"/>
-      <output id="160" name="o_ports_fw" clock="false" type="9"/>
-      <output id="161" name="o_speed_fw" clock="false" type="11"/>
-      <output id="162" name="o_ports_rev" clock="false" type="9"/>
-      <output id="163" name="o_speed_rev" clock="false" type="11"/>
-      <output id="164" name="o_ports_off" clock="false" type="9"/>
-      <automaton id="165" name="State_Machine">
-        <state id="166" name="ARRET" initial="true" final="false" default="false">
-          <fork id="167" name="1" kind="strong">
-            <transition id="168" dest="176"/>
-          </fork>
-          <fork id="169" name="2" kind="strong">
-            <transition id="170" dest="171"/>
-          </fork>
-        </state>
-        <state id="171" name="REVERSE" initial="false" final="false" default="false">
+    <operator id="159" name="Controller" imported="false" root="false" expanded="true"/>
+    <operator id="160" name="Drive" imported="false" root="false" expanded="false">
+      <input id="161" name="i_ts" clock="false" type="5"/>
+      <input id="162" name="i_cg" clock="false" type="9"/>
+      <input id="163" name="i_cd" clock="false" type="9"/>
+      <output id="164" name="o_ports_fw" clock="false" type="9"/>
+      <output id="165" name="o_speed_fw" clock="false" type="11"/>
+      <output id="166" name="o_ports_rev" clock="false" type="9"/>
+      <output id="167" name="o_speed_rev" clock="false" type="11"/>
+      <output id="168" name="o_ports_off" clock="false" type="9"/>
+      <local id="169" name="en_marche" clock="false" type="5"/>
+      <automaton id="170" name="State_Machine">
+        <state id="171" name="ARRET" initial="true" final="false" default="false">
           <fork id="172" name="1" kind="strong">
-            <transition id="173" dest="176"/>
-          </fork>
-          <fork id="174" name="2" kind="strong">
-            <transition id="175" dest="166"/>
+            <transition id="173" dest="174"/>
           </fork>
         </state>
-        <state id="176" name="FORWARD" initial="false" final="false" default="false">
-          <fork id="177" name="1" kind="strong">
-            <transition id="178" dest="171"/>
+        <state id="174" name="FORWARD" initial="false" final="false" default="false">
+          <automaton id="175" name="SM2">
+            <state id="176" name="RIGHT" initial="true" final="false" default="false">
+              <fork id="177" name="1" kind="strong">
+                <transition id="178" dest="181"/>
+              </fork>
+              <fork id="179" name="2" kind="strong">
+                <transition id="180" dest="186"/>
+              </fork>
+            </state>
+            <state id="181" name="LEFT" initial="false" final="false" default="false">
+              <fork id="182" name="1" kind="strong">
+                <transition id="183" dest="186"/>
+              </fork>
+              <fork id="184" name="2" kind="strong">
+                <transition id="185" dest="176"/>
+              </fork>
+            </state>
+            <state id="186" name="RIGHT_BLACK" initial="false" final="false" default="false">
+              <fork id="187" name="1" kind="strong">
+                <transition id="188" dest="181"/>
+              </fork>
+              <fork id="189" name="2" kind="strong">
+                <transition id="190" dest="176"/>
+              </fork>
+            </state>
+          </automaton>
+          <fork id="191" name="1" kind="strong">
+            <transition id="192" dest="171"/>
           </fork>
-          <fork id="179" name="2" kind="strong">
-            <transition id="180" dest="166"/>
+        </state>
+      </automaton>
+      <automaton id="193" name="SM3">
+        <state id="194" name="ARRET_R" initial="true" final="false" default="false">
+          <fork id="195" name="1" kind="strong">
+            <transition id="196" dest="197"/>
+          </fork>
+        </state>
+        <state id="197" name="MARCHE_P" initial="false" final="false" default="false">
+          <fork id="198" name="1" kind="strong">
+            <transition id="199" dest="200"/>
+          </fork>
+        </state>
+        <state id="200" name="MARCHE_R" initial="false" final="false" default="false">
+          <fork id="201" name="1" kind="strong">
+            <transition id="202" dest="203"/>
+          </fork>
+        </state>
+        <state id="203" name="ARRET_P" initial="false" final="false" default="false">
+          <fork id="204" name="1" kind="strong">
+            <transition id="205" dest="194"/>
           </fork>
         </state>
       </automaton>
     </operator>
-    <package id="181" name="HL">
-      <enum id="182" name="ButtonKind">
-        <value id="183" name="LEFT" default="false"/>
-        <value id="184" name="RIGHT" default="false"/>
-        <value id="185" name="TOP" default="false"/>
-        <value id="186" name="BOTTOM" default="false"/>
-        <value id="187" name="CENTER" default="false"/>
-        <value id="188" name="EXIT" default="false"/>
-        <value id="189" name="ALL" default="false"/>
+    <package id="206" name="HL">
+      <enum id="207" name="ButtonKind">
+        <value id="208" name="LEFT" default="false"/>
+        <value id="209" name="RIGHT" default="false"/>
+        <value id="210" name="TOP" default="false"/>
+        <value id="211" name="BOTTOM" default="false"/>
+        <value id="212" name="CENTER" default="false"/>
+        <value id="213" name="EXIT" default="false"/>
+        <value id="214" name="ALL" default="false"/>
       </enum>
-      <enum id="190" name="SensorMode">
-        <value id="191" name="NO_SEN" default="false"/>
-        <value id="192" name="TOUCH_PRESS" default="false"/>
-        <value id="193" name="NXT_US_DIST_CM" default="false"/>
-        <value id="194" name="COL_REFLECT" default="false"/>
-        <value id="195" name="COL_AMBIENT" default="false"/>
-        <value id="196" name="COL_COLOR" default="false"/>
-        <value id="197" name="US_DIST_MM" default="false"/>
-        <value id="198" name="GYRO_ANG" default="false"/>
-        <value id="199" name="GYRO_RATE" default="false"/>
-        <value id="200" name="IR_PROX" default="false"/>
-        <value id="201" name="IR_SEEK" default="false"/>
-        <value id="202" name="IR_REMOTE" default="false"/>
-        <value id="203" name="NXT_IR_SEEKER" default="false"/>
-        <value id="204" name="NXT_TEMP_C" default="false"/>
-        <value id="205" name="NXT_TEMP_F" default="false"/>
+      <enum id="215" name="SensorMode">
+        <value id="216" name="NO_SEN" default="false"/>
+        <value id="217" name="TOUCH_PRESS" default="false"/>
+        <value id="218" name="NXT_US_DIST_CM" default="false"/>
+        <value id="219" name="COL_REFLECT" default="false"/>
+        <value id="220" name="COL_AMBIENT" default="false"/>
+        <value id="221" name="COL_COLOR" default="false"/>
+        <value id="222" name="US_DIST_MM" default="false"/>
+        <value id="223" name="GYRO_ANG" default="false"/>
+        <value id="224" name="GYRO_RATE" default="false"/>
+        <value id="225" name="IR_PROX" default="false"/>
+        <value id="226" name="IR_SEEK" default="false"/>
+        <value id="227" name="IR_REMOTE" default="false"/>
+        <value id="228" name="NXT_IR_SEEKER" default="false"/>
+        <value id="229" name="NXT_TEMP_C" default="false"/>
+        <value id="230" name="NXT_TEMP_F" default="false"/>
       </enum>
-      <operator id="206" name="ReadSensors" imported="false" root="false" expanded="true"/>
-      <operator id="207" name="SensorModeToInt32" imported="false" root="false" expanded="true"/>
-      <operator id="208" name="IntToBool" imported="false" root="false" expanded="true"/>
-      <mono id="209" src="208">
-        <typeVar id="210" name="T" type="9"/>
+      <operator id="231" name="ReadSensors" imported="false" root="false" expanded="true"/>
+      <operator id="232" name="SensorModeToInt32" imported="false" root="false" expanded="true"/>
+      <operator id="233" name="IntToBool" imported="false" root="false" expanded="true"/>
+      <mono id="234" src="233">
+        <typeVar id="235" name="T" type="9"/>
       </mono>
     </package>
-    <package id="211" name="ev3">
-      <package id="212" name="Break">
-        <constant id="213" name="MS_1" imported="false" type="9"/>
-        <constant id="214" name="MS_9" imported="false" type="9"/>
-        <constant id="215" name="MS_8" imported="false" type="9"/>
-        <constant id="216" name="MS_7" imported="false" type="9"/>
-        <constant id="217" name="MS_6" imported="false" type="9"/>
-        <constant id="218" name="MS_5" imported="false" type="9"/>
-        <constant id="219" name="MS_4" imported="false" type="9"/>
-        <constant id="220" name="MS_3" imported="false" type="9"/>
-        <constant id="221" name="MS_2" imported="false" type="9"/>
-        <constant id="222" name="MS_10" imported="false" type="9"/>
-        <constant id="223" name="MS_20" imported="false" type="9"/>
-        <constant id="224" name="MS_30" imported="false" type="9"/>
-        <constant id="225" name="MS_40" imported="false" type="9"/>
-        <constant id="226" name="MS_50" imported="false" type="9"/>
-        <constant id="227" name="MS_60" imported="false" type="9"/>
-        <constant id="228" name="MS_70" imported="false" type="9"/>
-        <constant id="229" name="MS_80" imported="false" type="9"/>
-        <constant id="230" name="MS_90" imported="false" type="9"/>
-        <constant id="231" name="MS_100" imported="false" type="9"/>
-        <constant id="232" name="MS_150" imported="false" type="9"/>
-        <constant id="233" name="MS_200" imported="false" type="9"/>
-        <constant id="234" name="SEC_9" imported="false" type="9"/>
-        <constant id="235" name="SEC_8" imported="false" type="9"/>
-        <constant id="236" name="SEC_7" imported="false" type="9"/>
-        <constant id="237" name="SEC_6" imported="false" type="9"/>
-        <constant id="238" name="SEC_5" imported="false" type="9"/>
-        <constant id="239" name="SEC_4" imported="false" type="9"/>
-        <constant id="240" name="SEC_3" imported="false" type="9"/>
-        <constant id="241" name="SEC_2" imported="false" type="9"/>
-        <constant id="242" name="SEC_1" imported="false" type="9"/>
-        <constant id="243" name="MS_900" imported="false" type="9"/>
-        <constant id="244" name="MS_800" imported="false" type="9"/>
-        <constant id="245" name="MS_700" imported="false" type="9"/>
-        <constant id="246" name="MS_600" imported="false" type="9"/>
-        <constant id="247" name="MS_500" imported="false" type="9"/>
-        <constant id="248" name="MS_450" imported="false" type="9"/>
-        <constant id="249" name="MS_400" imported="false" type="9"/>
-        <constant id="250" name="MS_350" imported="false" type="9"/>
-        <constant id="251" name="MS_300" imported="false" type="9"/>
-        <constant id="252" name="MS_250" imported="false" type="9"/>
-        <constant id="253" name="SEC_20" imported="false" type="9"/>
-        <constant id="254" name="SEC_15" imported="false" type="9"/>
-        <constant id="255" name="SEC_10" imported="false" type="9"/>
-        <constant id="256" name="MIN_1" imported="false" type="9"/>
-        <constant id="257" name="SEC_30" imported="false" type="9"/>
+    <package id="236" name="ev3">
+      <package id="237" name="Break">
+        <constant id="238" name="MS_1" imported="false" type="9"/>
+        <constant id="239" name="MS_9" imported="false" type="9"/>
+        <constant id="240" name="MS_8" imported="false" type="9"/>
+        <constant id="241" name="MS_7" imported="false" type="9"/>
+        <constant id="242" name="MS_6" imported="false" type="9"/>
+        <constant id="243" name="MS_5" imported="false" type="9"/>
+        <constant id="244" name="MS_4" imported="false" type="9"/>
+        <constant id="245" name="MS_3" imported="false" type="9"/>
+        <constant id="246" name="MS_2" imported="false" type="9"/>
+        <constant id="247" name="MS_10" imported="false" type="9"/>
+        <constant id="248" name="MS_20" imported="false" type="9"/>
+        <constant id="249" name="MS_30" imported="false" type="9"/>
+        <constant id="250" name="MS_40" imported="false" type="9"/>
+        <constant id="251" name="MS_50" imported="false" type="9"/>
+        <constant id="252" name="MS_60" imported="false" type="9"/>
+        <constant id="253" name="MS_70" imported="false" type="9"/>
+        <constant id="254" name="MS_80" imported="false" type="9"/>
+        <constant id="255" name="MS_90" imported="false" type="9"/>
+        <constant id="256" name="MS_100" imported="false" type="9"/>
+        <constant id="257" name="MS_150" imported="false" type="9"/>
+        <constant id="258" name="MS_200" imported="false" type="9"/>
+        <constant id="259" name="SEC_9" imported="false" type="9"/>
+        <constant id="260" name="SEC_8" imported="false" type="9"/>
+        <constant id="261" name="SEC_7" imported="false" type="9"/>
+        <constant id="262" name="SEC_6" imported="false" type="9"/>
+        <constant id="263" name="SEC_5" imported="false" type="9"/>
+        <constant id="264" name="SEC_4" imported="false" type="9"/>
+        <constant id="265" name="SEC_3" imported="false" type="9"/>
+        <constant id="266" name="SEC_2" imported="false" type="9"/>
+        <constant id="267" name="SEC_1" imported="false" type="9"/>
+        <constant id="268" name="MS_900" imported="false" type="9"/>
+        <constant id="269" name="MS_800" imported="false" type="9"/>
+        <constant id="270" name="MS_700" imported="false" type="9"/>
+        <constant id="271" name="MS_600" imported="false" type="9"/>
+        <constant id="272" name="MS_500" imported="false" type="9"/>
+        <constant id="273" name="MS_450" imported="false" type="9"/>
+        <constant id="274" name="MS_400" imported="false" type="9"/>
+        <constant id="275" name="MS_350" imported="false" type="9"/>
+        <constant id="276" name="MS_300" imported="false" type="9"/>
+        <constant id="277" name="MS_250" imported="false" type="9"/>
+        <constant id="278" name="SEC_20" imported="false" type="9"/>
+        <constant id="279" name="SEC_15" imported="false" type="9"/>
+        <constant id="280" name="SEC_10" imported="false" type="9"/>
+        <constant id="281" name="MIN_1" imported="false" type="9"/>
+        <constant id="282" name="SEC_30" imported="false" type="9"/>
       </package>
-      <package id="258" name="Display">
-        <constant id="259" name="N1" imported="false" type="9"/>
+      <package id="283" name="Display">
+        <constant id="284" name="N1" imported="false" type="9"/>
       </package>
-      <package id="260" name="ButtonLED">
-        <constant id="261" name="LED_BLACK" imported="false" type="11"/>
-        <constant id="262" name="LED_RED_PULSE" imported="false" type="11"/>
-        <constant id="263" name="LED_GREEN_PULSE" imported="false" type="11"/>
-        <constant id="264" name="LED_ORANGE_FLASH" imported="false" type="11"/>
-        <constant id="265" name="LED_RED_FLASH" imported="false" type="11"/>
-        <constant id="266" name="LED_GREEN_FLASH" imported="false" type="11"/>
-        <constant id="267" name="LED_ORANGE" imported="false" type="11"/>
-        <constant id="268" name="LED_RED" imported="false" type="11"/>
-        <constant id="269" name="LED_GREEN" imported="false" type="11"/>
-        <constant id="270" name="LED_ORANGE_PULSE" imported="false" type="11"/>
-        <constant id="271" name="BTN_EXIT" imported="false" type="11"/>
-        <constant id="272" name="BTN_RIGHT" imported="false" type="11"/>
-        <constant id="273" name="BTN_LEFT" imported="false" type="11"/>
-        <constant id="274" name="BTN_CENTER" imported="false" type="11"/>
-        <constant id="275" name="BTN_UP" imported="false" type="11"/>
-        <constant id="276" name="BTN_DOWN" imported="false" type="11"/>
-        <constant id="277" name="BTN_ALL" imported="false" type="11"/>
+      <package id="285" name="ButtonLED">
+        <constant id="286" name="LED_BLACK" imported="false" type="11"/>
+        <constant id="287" name="LED_RED_PULSE" imported="false" type="11"/>
+        <constant id="288" name="LED_GREEN_PULSE" imported="false" type="11"/>
+        <constant id="289" name="LED_ORANGE_FLASH" imported="false" type="11"/>
+        <constant id="290" name="LED_RED_FLASH" imported="false" type="11"/>
+        <constant id="291" name="LED_GREEN_FLASH" imported="false" type="11"/>
+        <constant id="292" name="LED_ORANGE" imported="false" type="11"/>
+        <constant id="293" name="LED_RED" imported="false" type="11"/>
+        <constant id="294" name="LED_GREEN" imported="false" type="11"/>
+        <constant id="295" name="LED_ORANGE_PULSE" imported="false" type="11"/>
+        <constant id="296" name="BTN_EXIT" imported="false" type="11"/>
+        <constant id="297" name="BTN_RIGHT" imported="false" type="11"/>
+        <constant id="298" name="BTN_LEFT" imported="false" type="11"/>
+        <constant id="299" name="BTN_CENTER" imported="false" type="11"/>
+        <constant id="300" name="BTN_UP" imported="false" type="11"/>
+        <constant id="301" name="BTN_DOWN" imported="false" type="11"/>
+        <constant id="302" name="BTN_ALL" imported="false" type="11"/>
       </package>
-      <package id="278" name="Initialization"/>
-      <package id="279" name="Sounds">
-        <constant id="280" name="TONE_C2" imported="false" type="12"/>
-        <constant id="281" name="TONE_CS2" imported="false" type="12"/>
-        <constant id="282" name="TONE_D2" imported="false" type="12"/>
-        <constant id="283" name="TONE_DS2" imported="false" type="12"/>
-        <constant id="284" name="TONE_E2" imported="false" type="12"/>
-        <constant id="285" name="TONE_F2" imported="false" type="12"/>
-        <constant id="286" name="TONE_FS2" imported="false" type="12"/>
-        <constant id="287" name="TONE_A2" imported="false" type="12"/>
-        <constant id="288" name="TONE_AS2" imported="false" type="12"/>
-        <constant id="289" name="TONE_G2" imported="false" type="12"/>
-        <constant id="290" name="TONE_GS2" imported="false" type="12"/>
-        <constant id="291" name="TONE_B2" imported="false" type="12"/>
-        <constant id="292" name="NOTE_WHOLE" imported="false" type="12"/>
-        <constant id="293" name="NOTE_HALF" imported="false" type="12"/>
-        <constant id="294" name="NOTE_QUARTER" imported="false" type="12"/>
-        <constant id="295" name="NOTE_EIGHT" imported="false" type="12"/>
-        <constant id="296" name="NOTE_SIXTEEN" imported="false" type="12"/>
-        <constant id="297" name="SOUND_CLICK" imported="false" type="11"/>
-        <constant id="298" name="SOUND_DOUBLE_BEEP" imported="false" type="11"/>
-        <constant id="299" name="SOUND_DOWN" imported="false" type="11"/>
-        <constant id="300" name="SOUND_UP" imported="false" type="11"/>
-        <constant id="301" name="SOUND_LOW_BEEP" imported="false" type="11"/>
-        <constant id="302" name="SOUND_FAST_UP" imported="false" type="11"/>
-        <constant id="303" name="SOUND_STATE_IDLE" imported="false" type="11"/>
-        <constant id="304" name="SOUND_STATE_SETUP_FILE" imported="false" type="11"/>
-        <constant id="305" name="SOUND_STATE_FILE" imported="false" type="11"/>
-        <constant id="306" name="SOUND_STATE_FILE_LOOPING" imported="false" type="11"/>
-        <constant id="307" name="SOUND_STATE_TONE" imported="false" type="11"/>
-        <constant id="308" name="SOUND_STATE_TONE_LOOPING" imported="false" type="11"/>
-        <constant id="309" name="SOUND_STATE_STOP" imported="false" type="11"/>
-        <constant id="310" name="M1" imported="false" type="11"/>
+      <package id="303" name="Initialization"/>
+      <package id="304" name="Sounds">
+        <constant id="305" name="TONE_C2" imported="false" type="12"/>
+        <constant id="306" name="TONE_CS2" imported="false" type="12"/>
+        <constant id="307" name="TONE_D2" imported="false" type="12"/>
+        <constant id="308" name="TONE_DS2" imported="false" type="12"/>
+        <constant id="309" name="TONE_E2" imported="false" type="12"/>
+        <constant id="310" name="TONE_F2" imported="false" type="12"/>
+        <constant id="311" name="TONE_FS2" imported="false" type="12"/>
+        <constant id="312" name="TONE_A2" imported="false" type="12"/>
+        <constant id="313" name="TONE_AS2" imported="false" type="12"/>
+        <constant id="314" name="TONE_G2" imported="false" type="12"/>
+        <constant id="315" name="TONE_GS2" imported="false" type="12"/>
+        <constant id="316" name="TONE_B2" imported="false" type="12"/>
+        <constant id="317" name="NOTE_WHOLE" imported="false" type="12"/>
+        <constant id="318" name="NOTE_HALF" imported="false" type="12"/>
+        <constant id="319" name="NOTE_QUARTER" imported="false" type="12"/>
+        <constant id="320" name="NOTE_EIGHT" imported="false" type="12"/>
+        <constant id="321" name="NOTE_SIXTEEN" imported="false" type="12"/>
+        <constant id="322" name="SOUND_CLICK" imported="false" type="11"/>
+        <constant id="323" name="SOUND_DOUBLE_BEEP" imported="false" type="11"/>
+        <constant id="324" name="SOUND_DOWN" imported="false" type="11"/>
+        <constant id="325" name="SOUND_UP" imported="false" type="11"/>
+        <constant id="326" name="SOUND_LOW_BEEP" imported="false" type="11"/>
+        <constant id="327" name="SOUND_FAST_UP" imported="false" type="11"/>
+        <constant id="328" name="SOUND_STATE_IDLE" imported="false" type="11"/>
+        <constant id="329" name="SOUND_STATE_SETUP_FILE" imported="false" type="11"/>
+        <constant id="330" name="SOUND_STATE_FILE" imported="false" type="11"/>
+        <constant id="331" name="SOUND_STATE_FILE_LOOPING" imported="false" type="11"/>
+        <constant id="332" name="SOUND_STATE_TONE" imported="false" type="11"/>
+        <constant id="333" name="SOUND_STATE_TONE_LOOPING" imported="false" type="11"/>
+        <constant id="334" name="SOUND_STATE_STOP" imported="false" type="11"/>
+        <constant id="335" name="M1" imported="false" type="11"/>
       </package>
-      <package id="311" name="Outputs">
-        <constant id="312" name="OUT_A" imported="false" type="9"/>
-        <constant id="313" name="OUT_B" imported="false" type="9"/>
-        <constant id="314" name="OUT_C" imported="false" type="9"/>
-        <constant id="315" name="OUT_D" imported="false" type="9"/>
-        <constant id="316" name="OUT_AB" imported="false" type="9"/>
-        <constant id="317" name="OUT_AC" imported="false" type="9"/>
-        <constant id="318" name="OUT_AD" imported="false" type="9"/>
-        <constant id="319" name="OUT_BC" imported="false" type="9"/>
-        <constant id="320" name="OUT_BD" imported="false" type="9"/>
-        <constant id="321" name="OUT_CD" imported="false" type="9"/>
-        <constant id="322" name="OUT_ABC" imported="false" type="9"/>
-        <constant id="323" name="OUT_BCD" imported="false" type="9"/>
-        <constant id="324" name="OUT_ABCD" imported="false" type="9"/>
-        <constant id="325" name="OUT_ALL" imported="false" type="9"/>
-        <constant id="326" name="NO_SPEED" imported="false" type="11"/>
-        <constant id="327" name="MIN_SPEED" imported="false" type="11"/>
-        <constant id="328" name="MAX_SPEED" imported="false" type="11"/>
-        <constant id="329" name="AVG_SPEED" imported="false" type="11"/>
-        <operator id="330" name="OnFwdSync" imported="true" root="false" expanded="false">
-          <input id="331" name="output" clock="false" type="9"/>
-          <input id="332" name="speed" clock="false" type="11"/>
+      <package id="336" name="Outputs">
+        <constant id="337" name="OUT_A" imported="false" type="9"/>
+        <constant id="338" name="OUT_B" imported="false" type="9"/>
+        <constant id="339" name="OUT_C" imported="false" type="9"/>
+        <constant id="340" name="OUT_D" imported="false" type="9"/>
+        <constant id="341" name="OUT_AB" imported="false" type="9"/>
+        <constant id="342" name="OUT_AC" imported="false" type="9"/>
+        <constant id="343" name="OUT_AD" imported="false" type="9"/>
+        <constant id="344" name="OUT_BC" imported="false" type="9"/>
+        <constant id="345" name="OUT_BD" imported="false" type="9"/>
+        <constant id="346" name="OUT_CD" imported="false" type="9"/>
+        <constant id="347" name="OUT_ABC" imported="false" type="9"/>
+        <constant id="348" name="OUT_BCD" imported="false" type="9"/>
+        <constant id="349" name="OUT_ABCD" imported="false" type="9"/>
+        <constant id="350" name="OUT_ALL" imported="false" type="9"/>
+        <constant id="351" name="NO_SPEED" imported="false" type="11"/>
+        <constant id="352" name="MIN_SPEED" imported="false" type="11"/>
+        <constant id="353" name="MAX_SPEED" imported="false" type="11"/>
+        <constant id="354" name="AVG_SPEED" imported="false" type="11"/>
+        <operator id="355" name="OnFwdSync" imported="true" root="false" expanded="false">
+          <input id="356" name="output" clock="false" type="9"/>
+          <input id="357" name="speed" clock="false" type="11"/>
         </operator>
-        <operator id="333" name="OnRevSync" imported="true" root="false" expanded="false">
-          <input id="334" name="output" clock="false" type="9"/>
-          <input id="335" name="speed" clock="false" type="11"/>
+        <operator id="358" name="OnRevSync" imported="true" root="false" expanded="false">
+          <input id="359" name="output" clock="false" type="9"/>
+          <input id="360" name="speed" clock="false" type="11"/>
         </operator>
-        <operator id="336" name="Off" imported="true" root="false" expanded="false">
-          <input id="337" name="output" clock="false" type="9"/>
-        </operator>
-      </package>
-      <package id="338" name="Inputs">
-        <constant id="339" name="COL_AMBIENT" imported="false" type="9"/>
-        <constant id="340" name="COL_COLOR" imported="false" type="9"/>
-        <constant id="341" name="COL_REFLECT" imported="false" type="9"/>
-        <constant id="342" name="GYRO_ANG" imported="false" type="9"/>
-        <constant id="343" name="IR_PROX" imported="false" type="9"/>
-        <constant id="344" name="IR_REMOTE" imported="false" type="9"/>
-        <constant id="345" name="IR_SEEK" imported="false" type="9"/>
-        <constant id="346" name="NO_SEN" imported="false" type="9"/>
-        <constant id="347" name="NXT_IR_SEEKER" imported="false" type="9"/>
-        <constant id="348" name="NXT_TEMP_C" imported="false" type="9"/>
-        <constant id="349" name="NXT_TEMP_F" imported="false" type="9"/>
-        <constant id="350" name="TOUCH_PRESS" imported="false" type="9"/>
-        <constant id="351" name="US_DIST_MM" imported="false" type="9"/>
-        <constant id="352" name="GYRO_RATE" imported="false" type="9"/>
-        <constant id="353" name="IN_2" imported="false" type="9"/>
-        <constant id="354" name="IN_3" imported="false" type="9"/>
-        <constant id="355" name="IN_4" imported="false" type="9"/>
-        <constant id="356" name="IN_1" imported="false" type="9"/>
-        <constant id="357" name="BEACON_CH_1" imported="false" type="9"/>
-        <constant id="358" name="BEACON_CH_2" imported="false" type="9"/>
-        <constant id="359" name="BEACON_CH_3" imported="false" type="9"/>
-        <constant id="360" name="BEACON_CH_4" imported="false" type="9"/>
-        <constant id="361" name="BEACON_OFF" imported="false" type="9"/>
-        <constant id="362" name="BEACON_UP_LEFT" imported="false" type="9"/>
-        <constant id="363" name="BEACON_DOWN_LEFT" imported="false" type="9"/>
-        <constant id="364" name="BEACON_UP_RIGHT" imported="false" type="9"/>
-        <constant id="365" name="BEACON_DOWN_RIGHT" imported="false" type="9"/>
-        <constant id="366" name="BEACON_UP" imported="false" type="9"/>
-        <constant id="367" name="BEACON_DIAG_UP_LEFT" imported="false" type="9"/>
-        <constant id="368" name="BEACON_DIAG_UP_RIGHT" imported="false" type="9"/>
-        <constant id="369" name="BEACON_DOWN" imported="false" type="9"/>
-        <constant id="370" name="BEACON_ON" imported="false" type="9"/>
-        <constant id="371" name="BEACON_LEFT" imported="false" type="9"/>
-        <constant id="372" name="BEACON_RIGHT" imported="false" type="9"/>
-        <constant id="373" name="BLACK_COLOR" imported="false" type="9"/>
-        <constant id="374" name="BLUE_COLOR" imported="false" type="9"/>
-        <constant id="375" name="GREEN_COLOR" imported="false" type="9"/>
-        <constant id="376" name="YELLOW_COLOR" imported="false" type="9"/>
-        <constant id="377" name="RED_COLOR" imported="false" type="9"/>
-        <constant id="378" name="WHITE_COLOR" imported="false" type="9"/>
-        <constant id="379" name="NXTCOLOR_IDX_RED" imported="false" type="9"/>
-        <constant id="380" name="NXTCOLOR_IDX_GREEN" imported="false" type="9"/>
-        <constant id="381" name="NXTCOLOR_IDX_BLUE" imported="false" type="9"/>
-        <constant id="382" name="NXTCOLOR_IDX_BLANK" imported="false" type="9"/>
-        <constant id="383" name="NXT_US_DIST_CM" imported="false" type="9"/>
-        <constant id="384" name="LIGHT_MIN" imported="false" type="9"/>
-        <constant id="385" name="LIGHT_MAX" imported="false" type="9"/>
-        <constant id="386" name="SONAR_DISTANCE_MAX" imported="false" type="9"/>
-        <constant id="387" name="SONAR_DISTANCE_MIN" imported="false" type="9"/>
-        <constant id="388" name="MIN_PROX" imported="false" type="9"/>
-        <constant id="389" name="MAX_PROX" imported="false" type="9"/>
-        <constant id="390" name="NEG_SEEK_BEACON_MIN" imported="false" type="9"/>
-        <constant id="391" name="NEG_SEEK_BEACON_MAX" imported="false" type="9"/>
-        <constant id="392" name="POS_SEEK_BEACON_MAX" imported="false" type="9"/>
-        <constant id="393" name="POS_SEEK_BEACON_MIN" imported="false" type="9"/>
-        <operator id="394" name="setAllSensorMode" imported="true" root="false" expanded="false">
-          <input id="395" name="mode_1" clock="false" type="9"/>
-          <input id="396" name="mode_2" clock="false" type="9"/>
-          <input id="397" name="mode_3" clock="false" type="9"/>
-          <input id="398" name="mode_4" clock="false" type="9"/>
-          <output id="399" name="o" clock="false" type="9"/>
-        </operator>
-        <operator id="400" name="readSensor" imported="true" root="false" expanded="false">
-          <input id="401" name="chain" clock="false" type="9"/>
-          <input id="402" name="input" clock="false" type="9"/>
-          <output id="403" name="o" clock="false" type="9"/>
+        <operator id="361" name="Off" imported="true" root="false" expanded="false">
+          <input id="362" name="output" clock="false" type="9"/>
         </operator>
       </package>
-      <type id="404" name="tone" imported="false" type="1"/>
-      <type id="405" name="te_char8" imported="false" type="4"/>
+      <package id="363" name="Inputs">
+        <constant id="364" name="COL_AMBIENT" imported="false" type="9"/>
+        <constant id="365" name="COL_COLOR" imported="false" type="9"/>
+        <constant id="366" name="COL_REFLECT" imported="false" type="9"/>
+        <constant id="367" name="GYRO_ANG" imported="false" type="9"/>
+        <constant id="368" name="IR_PROX" imported="false" type="9"/>
+        <constant id="369" name="IR_REMOTE" imported="false" type="9"/>
+        <constant id="370" name="IR_SEEK" imported="false" type="9"/>
+        <constant id="371" name="NO_SEN" imported="false" type="9"/>
+        <constant id="372" name="NXT_IR_SEEKER" imported="false" type="9"/>
+        <constant id="373" name="NXT_TEMP_C" imported="false" type="9"/>
+        <constant id="374" name="NXT_TEMP_F" imported="false" type="9"/>
+        <constant id="375" name="TOUCH_PRESS" imported="false" type="9"/>
+        <constant id="376" name="US_DIST_MM" imported="false" type="9"/>
+        <constant id="377" name="GYRO_RATE" imported="false" type="9"/>
+        <constant id="378" name="IN_2" imported="false" type="9"/>
+        <constant id="379" name="IN_3" imported="false" type="9"/>
+        <constant id="380" name="IN_4" imported="false" type="9"/>
+        <constant id="381" name="IN_1" imported="false" type="9"/>
+        <constant id="382" name="BEACON_CH_1" imported="false" type="9"/>
+        <constant id="383" name="BEACON_CH_2" imported="false" type="9"/>
+        <constant id="384" name="BEACON_CH_3" imported="false" type="9"/>
+        <constant id="385" name="BEACON_CH_4" imported="false" type="9"/>
+        <constant id="386" name="BEACON_OFF" imported="false" type="9"/>
+        <constant id="387" name="BEACON_UP_LEFT" imported="false" type="9"/>
+        <constant id="388" name="BEACON_DOWN_LEFT" imported="false" type="9"/>
+        <constant id="389" name="BEACON_UP_RIGHT" imported="false" type="9"/>
+        <constant id="390" name="BEACON_DOWN_RIGHT" imported="false" type="9"/>
+        <constant id="391" name="BEACON_UP" imported="false" type="9"/>
+        <constant id="392" name="BEACON_DIAG_UP_LEFT" imported="false" type="9"/>
+        <constant id="393" name="BEACON_DIAG_UP_RIGHT" imported="false" type="9"/>
+        <constant id="394" name="BEACON_DOWN" imported="false" type="9"/>
+        <constant id="395" name="BEACON_ON" imported="false" type="9"/>
+        <constant id="396" name="BEACON_LEFT" imported="false" type="9"/>
+        <constant id="397" name="BEACON_RIGHT" imported="false" type="9"/>
+        <constant id="398" name="BLACK_COLOR" imported="false" type="9"/>
+        <constant id="399" name="BLUE_COLOR" imported="false" type="9"/>
+        <constant id="400" name="GREEN_COLOR" imported="false" type="9"/>
+        <constant id="401" name="YELLOW_COLOR" imported="false" type="9"/>
+        <constant id="402" name="RED_COLOR" imported="false" type="9"/>
+        <constant id="403" name="WHITE_COLOR" imported="false" type="9"/>
+        <constant id="404" name="NXTCOLOR_IDX_RED" imported="false" type="9"/>
+        <constant id="405" name="NXTCOLOR_IDX_GREEN" imported="false" type="9"/>
+        <constant id="406" name="NXTCOLOR_IDX_BLUE" imported="false" type="9"/>
+        <constant id="407" name="NXTCOLOR_IDX_BLANK" imported="false" type="9"/>
+        <constant id="408" name="NXT_US_DIST_CM" imported="false" type="9"/>
+        <constant id="409" name="LIGHT_MIN" imported="false" type="9"/>
+        <constant id="410" name="LIGHT_MAX" imported="false" type="9"/>
+        <constant id="411" name="SONAR_DISTANCE_MAX" imported="false" type="9"/>
+        <constant id="412" name="SONAR_DISTANCE_MIN" imported="false" type="9"/>
+        <constant id="413" name="MIN_PROX" imported="false" type="9"/>
+        <constant id="414" name="MAX_PROX" imported="false" type="9"/>
+        <constant id="415" name="NEG_SEEK_BEACON_MIN" imported="false" type="9"/>
+        <constant id="416" name="NEG_SEEK_BEACON_MAX" imported="false" type="9"/>
+        <constant id="417" name="POS_SEEK_BEACON_MAX" imported="false" type="9"/>
+        <constant id="418" name="POS_SEEK_BEACON_MIN" imported="false" type="9"/>
+        <operator id="419" name="setAllSensorMode" imported="true" root="false" expanded="false">
+          <input id="420" name="mode_1" clock="false" type="9"/>
+          <input id="421" name="mode_2" clock="false" type="9"/>
+          <input id="422" name="mode_3" clock="false" type="9"/>
+          <input id="423" name="mode_4" clock="false" type="9"/>
+          <output id="424" name="o" clock="false" type="9"/>
+        </operator>
+        <operator id="425" name="readSensor" imported="true" root="false" expanded="false">
+          <input id="426" name="chain" clock="false" type="9"/>
+          <input id="427" name="input" clock="false" type="9"/>
+          <output id="428" name="o" clock="false" type="9"/>
+        </operator>
+      </package>
+      <type id="429" name="tone" imported="false" type="1"/>
+      <type id="430" name="te_char8" imported="false" type="4"/>
     </package>
   </model>
   <generated>
     <c>
-      <file id="406" name="HLMain.h">
-        <function id="407" name="HLMain_init">
-          <parameter id="408" name="outC" type="413" pointer="true"/>
+      <file id="431" name="HLMain.h">
+        <function id="432" name="HLMain_init">
+          <parameter id="433" name="outC" type="438" pointer="true"/>
         </function>
-        <function id="409" name="HLMain_reset">
-          <parameter id="410" name="outC" type="413" pointer="true"/>
+        <function id="434" name="HLMain_reset">
+          <parameter id="435" name="outC" type="438" pointer="true"/>
         </function>
-        <function id="411" name="HLMain">
-          <parameter id="412" name="outC" type="413" pointer="true"/>
+        <function id="436" name="HLMain">
+          <parameter id="437" name="outC" type="438" pointer="true"/>
         </function>
-        <struct id="413" name="outC_HLMain">
-          <field id="414" name="Context_Drive_1_Controller_1" type="543" pointer="false"/>
-          <field id="415" name="o_ports_off_Controller_1" type="632" pointer="false"/>
-          <field id="416" name="o_speed_rev_Controller_1" type="634" pointer="false"/>
-          <field id="417" name="o_ports_rev_Controller_1" type="632" pointer="false"/>
-          <field id="418" name="o_speed_fw_Controller_1" type="634" pointer="false"/>
-          <field id="419" name="o_ports_fw_Controller_1" type="632" pointer="false"/>
-          <field id="420" name="i_ss_Controller_1" type="632" pointer="false"/>
-          <field id="421" name="i_ts_Controller_1" type="641" pointer="false"/>
-          <field id="422" name="_L1_Controller_1" type="632" pointer="false"/>
-          <field id="423" name="_L2_Controller_1" type="634" pointer="false"/>
-          <field id="424" name="_L8_Controller_1" type="632" pointer="false"/>
-          <field id="425" name="_L7_Controller_1" type="634" pointer="false"/>
-          <field id="426" name="_L9_Controller_1" type="632" pointer="false"/>
-          <field id="427" name="_L4_Controller_1" type="632" pointer="false"/>
-          <field id="428" name="_L3_Controller_1" type="641" pointer="false"/>
-          <field id="429" name="S4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="430" name="S3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="431" name="S2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="432" name="S1_ReadSensors_1" type="632" pointer="false"/>
-          <field id="433" name="Mode4_ReadSensors_1" type="583" pointer="false"/>
-          <field id="434" name="Mode3_ReadSensors_1" type="583" pointer="false"/>
-          <field id="435" name="Mode2_ReadSensors_1" type="583" pointer="false"/>
-          <field id="436" name="Mode1_ReadSensors_1" type="583" pointer="false"/>
-          <field id="437" name="_L10_ReadSensors_1" type="632" pointer="false"/>
-          <field id="438" name="_L5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="439" name="_L6_ReadSensors_1" type="632" pointer="false"/>
-          <field id="440" name="_L7_ReadSensors_1" type="632" pointer="false"/>
-          <field id="441" name="_L8_ReadSensors_1" type="632" pointer="false"/>
-          <field id="442" name="_L3_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="443" name="_L1_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="444" name="_L4_SensorModeToInt32_2_ReadSensors_1" type="583" pointer="false"/>
-          <field id="445" name="_L5_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="446" name="_L6_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="447" name="_L7_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="448" name="_L8_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="449" name="_L9_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="450" name="_L10_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="451" name="_L11_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="452" name="_L12_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="453" name="_L13_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="454" name="_L14_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="455" name="_L15_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="456" name="_L16_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="457" name="_L17_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="458" name="_L18_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="459" name="Mode_SensorModeToInt32_2_ReadSensors_1" type="583" pointer="false"/>
-          <field id="460" name="out_SensorModeToInt32_2_ReadSensors_1" type="632" pointer="false"/>
-          <field id="461" name="_L3_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="462" name="_L1_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="463" name="_L4_SensorModeToInt32_3_ReadSensors_1" type="583" pointer="false"/>
-          <field id="464" name="_L5_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="465" name="_L6_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="466" name="_L7_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="467" name="_L8_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="468" name="_L9_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="469" name="_L10_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="470" name="_L11_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="471" name="_L12_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="472" name="_L13_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="473" name="_L14_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="474" name="_L15_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="475" name="_L16_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="476" name="_L17_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="477" name="_L18_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="478" name="Mode_SensorModeToInt32_3_ReadSensors_1" type="583" pointer="false"/>
-          <field id="479" name="out_SensorModeToInt32_3_ReadSensors_1" type="632" pointer="false"/>
-          <field id="480" name="_L3_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="481" name="_L1_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="482" name="_L4_SensorModeToInt32_4_ReadSensors_1" type="583" pointer="false"/>
-          <field id="483" name="_L5_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="484" name="_L6_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="485" name="_L7_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="486" name="_L8_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="487" name="_L9_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="488" name="_L10_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="489" name="_L11_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="490" name="_L12_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="491" name="_L13_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="492" name="_L14_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="493" name="_L15_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="494" name="_L16_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="495" name="_L17_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="496" name="_L18_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="497" name="Mode_SensorModeToInt32_4_ReadSensors_1" type="583" pointer="false"/>
-          <field id="498" name="out_SensorModeToInt32_4_ReadSensors_1" type="632" pointer="false"/>
-          <field id="499" name="_L3_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="500" name="_L1_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="501" name="_L4_SensorModeToInt32_5_ReadSensors_1" type="583" pointer="false"/>
-          <field id="502" name="_L5_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="503" name="_L6_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="504" name="_L7_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="505" name="_L8_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="506" name="_L9_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="507" name="_L10_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="508" name="_L11_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="509" name="_L12_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="510" name="_L13_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="511" name="_L14_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="512" name="_L15_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="513" name="_L16_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="514" name="_L17_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="515" name="_L18_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="516" name="Mode_SensorModeToInt32_5_ReadSensors_1" type="583" pointer="false"/>
-          <field id="517" name="out_SensorModeToInt32_5_ReadSensors_1" type="632" pointer="false"/>
-          <field id="518" name="oUT_IntToBool_1_int32" type="641" pointer="false"/>
-          <field id="519" name="iN_IntToBool_1_int32" type="632" pointer="false"/>
-          <field id="520" name="_L9_IntToBool_1_int32" type="641" pointer="false"/>
-          <field id="521" name="_L10_IntToBool_1_int32" type="641" pointer="false"/>
-          <field id="522" name="_L11_IntToBool_1_int32" type="641" pointer="false"/>
-          <field id="523" name="_L6_IntToBool_1_int32" type="632" pointer="false"/>
-          <field id="524" name="_L14" type="634" pointer="false"/>
-          <field id="525" name="_L12" type="632" pointer="false"/>
-          <field id="526" name="_L19" type="632" pointer="false"/>
-          <field id="527" name="_L18" type="632" pointer="false"/>
-          <field id="528" name="_L17" type="632" pointer="false"/>
-          <field id="529" name="_L16" type="632" pointer="false"/>
-          <field id="530" name="_L32" type="641" pointer="false"/>
-          <field id="531" name="_L34" type="634" pointer="false"/>
-          <field id="532" name="_L33" type="632" pointer="false"/>
-          <field id="533" name="_L35" type="632" pointer="false"/>
+        <struct id="438" name="outC_HLMain">
+          <field id="439" name="Context_Drive_1_Controller_1" type="571" pointer="false"/>
+          <field id="440" name="o_ports_off_Controller_1" type="696" pointer="false"/>
+          <field id="441" name="o_speed_rev_Controller_1" type="698" pointer="false"/>
+          <field id="442" name="o_ports_rev_Controller_1" type="696" pointer="false"/>
+          <field id="443" name="o_speed_fw_Controller_1" type="698" pointer="false"/>
+          <field id="444" name="o_ports_fw_Controller_1" type="696" pointer="false"/>
+          <field id="445" name="i_cd_Controller_1" type="696" pointer="false"/>
+          <field id="446" name="i_cg_Controller_1" type="696" pointer="false"/>
+          <field id="447" name="i_ts_Controller_1" type="705" pointer="false"/>
+          <field id="448" name="_L11_Controller_1" type="696" pointer="false"/>
+          <field id="449" name="_L10_Controller_1" type="696" pointer="false"/>
+          <field id="450" name="_L1_Controller_1" type="696" pointer="false"/>
+          <field id="451" name="_L2_Controller_1" type="698" pointer="false"/>
+          <field id="452" name="_L8_Controller_1" type="696" pointer="false"/>
+          <field id="453" name="_L7_Controller_1" type="698" pointer="false"/>
+          <field id="454" name="_L9_Controller_1" type="696" pointer="false"/>
+          <field id="455" name="_L3_Controller_1" type="705" pointer="false"/>
+          <field id="456" name="S4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="457" name="S3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="458" name="S2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="459" name="S1_ReadSensors_1" type="696" pointer="false"/>
+          <field id="460" name="Mode4_ReadSensors_1" type="647" pointer="false"/>
+          <field id="461" name="Mode3_ReadSensors_1" type="647" pointer="false"/>
+          <field id="462" name="Mode2_ReadSensors_1" type="647" pointer="false"/>
+          <field id="463" name="Mode1_ReadSensors_1" type="647" pointer="false"/>
+          <field id="464" name="_L10_ReadSensors_1" type="696" pointer="false"/>
+          <field id="465" name="_L5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="466" name="_L6_ReadSensors_1" type="696" pointer="false"/>
+          <field id="467" name="_L7_ReadSensors_1" type="696" pointer="false"/>
+          <field id="468" name="_L8_ReadSensors_1" type="696" pointer="false"/>
+          <field id="469" name="_L3_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="470" name="_L1_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="471" name="_L4_SensorModeToInt32_2_ReadSensors_1" type="647" pointer="false"/>
+          <field id="472" name="_L5_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="473" name="_L6_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="474" name="_L7_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="475" name="_L8_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="476" name="_L9_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="477" name="_L10_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="478" name="_L11_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="479" name="_L12_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="480" name="_L13_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="481" name="_L14_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="482" name="_L15_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="483" name="_L16_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="484" name="_L17_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="485" name="_L18_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="486" name="Mode_SensorModeToInt32_2_ReadSensors_1" type="647" pointer="false"/>
+          <field id="487" name="out_SensorModeToInt32_2_ReadSensors_1" type="696" pointer="false"/>
+          <field id="488" name="_L3_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="489" name="_L1_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="490" name="_L4_SensorModeToInt32_3_ReadSensors_1" type="647" pointer="false"/>
+          <field id="491" name="_L5_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="492" name="_L6_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="493" name="_L7_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="494" name="_L8_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="495" name="_L9_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="496" name="_L10_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="497" name="_L11_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="498" name="_L12_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="499" name="_L13_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="500" name="_L14_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="501" name="_L15_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="502" name="_L16_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="503" name="_L17_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="504" name="_L18_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="505" name="Mode_SensorModeToInt32_3_ReadSensors_1" type="647" pointer="false"/>
+          <field id="506" name="out_SensorModeToInt32_3_ReadSensors_1" type="696" pointer="false"/>
+          <field id="507" name="_L3_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="508" name="_L1_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="509" name="_L4_SensorModeToInt32_4_ReadSensors_1" type="647" pointer="false"/>
+          <field id="510" name="_L5_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="511" name="_L6_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="512" name="_L7_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="513" name="_L8_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="514" name="_L9_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="515" name="_L10_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="516" name="_L11_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="517" name="_L12_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="518" name="_L13_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="519" name="_L14_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="520" name="_L15_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="521" name="_L16_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="522" name="_L17_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="523" name="_L18_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="524" name="Mode_SensorModeToInt32_4_ReadSensors_1" type="647" pointer="false"/>
+          <field id="525" name="out_SensorModeToInt32_4_ReadSensors_1" type="696" pointer="false"/>
+          <field id="526" name="_L3_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="527" name="_L1_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="528" name="_L4_SensorModeToInt32_5_ReadSensors_1" type="647" pointer="false"/>
+          <field id="529" name="_L5_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="530" name="_L6_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="531" name="_L7_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="532" name="_L8_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="533" name="_L9_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="534" name="_L10_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="535" name="_L11_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="536" name="_L12_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="537" name="_L13_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="538" name="_L14_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="539" name="_L15_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="540" name="_L16_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="541" name="_L17_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="542" name="_L18_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="543" name="Mode_SensorModeToInt32_5_ReadSensors_1" type="647" pointer="false"/>
+          <field id="544" name="out_SensorModeToInt32_5_ReadSensors_1" type="696" pointer="false"/>
+          <field id="545" name="oUT_IntToBool_1_int32" type="705" pointer="false"/>
+          <field id="546" name="iN_IntToBool_1_int32" type="696" pointer="false"/>
+          <field id="547" name="_L9_IntToBool_1_int32" type="705" pointer="false"/>
+          <field id="548" name="_L10_IntToBool_1_int32" type="705" pointer="false"/>
+          <field id="549" name="_L11_IntToBool_1_int32" type="705" pointer="false"/>
+          <field id="550" name="_L6_IntToBool_1_int32" type="696" pointer="false"/>
+          <field id="551" name="_L14" type="698" pointer="false"/>
+          <field id="552" name="_L12" type="696" pointer="false"/>
+          <field id="553" name="_L19" type="696" pointer="false"/>
+          <field id="554" name="_L18" type="696" pointer="false"/>
+          <field id="555" name="_L17" type="696" pointer="false"/>
+          <field id="556" name="_L16" type="696" pointer="false"/>
+          <field id="557" name="_L32" type="705" pointer="false"/>
+          <field id="558" name="_L34" type="698" pointer="false"/>
+          <field id="559" name="_L33" type="696" pointer="false"/>
+          <field id="560" name="_L35" type="696" pointer="false"/>
         </struct>
       </file>
-      <file id="534" name="Drive.h">
-        <function id="535" name="Drive_init">
-          <parameter id="536" name="outC" type="543" pointer="true"/>
+      <file id="561" name="Drive.h">
+        <function id="562" name="Drive_init">
+          <parameter id="563" name="outC" type="571" pointer="true"/>
         </function>
-        <function id="537" name="Drive_reset">
-          <parameter id="538" name="outC" type="543" pointer="true"/>
+        <function id="564" name="Drive_reset">
+          <parameter id="565" name="outC" type="571" pointer="true"/>
         </function>
-        <function id="539" name="Drive">
-          <parameter id="540" name="i_ts" type="641" pointer="false"/>
-          <parameter id="541" name="i_ss" type="632" pointer="false"/>
-          <parameter id="542" name="outC" type="543" pointer="true"/>
+        <function id="566" name="Drive">
+          <parameter id="567" name="i_ts" type="705" pointer="false"/>
+          <parameter id="568" name="i_cg" type="696" pointer="false"/>
+          <parameter id="569" name="i_cd" type="696" pointer="false"/>
+          <parameter id="570" name="outC" type="571" pointer="true"/>
         </function>
-        <struct id="543" name="outC_Drive">
-          <field id="544" name="o_ports_fw" type="632" pointer="false"/>
-          <field id="545" name="o_speed_fw" type="634" pointer="false"/>
-          <field id="546" name="o_ports_rev" type="632" pointer="false"/>
-          <field id="547" name="o_speed_rev" type="634" pointer="false"/>
-          <field id="548" name="o_ports_off" type="632" pointer="false"/>
-          <field id="549" name="State_Machine_state_nxt" type="571" pointer="false"/>
-          <field id="550" name="State_Machine_reset_act" type="641" pointer="false"/>
-          <field id="551" name="State_Machine_reset_nxt" type="641" pointer="false"/>
-          <field id="552" name="State_Machine_state_sel" type="571" pointer="false"/>
-          <field id="553" name="State_Machine_state_act" type="571" pointer="false"/>
-          <field id="554" name="State_Machine_fired_strong" type="575" pointer="false"/>
-          <field id="555" name="State_Machine_fired" type="575" pointer="false"/>
+        <struct id="571" name="outC_Drive">
+          <field id="572" name="o_ports_fw" type="696" pointer="false"/>
+          <field id="573" name="o_speed_fw" type="698" pointer="false"/>
+          <field id="574" name="o_ports_rev" type="696" pointer="false"/>
+          <field id="575" name="o_speed_rev" type="698" pointer="false"/>
+          <field id="576" name="o_ports_off" type="696" pointer="false"/>
+          <field id="577" name="init" type="705" pointer="false"/>
+          <field id="578" name="SM2_reset_nxt_FORWARD_State_Machine" type="705" pointer="false"/>
+          <field id="579" name="SM2_reset_act_FORWARD_State_Machine" type="705" pointer="false"/>
+          <field id="580" name="SM2_state_nxt_FORWARD_State_Machine" type="617" pointer="false"/>
+          <field id="581" name="State_Machine_state_nxt" type="629" pointer="false"/>
+          <field id="582" name="State_Machine_reset_act" type="705" pointer="false"/>
+          <field id="583" name="State_Machine_reset_nxt" type="705" pointer="false"/>
+          <field id="584" name="SM3_state_nxt" type="636" pointer="false"/>
+          <field id="585" name="SM3_reset_act" type="705" pointer="false"/>
+          <field id="586" name="SM3_reset_nxt" type="705" pointer="false"/>
+          <field id="587" name="SM2_clock_FORWARD_State_Machine" type="617" pointer="false"/>
+          <field id="588" name="_1_SM2_clock_FORWARD_State_Machine" type="617" pointer="false"/>
+          <field id="589" name="State_Machine_state_act" type="629" pointer="false"/>
+          <field id="590" name="SM2_fired_FORWARD_State_Machine" type="621" pointer="false"/>
+          <field id="591" name="SM2_fired_strong_FORWARD_State_Machine" type="621" pointer="false"/>
+          <field id="592" name="SM2_state_act_FORWARD_State_Machine" type="617" pointer="false"/>
+          <field id="593" name="SM2_state_sel_FORWARD_State_Machine" type="617" pointer="false"/>
+          <field id="594" name="State_Machine_state_sel" type="629" pointer="false"/>
+          <field id="595" name="State_Machine_fired_strong" type="632" pointer="false"/>
+          <field id="596" name="State_Machine_fired" type="632" pointer="false"/>
+          <field id="597" name="SM3_state_sel" type="636" pointer="false"/>
+          <field id="598" name="SM3_state_act" type="636" pointer="false"/>
+          <field id="599" name="SM3_fired_strong" type="641" pointer="false"/>
+          <field id="600" name="SM3_fired" type="641" pointer="false"/>
+          <field id="601" name="en_marche" type="705" pointer="false"/>
         </struct>
       </file>
-      <file id="556" name="kcg_types.h">
-        <ifdef id="557" name="kcg_use_te_char8_ev3">
-          <function id="558" name="kcg_comp_te_char8_ev3" returnType="641">
-            <parameter id="563" name="kcg_c1" type="570" pointer="true"/>
-            <parameter id="564" name="kcg_c2" type="570" pointer="true"/>
+      <file id="602" name="kcg_types.h">
+        <ifdef id="603" name="kcg_use_te_char8_ev3">
+          <function id="604" name="kcg_comp_te_char8_ev3" returnType="705">
+            <parameter id="609" name="kcg_c1" type="616" pointer="true"/>
+            <parameter id="610" name="kcg_c2" type="616" pointer="true"/>
           </function>
         </ifdef>
-        <ifdef id="561" name="kcg_use_tone_ev3">
-          <function id="562" name="kcg_comp_tone_ev3" returnType="641">
-            <parameter id="563" name="kcg_c1" type="567" pointer="true"/>
-            <parameter id="564" name="kcg_c2" type="567" pointer="true"/>
+        <ifdef id="607" name="kcg_use_tone_ev3">
+          <function id="608" name="kcg_comp_tone_ev3" returnType="705">
+            <parameter id="609" name="kcg_c1" type="613" pointer="true"/>
+            <parameter id="610" name="kcg_c2" type="613" pointer="true"/>
           </function>
         </ifdef>
-        <macro id="565" name="kcg_copy_te_char8_ev3"/>
-        <macro id="566" name="kcg_copy_tone_ev3"/>
-        <struct id="567" name="tone_ev3" tagName="kcg_tag_tone_ev3">
-          <field id="568" name="Frequency" type="635" pointer="false"/>
-          <field id="569" name="Duration" type="635" pointer="false"/>
+        <macro id="611" name="kcg_copy_te_char8_ev3"/>
+        <macro id="612" name="kcg_copy_tone_ev3"/>
+        <struct id="613" name="tone_ev3" tagName="kcg_tag_tone_ev3">
+          <field id="614" name="Frequency" type="699" pointer="false"/>
+          <field id="615" name="Duration" type="699" pointer="false"/>
         </struct>
-        <array id="570" name="te_char8_ev3" baseType="642" size="8"/>
-        <enum id="571" name="SSM_ST_State_Machine" tagName="kcg_tag_SSM_ST_State_Machine">
-          <value id="572" name="SSM_st_ARRET_State_Machine"/>
-          <value id="573" name="SSM_st_REVERSE_State_Machine"/>
-          <value id="574" name="SSM_st_FORWARD_State_Machine"/>
+        <array id="616" name="te_char8_ev3" baseType="706" size="8"/>
+        <enum id="617" name="SSM_ST_SM2_FORWARD_State_Machine" tagName="kcg_tag_SSM_ST_SM2_FORWARD_State_Machine">
+          <value id="618" name="SSM_st_RIGHT_SM2_FORWARD_State_Machine"/>
+          <value id="619" name="SSM_st_LEFT_SM2_FORWARD_State_Machine"/>
+          <value id="620" name="SSM_st_RIGHT_BLACK_SM2_FORWARD_State_Machine"/>
         </enum>
-        <enum id="575" name="SSM_TR_State_Machine" tagName="kcg_tag_SSM_TR_State_Machine">
-          <value id="576" name="SSM_TR_no_trans_State_Machine"/>
-          <value id="577" name="SSM_TR_ARRET_FORWARD_1_ARRET_State_Machine"/>
-          <value id="578" name="SSM_TR_ARRET_REVERSE_2_ARRET_State_Machine"/>
-          <value id="579" name="SSM_TR_REVERSE_FORWARD_1_REVERSE_State_Machine"/>
-          <value id="580" name="SSM_TR_REVERSE_ARRET_2_REVERSE_State_Machine"/>
-          <value id="581" name="SSM_TR_FORWARD_REVERSE_1_FORWARD_State_Machine"/>
-          <value id="582" name="SSM_TR_FORWARD_ARRET_2_FORWARD_State_Machine"/>
+        <enum id="621" name="SSM_TR_SM2_FORWARD_State_Machine" tagName="kcg_tag_SSM_TR_SM2_FORWARD_State_Machine">
+          <value id="622" name="SSM_TR_no_trans_SM2_FORWARD_State_Machine"/>
+          <value id="623" name="SSM_TR_RIGHT_LEFT_1_RIGHT_SM2_FORWARD_State_Machine"/>
+          <value id="624" name="SSM_TR_RIGHT_RIGHT_BLACK_2_RIGHT_SM2_FORWARD_State_Machine"/>
+          <value id="625" name="SSM_TR_LEFT_RIGHT_BLACK_1_LEFT_SM2_FORWARD_State_Machine"/>
+          <value id="626" name="SSM_TR_LEFT_RIGHT_2_LEFT_SM2_FORWARD_State_Machine"/>
+          <value id="627" name="SSM_TR_RIGHT_BLACK_LEFT_1_RIGHT_BLACK_SM2_FORWARD_State_Machine"/>
+          <value id="628" name="SSM_TR_RIGHT_BLACK_RIGHT_2_RIGHT_BLACK_SM2_FORWARD_State_Machine"/>
         </enum>
-        <enum id="583" name="SensorMode_HL" tagName="kcg_tag_SensorMode_HL">
-          <value id="584" name="NO_SEN_HL"/>
-          <value id="585" name="TOUCH_PRESS_HL"/>
-          <value id="586" name="NXT_US_DIST_CM_HL"/>
-          <value id="587" name="COL_REFLECT_HL"/>
-          <value id="588" name="COL_AMBIENT_HL"/>
-          <value id="589" name="COL_COLOR_HL"/>
-          <value id="590" name="US_DIST_MM_HL"/>
-          <value id="591" name="GYRO_ANG_HL"/>
-          <value id="592" name="GYRO_RATE_HL"/>
-          <value id="593" name="IR_PROX_HL"/>
-          <value id="594" name="IR_SEEK_HL"/>
-          <value id="595" name="IR_REMOTE_HL"/>
-          <value id="596" name="NXT_IR_SEEKER_HL"/>
-          <value id="597" name="NXT_TEMP_C_HL"/>
-          <value id="598" name="NXT_TEMP_F_HL"/>
+        <enum id="629" name="SSM_ST_State_Machine" tagName="kcg_tag_SSM_ST_State_Machine">
+          <value id="630" name="SSM_st_ARRET_State_Machine"/>
+          <value id="631" name="SSM_st_FORWARD_State_Machine"/>
         </enum>
-        <enum id="599" name="ButtonKind_HL" tagName="kcg_tag_ButtonKind_HL">
-          <value id="600" name="LEFT_HL"/>
-          <value id="601" name="RIGHT_HL"/>
-          <value id="602" name="TOP_HL"/>
-          <value id="603" name="BOTTOM_HL"/>
-          <value id="604" name="CENTER_HL"/>
-          <value id="605" name="EXIT_HL"/>
-          <value id="606" name="ALL_HL"/>
+        <enum id="632" name="SSM_TR_State_Machine" tagName="kcg_tag_SSM_TR_State_Machine">
+          <value id="633" name="SSM_TR_no_trans_State_Machine"/>
+          <value id="634" name="SSM_TR_ARRET_FORWARD_1_ARRET_State_Machine"/>
+          <value id="635" name="SSM_TR_FORWARD_ARRET_1_FORWARD_State_Machine"/>
         </enum>
-        <macro id="607" name="kcg_assign_array"/>
-        <macro id="608" name="kcg_assign_struct"/>
-        <macro id="609" name="kcg_lnot_uint8"/>
-        <macro id="610" name="kcg_lnot_uint16"/>
-        <macro id="611" name="kcg_lnot_uint32"/>
-        <macro id="612" name="kcg_lnot_uint64"/>
-        <macro id="613" name="kcg_lsl_uint8"/>
-        <macro id="614" name="kcg_lsl_uint16"/>
-        <macro id="615" name="kcg_lsl_uint32"/>
-        <macro id="616" name="kcg_lsl_uint64"/>
-        <macro id="617" name="kcg_true"/>
-        <macro id="618" name="kcg_false"/>
-        <macro id="619" name="kcg_lit_int8"/>
-        <macro id="620" name="kcg_lit_int16"/>
-        <macro id="621" name="kcg_lit_int32"/>
-        <macro id="622" name="kcg_lit_int64"/>
-        <macro id="623" name="kcg_lit_uint8"/>
-        <macro id="624" name="kcg_lit_uint16"/>
-        <macro id="625" name="kcg_lit_uint32"/>
-        <macro id="626" name="kcg_lit_uint64"/>
-        <macro id="627" name="kcg_lit_size"/>
-        <macro id="628" name="kcg_lit_float64"/>
-        <macro id="629" name="kcg_lit_float32"/>
-        <predefType id="630" name="kcg_int8"/>
-        <predefType id="631" name="kcg_int16"/>
-        <predefType id="632" name="kcg_int32"/>
-        <predefType id="633" name="kcg_int64"/>
-        <predefType id="634" name="kcg_uint8"/>
-        <predefType id="635" name="kcg_uint16"/>
-        <predefType id="636" name="kcg_uint32"/>
-        <predefType id="637" name="kcg_uint64"/>
-        <predefType id="638" name="kcg_size"/>
-        <predefType id="639" name="kcg_float64"/>
-        <predefType id="640" name="kcg_float32"/>
-        <predefType id="641" name="kcg_bool"/>
-        <predefType id="642" name="kcg_char"/>
-        <macro id="643" name="KCG_MAPW_CPY"/>
+        <enum id="636" name="SSM_ST_SM3" tagName="kcg_tag_SSM_ST_SM3">
+          <value id="637" name="SSM_st_ARRET_R_SM3"/>
+          <value id="638" name="SSM_st_MARCHE_P_SM3"/>
+          <value id="639" name="SSM_st_MARCHE_R_SM3"/>
+          <value id="640" name="SSM_st_ARRET_P_SM3"/>
+        </enum>
+        <enum id="641" name="SSM_TR_SM3" tagName="kcg_tag_SSM_TR_SM3">
+          <value id="642" name="SSM_TR_no_trans_SM3"/>
+          <value id="643" name="SSM_TR_ARRET_R_MARCHE_P_1_ARRET_R_SM3"/>
+          <value id="644" name="SSM_TR_MARCHE_P_MARCHE_R_1_MARCHE_P_SM3"/>
+          <value id="645" name="SSM_TR_MARCHE_R_ARRET_P_1_MARCHE_R_SM3"/>
+          <value id="646" name="SSM_TR_ARRET_P_ARRET_R_1_ARRET_P_SM3"/>
+        </enum>
+        <enum id="647" name="SensorMode_HL" tagName="kcg_tag_SensorMode_HL">
+          <value id="648" name="NO_SEN_HL"/>
+          <value id="649" name="TOUCH_PRESS_HL"/>
+          <value id="650" name="NXT_US_DIST_CM_HL"/>
+          <value id="651" name="COL_REFLECT_HL"/>
+          <value id="652" name="COL_AMBIENT_HL"/>
+          <value id="653" name="COL_COLOR_HL"/>
+          <value id="654" name="US_DIST_MM_HL"/>
+          <value id="655" name="GYRO_ANG_HL"/>
+          <value id="656" name="GYRO_RATE_HL"/>
+          <value id="657" name="IR_PROX_HL"/>
+          <value id="658" name="IR_SEEK_HL"/>
+          <value id="659" name="IR_REMOTE_HL"/>
+          <value id="660" name="NXT_IR_SEEKER_HL"/>
+          <value id="661" name="NXT_TEMP_C_HL"/>
+          <value id="662" name="NXT_TEMP_F_HL"/>
+        </enum>
+        <enum id="663" name="ButtonKind_HL" tagName="kcg_tag_ButtonKind_HL">
+          <value id="664" name="LEFT_HL"/>
+          <value id="665" name="RIGHT_HL"/>
+          <value id="666" name="TOP_HL"/>
+          <value id="667" name="BOTTOM_HL"/>
+          <value id="668" name="CENTER_HL"/>
+          <value id="669" name="EXIT_HL"/>
+          <value id="670" name="ALL_HL"/>
+        </enum>
+        <macro id="671" name="kcg_assign_array"/>
+        <macro id="672" name="kcg_assign_struct"/>
+        <macro id="673" name="kcg_lnot_uint8"/>
+        <macro id="674" name="kcg_lnot_uint16"/>
+        <macro id="675" name="kcg_lnot_uint32"/>
+        <macro id="676" name="kcg_lnot_uint64"/>
+        <macro id="677" name="kcg_lsl_uint8"/>
+        <macro id="678" name="kcg_lsl_uint16"/>
+        <macro id="679" name="kcg_lsl_uint32"/>
+        <macro id="680" name="kcg_lsl_uint64"/>
+        <macro id="681" name="kcg_true"/>
+        <macro id="682" name="kcg_false"/>
+        <macro id="683" name="kcg_lit_int8"/>
+        <macro id="684" name="kcg_lit_int16"/>
+        <macro id="685" name="kcg_lit_int32"/>
+        <macro id="686" name="kcg_lit_int64"/>
+        <macro id="687" name="kcg_lit_uint8"/>
+        <macro id="688" name="kcg_lit_uint16"/>
+        <macro id="689" name="kcg_lit_uint32"/>
+        <macro id="690" name="kcg_lit_uint64"/>
+        <macro id="691" name="kcg_lit_size"/>
+        <macro id="692" name="kcg_lit_float64"/>
+        <macro id="693" name="kcg_lit_float32"/>
+        <predefType id="694" name="kcg_int8"/>
+        <predefType id="695" name="kcg_int16"/>
+        <predefType id="696" name="kcg_int32"/>
+        <predefType id="697" name="kcg_int64"/>
+        <predefType id="698" name="kcg_uint8"/>
+        <predefType id="699" name="kcg_uint16"/>
+        <predefType id="700" name="kcg_uint32"/>
+        <predefType id="701" name="kcg_uint64"/>
+        <predefType id="702" name="kcg_size"/>
+        <predefType id="703" name="kcg_float64"/>
+        <predefType id="704" name="kcg_float32"/>
+        <predefType id="705" name="kcg_bool"/>
+        <predefType id="706" name="kcg_char"/>
+        <macro id="707" name="KCG_MAPW_CPY"/>
       </file>
-      <file id="644" name="kcg_consts.h">
-        <macro id="645" name="SONAR_DISTANCE_MED" type="632"/>
-        <macro id="646" name="OUT_A_ev3_Outputs" type="632"/>
-        <macro id="647" name="OUT_BC_ev3_Outputs" type="632"/>
-        <macro id="648" name="NO_SPEED_ev3_Outputs" type="634"/>
-        <macro id="649" name="MAX_SPEED_ev3_Outputs" type="634"/>
-        <macro id="650" name="AVG_SPEED_ev3_Outputs" type="634"/>
-        <macro id="651" name="COL_AMBIENT_ev3_Inputs" type="632"/>
-        <macro id="652" name="COL_COLOR_ev3_Inputs" type="632"/>
-        <macro id="653" name="COL_REFLECT_ev3_Inputs" type="632"/>
-        <macro id="654" name="GYRO_ANG_ev3_Inputs" type="632"/>
-        <macro id="655" name="IR_PROX_ev3_Inputs" type="632"/>
-        <macro id="656" name="IR_REMOTE_ev3_Inputs" type="632"/>
-        <macro id="657" name="IR_SEEK_ev3_Inputs" type="632"/>
-        <macro id="658" name="NO_SEN_ev3_Inputs" type="632"/>
-        <macro id="659" name="NXT_IR_SEEKER_ev3_Inputs" type="632"/>
-        <macro id="660" name="NXT_TEMP_C_ev3_Inputs" type="632"/>
-        <macro id="661" name="NXT_TEMP_F_ev3_Inputs" type="632"/>
-        <macro id="662" name="TOUCH_PRESS_ev3_Inputs" type="632"/>
-        <macro id="663" name="US_DIST_MM_ev3_Inputs" type="632"/>
-        <macro id="664" name="GYRO_RATE_ev3_Inputs" type="632"/>
-        <macro id="665" name="NXT_US_DIST_CM_ev3_Inputs" type="632"/>
-        <macro id="666" name="IN_2_ev3_Inputs" type="632"/>
-        <macro id="667" name="IN_3_ev3_Inputs" type="632"/>
-        <macro id="668" name="IN_4_ev3_Inputs" type="632"/>
-        <macro id="669" name="IN_1_ev3_Inputs" type="632"/>
-        <macro id="670" name="SONAR_DISTANCE_MED_NXT" type="632"/>
-        <macro id="671" name="BTN_EXIT_ev3_ButtonLED" type="634"/>
-        <macro id="672" name="BTN_RIGHT_ev3_ButtonLED" type="634"/>
-        <macro id="673" name="BTN_LEFT_ev3_ButtonLED" type="634"/>
-        <macro id="674" name="BTN_CENTER_ev3_ButtonLED" type="634"/>
-        <macro id="675" name="BTN_UP_ev3_ButtonLED" type="634"/>
-        <macro id="676" name="BTN_DOWN_ev3_ButtonLED" type="634"/>
-        <macro id="677" name="BTN_ALL_ev3_ButtonLED" type="634"/>
-        <macro id="678" name="MS_1_ev3_Break" type="632"/>
-        <macro id="679" name="MS_9_ev3_Break" type="632"/>
-        <macro id="680" name="MS_8_ev3_Break" type="632"/>
-        <macro id="681" name="MS_7_ev3_Break" type="632"/>
-        <macro id="682" name="MS_6_ev3_Break" type="632"/>
-        <macro id="683" name="MS_5_ev3_Break" type="632"/>
-        <macro id="684" name="MS_4_ev3_Break" type="632"/>
-        <macro id="685" name="MS_3_ev3_Break" type="632"/>
-        <macro id="686" name="MS_2_ev3_Break" type="632"/>
-        <macro id="687" name="MS_10_ev3_Break" type="632"/>
-        <macro id="688" name="MS_20_ev3_Break" type="632"/>
-        <macro id="689" name="MS_30_ev3_Break" type="632"/>
-        <macro id="690" name="MS_40_ev3_Break" type="632"/>
-        <macro id="691" name="MS_50_ev3_Break" type="632"/>
-        <macro id="692" name="MS_60_ev3_Break" type="632"/>
-        <macro id="693" name="MS_70_ev3_Break" type="632"/>
-        <macro id="694" name="MS_80_ev3_Break" type="632"/>
-        <macro id="695" name="MS_90_ev3_Break" type="632"/>
-        <macro id="696" name="MS_100_ev3_Break" type="632"/>
-        <macro id="697" name="MS_150_ev3_Break" type="632"/>
-        <macro id="698" name="MS_200_ev3_Break" type="632"/>
-        <macro id="699" name="SEC_9_ev3_Break" type="632"/>
-        <macro id="700" name="SEC_8_ev3_Break" type="632"/>
-        <macro id="701" name="SEC_7_ev3_Break" type="632"/>
-        <macro id="702" name="SEC_6_ev3_Break" type="632"/>
-        <macro id="703" name="SEC_5_ev3_Break" type="632"/>
-        <macro id="704" name="SEC_4_ev3_Break" type="632"/>
-        <macro id="705" name="SEC_3_ev3_Break" type="632"/>
-        <macro id="706" name="SEC_2_ev3_Break" type="632"/>
-        <macro id="707" name="SEC_1_ev3_Break" type="632"/>
-        <macro id="708" name="MS_900_ev3_Break" type="632"/>
-        <macro id="709" name="MS_800_ev3_Break" type="632"/>
-        <macro id="710" name="MS_700_ev3_Break" type="632"/>
-        <macro id="711" name="MS_600_ev3_Break" type="632"/>
-        <macro id="712" name="MS_500_ev3_Break" type="632"/>
-        <macro id="713" name="MS_450_ev3_Break" type="632"/>
-        <macro id="714" name="MS_400_ev3_Break" type="632"/>
-        <macro id="715" name="MS_350_ev3_Break" type="632"/>
-        <macro id="716" name="MS_300_ev3_Break" type="632"/>
-        <macro id="717" name="MS_250_ev3_Break" type="632"/>
-        <macro id="718" name="SEC_20_ev3_Break" type="632"/>
-        <macro id="719" name="SEC_15_ev3_Break" type="632"/>
-        <macro id="720" name="SEC_10_ev3_Break" type="632"/>
-        <macro id="721" name="MIN_1_ev3_Break" type="632"/>
-        <macro id="722" name="SEC_30_ev3_Break" type="632"/>
-        <macro id="723" name="N1_ev3_Display" type="632"/>
-        <macro id="724" name="LED_BLACK_ev3_ButtonLED" type="634"/>
-        <macro id="725" name="LED_RED_PULSE_ev3_ButtonLED" type="634"/>
-        <macro id="726" name="LED_GREEN_PULSE_ev3_ButtonLED" type="634"/>
-        <macro id="727" name="LED_ORANGE_FLASH_ev3_ButtonLED" type="634"/>
-        <macro id="728" name="LED_RED_FLASH_ev3_ButtonLED" type="634"/>
-        <macro id="729" name="LED_GREEN_FLASH_ev3_ButtonLED" type="634"/>
-        <macro id="730" name="LED_ORANGE_ev3_ButtonLED" type="634"/>
-        <macro id="731" name="LED_RED_ev3_ButtonLED" type="634"/>
-        <macro id="732" name="LED_GREEN_ev3_ButtonLED" type="634"/>
-        <macro id="733" name="LED_ORANGE_PULSE_ev3_ButtonLED" type="634"/>
-        <macro id="734" name="TONE_C2_ev3_Sounds" type="635"/>
-        <macro id="735" name="TONE_CS2_ev3_Sounds" type="635"/>
-        <macro id="736" name="TONE_D2_ev3_Sounds" type="635"/>
-        <macro id="737" name="TONE_DS2_ev3_Sounds" type="635"/>
-        <macro id="738" name="TONE_E2_ev3_Sounds" type="635"/>
-        <macro id="739" name="TONE_F2_ev3_Sounds" type="635"/>
-        <macro id="740" name="TONE_FS2_ev3_Sounds" type="635"/>
-        <macro id="741" name="TONE_A2_ev3_Sounds" type="635"/>
-        <macro id="742" name="TONE_AS2_ev3_Sounds" type="635"/>
-        <macro id="743" name="TONE_G2_ev3_Sounds" type="635"/>
-        <macro id="744" name="TONE_GS2_ev3_Sounds" type="635"/>
-        <macro id="745" name="TONE_B2_ev3_Sounds" type="635"/>
-        <macro id="746" name="NOTE_WHOLE_ev3_Sounds" type="635"/>
-        <macro id="747" name="NOTE_HALF_ev3_Sounds" type="635"/>
-        <macro id="748" name="NOTE_QUARTER_ev3_Sounds" type="635"/>
-        <macro id="749" name="NOTE_EIGHT_ev3_Sounds" type="635"/>
-        <macro id="750" name="NOTE_SIXTEEN_ev3_Sounds" type="635"/>
-        <macro id="751" name="SOUND_CLICK_ev3_Sounds" type="634"/>
-        <macro id="752" name="SOUND_DOUBLE_BEEP_ev3_Sounds" type="634"/>
-        <macro id="753" name="SOUND_DOWN_ev3_Sounds" type="634"/>
-        <macro id="754" name="SOUND_UP_ev3_Sounds" type="634"/>
-        <macro id="755" name="SOUND_LOW_BEEP_ev3_Sounds" type="634"/>
-        <macro id="756" name="SOUND_FAST_UP_ev3_Sounds" type="634"/>
-        <macro id="757" name="SOUND_STATE_IDLE_ev3_Sounds" type="634"/>
-        <macro id="758" name="SOUND_STATE_SETUP_FILE_ev3_Sounds" type="634"/>
-        <macro id="759" name="SOUND_STATE_FILE_ev3_Sounds" type="634"/>
-        <macro id="760" name="SOUND_STATE_FILE_LOOPING_ev3_Sounds" type="634"/>
-        <macro id="761" name="SOUND_STATE_TONE_ev3_Sounds" type="634"/>
-        <macro id="762" name="SOUND_STATE_TONE_LOOPING_ev3_Sounds" type="634"/>
-        <macro id="763" name="SOUND_STATE_STOP_ev3_Sounds" type="634"/>
-        <macro id="764" name="M1_ev3_Sounds" type="634"/>
-        <macro id="765" name="OUT_B_ev3_Outputs" type="632"/>
-        <macro id="766" name="OUT_C_ev3_Outputs" type="632"/>
-        <macro id="767" name="OUT_D_ev3_Outputs" type="632"/>
-        <macro id="768" name="OUT_AB_ev3_Outputs" type="632"/>
-        <macro id="769" name="OUT_AC_ev3_Outputs" type="632"/>
-        <macro id="770" name="OUT_AD_ev3_Outputs" type="632"/>
-        <macro id="771" name="OUT_BD_ev3_Outputs" type="632"/>
-        <macro id="772" name="OUT_CD_ev3_Outputs" type="632"/>
-        <macro id="773" name="OUT_ABC_ev3_Outputs" type="632"/>
-        <macro id="774" name="OUT_BCD_ev3_Outputs" type="632"/>
-        <macro id="775" name="OUT_ABCD_ev3_Outputs" type="632"/>
-        <macro id="776" name="OUT_ALL_ev3_Outputs" type="632"/>
-        <macro id="777" name="MIN_SPEED_ev3_Outputs" type="634"/>
-        <macro id="778" name="BEACON_CH_1_ev3_Inputs" type="632"/>
-        <macro id="779" name="BEACON_CH_2_ev3_Inputs" type="632"/>
-        <macro id="780" name="BEACON_CH_3_ev3_Inputs" type="632"/>
-        <macro id="781" name="BEACON_CH_4_ev3_Inputs" type="632"/>
-        <macro id="782" name="BEACON_OFF_ev3_Inputs" type="632"/>
-        <macro id="783" name="BEACON_UP_LEFT_ev3_Inputs" type="632"/>
-        <macro id="784" name="BEACON_DOWN_LEFT_ev3_Inputs" type="632"/>
-        <macro id="785" name="BEACON_UP_RIGHT_ev3_Inputs" type="632"/>
-        <macro id="786" name="BEACON_DOWN_RIGHT_ev3_Inputs" type="632"/>
-        <macro id="787" name="BEACON_UP_ev3_Inputs" type="632"/>
-        <macro id="788" name="BEACON_DIAG_UP_LEFT_ev3_Inputs" type="632"/>
-        <macro id="789" name="BEACON_DIAG_UP_RIGHT_ev3_Inputs" type="632"/>
-        <macro id="790" name="BEACON_DOWN_ev3_Inputs" type="632"/>
-        <macro id="791" name="BEACON_ON_ev3_Inputs" type="632"/>
-        <macro id="792" name="BEACON_LEFT_ev3_Inputs" type="632"/>
-        <macro id="793" name="BEACON_RIGHT_ev3_Inputs" type="632"/>
-        <macro id="794" name="BLACK_COLOR_ev3_Inputs" type="632"/>
-        <macro id="795" name="BLUE_COLOR_ev3_Inputs" type="632"/>
-        <macro id="796" name="GREEN_COLOR_ev3_Inputs" type="632"/>
-        <macro id="797" name="YELLOW_COLOR_ev3_Inputs" type="632"/>
-        <macro id="798" name="RED_COLOR_ev3_Inputs" type="632"/>
-        <macro id="799" name="WHITE_COLOR_ev3_Inputs" type="632"/>
-        <macro id="800" name="NXTCOLOR_IDX_RED_ev3_Inputs" type="632"/>
-        <macro id="801" name="NXTCOLOR_IDX_GREEN_ev3_Inputs" type="632"/>
-        <macro id="802" name="NXTCOLOR_IDX_BLUE_ev3_Inputs" type="632"/>
-        <macro id="803" name="NXTCOLOR_IDX_BLANK_ev3_Inputs" type="632"/>
-        <macro id="804" name="LIGHT_MIN_ev3_Inputs" type="632"/>
-        <macro id="805" name="LIGHT_MAX_ev3_Inputs" type="632"/>
-        <macro id="806" name="SONAR_DISTANCE_MAX_ev3_Inputs" type="632"/>
-        <macro id="807" name="SONAR_DISTANCE_MIN_ev3_Inputs" type="632"/>
-        <macro id="808" name="MIN_PROX_ev3_Inputs" type="632"/>
-        <macro id="809" name="MAX_PROX_ev3_Inputs" type="632"/>
-        <macro id="810" name="NEG_SEEK_BEACON_MIN_ev3_Inputs" type="632"/>
-        <macro id="811" name="NEG_SEEK_BEACON_MAX_ev3_Inputs" type="632"/>
-        <macro id="812" name="POS_SEEK_BEACON_MAX_ev3_Inputs" type="632"/>
-        <macro id="813" name="POS_SEEK_BEACON_MIN_ev3_Inputs" type="632"/>
+      <file id="708" name="kcg_consts.h">
+        <macro id="709" name="SEUIL_NOIR" type="696"/>
+        <macro id="710" name="OUT_A_ev3_Outputs" type="696"/>
+        <macro id="711" name="OUT_B_ev3_Outputs" type="696"/>
+        <macro id="712" name="OUT_C_ev3_Outputs" type="696"/>
+        <macro id="713" name="OUT_BC_ev3_Outputs" type="696"/>
+        <macro id="714" name="NO_SPEED_ev3_Outputs" type="698"/>
+        <macro id="715" name="AVG_SPEED_ev3_Outputs" type="698"/>
+        <macro id="716" name="COL_AMBIENT_ev3_Inputs" type="696"/>
+        <macro id="717" name="COL_COLOR_ev3_Inputs" type="696"/>
+        <macro id="718" name="COL_REFLECT_ev3_Inputs" type="696"/>
+        <macro id="719" name="GYRO_ANG_ev3_Inputs" type="696"/>
+        <macro id="720" name="IR_PROX_ev3_Inputs" type="696"/>
+        <macro id="721" name="IR_REMOTE_ev3_Inputs" type="696"/>
+        <macro id="722" name="IR_SEEK_ev3_Inputs" type="696"/>
+        <macro id="723" name="NO_SEN_ev3_Inputs" type="696"/>
+        <macro id="724" name="NXT_IR_SEEKER_ev3_Inputs" type="696"/>
+        <macro id="725" name="NXT_TEMP_C_ev3_Inputs" type="696"/>
+        <macro id="726" name="NXT_TEMP_F_ev3_Inputs" type="696"/>
+        <macro id="727" name="TOUCH_PRESS_ev3_Inputs" type="696"/>
+        <macro id="728" name="US_DIST_MM_ev3_Inputs" type="696"/>
+        <macro id="729" name="GYRO_RATE_ev3_Inputs" type="696"/>
+        <macro id="730" name="NXT_US_DIST_CM_ev3_Inputs" type="696"/>
+        <macro id="731" name="IN_2_ev3_Inputs" type="696"/>
+        <macro id="732" name="IN_3_ev3_Inputs" type="696"/>
+        <macro id="733" name="IN_4_ev3_Inputs" type="696"/>
+        <macro id="734" name="IN_1_ev3_Inputs" type="696"/>
+        <macro id="735" name="SONAR_DISTANCE_MED_NXT" type="696"/>
+        <macro id="736" name="SONAR_DISTANCE_MED" type="696"/>
+        <macro id="737" name="BTN_EXIT_ev3_ButtonLED" type="698"/>
+        <macro id="738" name="BTN_RIGHT_ev3_ButtonLED" type="698"/>
+        <macro id="739" name="BTN_LEFT_ev3_ButtonLED" type="698"/>
+        <macro id="740" name="BTN_CENTER_ev3_ButtonLED" type="698"/>
+        <macro id="741" name="BTN_UP_ev3_ButtonLED" type="698"/>
+        <macro id="742" name="BTN_DOWN_ev3_ButtonLED" type="698"/>
+        <macro id="743" name="BTN_ALL_ev3_ButtonLED" type="698"/>
+        <macro id="744" name="MS_1_ev3_Break" type="696"/>
+        <macro id="745" name="MS_9_ev3_Break" type="696"/>
+        <macro id="746" name="MS_8_ev3_Break" type="696"/>
+        <macro id="747" name="MS_7_ev3_Break" type="696"/>
+        <macro id="748" name="MS_6_ev3_Break" type="696"/>
+        <macro id="749" name="MS_5_ev3_Break" type="696"/>
+        <macro id="750" name="MS_4_ev3_Break" type="696"/>
+        <macro id="751" name="MS_3_ev3_Break" type="696"/>
+        <macro id="752" name="MS_2_ev3_Break" type="696"/>
+        <macro id="753" name="MS_10_ev3_Break" type="696"/>
+        <macro id="754" name="MS_20_ev3_Break" type="696"/>
+        <macro id="755" name="MS_30_ev3_Break" type="696"/>
+        <macro id="756" name="MS_40_ev3_Break" type="696"/>
+        <macro id="757" name="MS_50_ev3_Break" type="696"/>
+        <macro id="758" name="MS_60_ev3_Break" type="696"/>
+        <macro id="759" name="MS_70_ev3_Break" type="696"/>
+        <macro id="760" name="MS_80_ev3_Break" type="696"/>
+        <macro id="761" name="MS_90_ev3_Break" type="696"/>
+        <macro id="762" name="MS_100_ev3_Break" type="696"/>
+        <macro id="763" name="MS_150_ev3_Break" type="696"/>
+        <macro id="764" name="MS_200_ev3_Break" type="696"/>
+        <macro id="765" name="SEC_9_ev3_Break" type="696"/>
+        <macro id="766" name="SEC_8_ev3_Break" type="696"/>
+        <macro id="767" name="SEC_7_ev3_Break" type="696"/>
+        <macro id="768" name="SEC_6_ev3_Break" type="696"/>
+        <macro id="769" name="SEC_5_ev3_Break" type="696"/>
+        <macro id="770" name="SEC_4_ev3_Break" type="696"/>
+        <macro id="771" name="SEC_3_ev3_Break" type="696"/>
+        <macro id="772" name="SEC_2_ev3_Break" type="696"/>
+        <macro id="773" name="SEC_1_ev3_Break" type="696"/>
+        <macro id="774" name="MS_900_ev3_Break" type="696"/>
+        <macro id="775" name="MS_800_ev3_Break" type="696"/>
+        <macro id="776" name="MS_700_ev3_Break" type="696"/>
+        <macro id="777" name="MS_600_ev3_Break" type="696"/>
+        <macro id="778" name="MS_500_ev3_Break" type="696"/>
+        <macro id="779" name="MS_450_ev3_Break" type="696"/>
+        <macro id="780" name="MS_400_ev3_Break" type="696"/>
+        <macro id="781" name="MS_350_ev3_Break" type="696"/>
+        <macro id="782" name="MS_300_ev3_Break" type="696"/>
+        <macro id="783" name="MS_250_ev3_Break" type="696"/>
+        <macro id="784" name="SEC_20_ev3_Break" type="696"/>
+        <macro id="785" name="SEC_15_ev3_Break" type="696"/>
+        <macro id="786" name="SEC_10_ev3_Break" type="696"/>
+        <macro id="787" name="MIN_1_ev3_Break" type="696"/>
+        <macro id="788" name="SEC_30_ev3_Break" type="696"/>
+        <macro id="789" name="N1_ev3_Display" type="696"/>
+        <macro id="790" name="LED_BLACK_ev3_ButtonLED" type="698"/>
+        <macro id="791" name="LED_RED_PULSE_ev3_ButtonLED" type="698"/>
+        <macro id="792" name="LED_GREEN_PULSE_ev3_ButtonLED" type="698"/>
+        <macro id="793" name="LED_ORANGE_FLASH_ev3_ButtonLED" type="698"/>
+        <macro id="794" name="LED_RED_FLASH_ev3_ButtonLED" type="698"/>
+        <macro id="795" name="LED_GREEN_FLASH_ev3_ButtonLED" type="698"/>
+        <macro id="796" name="LED_ORANGE_ev3_ButtonLED" type="698"/>
+        <macro id="797" name="LED_RED_ev3_ButtonLED" type="698"/>
+        <macro id="798" name="LED_GREEN_ev3_ButtonLED" type="698"/>
+        <macro id="799" name="LED_ORANGE_PULSE_ev3_ButtonLED" type="698"/>
+        <macro id="800" name="TONE_C2_ev3_Sounds" type="699"/>
+        <macro id="801" name="TONE_CS2_ev3_Sounds" type="699"/>
+        <macro id="802" name="TONE_D2_ev3_Sounds" type="699"/>
+        <macro id="803" name="TONE_DS2_ev3_Sounds" type="699"/>
+        <macro id="804" name="TONE_E2_ev3_Sounds" type="699"/>
+        <macro id="805" name="TONE_F2_ev3_Sounds" type="699"/>
+        <macro id="806" name="TONE_FS2_ev3_Sounds" type="699"/>
+        <macro id="807" name="TONE_A2_ev3_Sounds" type="699"/>
+        <macro id="808" name="TONE_AS2_ev3_Sounds" type="699"/>
+        <macro id="809" name="TONE_G2_ev3_Sounds" type="699"/>
+        <macro id="810" name="TONE_GS2_ev3_Sounds" type="699"/>
+        <macro id="811" name="TONE_B2_ev3_Sounds" type="699"/>
+        <macro id="812" name="NOTE_WHOLE_ev3_Sounds" type="699"/>
+        <macro id="813" name="NOTE_HALF_ev3_Sounds" type="699"/>
+        <macro id="814" name="NOTE_QUARTER_ev3_Sounds" type="699"/>
+        <macro id="815" name="NOTE_EIGHT_ev3_Sounds" type="699"/>
+        <macro id="816" name="NOTE_SIXTEEN_ev3_Sounds" type="699"/>
+        <macro id="817" name="SOUND_CLICK_ev3_Sounds" type="698"/>
+        <macro id="818" name="SOUND_DOUBLE_BEEP_ev3_Sounds" type="698"/>
+        <macro id="819" name="SOUND_DOWN_ev3_Sounds" type="698"/>
+        <macro id="820" name="SOUND_UP_ev3_Sounds" type="698"/>
+        <macro id="821" name="SOUND_LOW_BEEP_ev3_Sounds" type="698"/>
+        <macro id="822" name="SOUND_FAST_UP_ev3_Sounds" type="698"/>
+        <macro id="823" name="SOUND_STATE_IDLE_ev3_Sounds" type="698"/>
+        <macro id="824" name="SOUND_STATE_SETUP_FILE_ev3_Sounds" type="698"/>
+        <macro id="825" name="SOUND_STATE_FILE_ev3_Sounds" type="698"/>
+        <macro id="826" name="SOUND_STATE_FILE_LOOPING_ev3_Sounds" type="698"/>
+        <macro id="827" name="SOUND_STATE_TONE_ev3_Sounds" type="698"/>
+        <macro id="828" name="SOUND_STATE_TONE_LOOPING_ev3_Sounds" type="698"/>
+        <macro id="829" name="SOUND_STATE_STOP_ev3_Sounds" type="698"/>
+        <macro id="830" name="M1_ev3_Sounds" type="698"/>
+        <macro id="831" name="OUT_D_ev3_Outputs" type="696"/>
+        <macro id="832" name="OUT_AB_ev3_Outputs" type="696"/>
+        <macro id="833" name="OUT_AC_ev3_Outputs" type="696"/>
+        <macro id="834" name="OUT_AD_ev3_Outputs" type="696"/>
+        <macro id="835" name="OUT_BD_ev3_Outputs" type="696"/>
+        <macro id="836" name="OUT_CD_ev3_Outputs" type="696"/>
+        <macro id="837" name="OUT_ABC_ev3_Outputs" type="696"/>
+        <macro id="838" name="OUT_BCD_ev3_Outputs" type="696"/>
+        <macro id="839" name="OUT_ABCD_ev3_Outputs" type="696"/>
+        <macro id="840" name="OUT_ALL_ev3_Outputs" type="696"/>
+        <macro id="841" name="MIN_SPEED_ev3_Outputs" type="698"/>
+        <macro id="842" name="MAX_SPEED_ev3_Outputs" type="698"/>
+        <macro id="843" name="BEACON_CH_1_ev3_Inputs" type="696"/>
+        <macro id="844" name="BEACON_CH_2_ev3_Inputs" type="696"/>
+        <macro id="845" name="BEACON_CH_3_ev3_Inputs" type="696"/>
+        <macro id="846" name="BEACON_CH_4_ev3_Inputs" type="696"/>
+        <macro id="847" name="BEACON_OFF_ev3_Inputs" type="696"/>
+        <macro id="848" name="BEACON_UP_LEFT_ev3_Inputs" type="696"/>
+        <macro id="849" name="BEACON_DOWN_LEFT_ev3_Inputs" type="696"/>
+        <macro id="850" name="BEACON_UP_RIGHT_ev3_Inputs" type="696"/>
+        <macro id="851" name="BEACON_DOWN_RIGHT_ev3_Inputs" type="696"/>
+        <macro id="852" name="BEACON_UP_ev3_Inputs" type="696"/>
+        <macro id="853" name="BEACON_DIAG_UP_LEFT_ev3_Inputs" type="696"/>
+        <macro id="854" name="BEACON_DIAG_UP_RIGHT_ev3_Inputs" type="696"/>
+        <macro id="855" name="BEACON_DOWN_ev3_Inputs" type="696"/>
+        <macro id="856" name="BEACON_ON_ev3_Inputs" type="696"/>
+        <macro id="857" name="BEACON_LEFT_ev3_Inputs" type="696"/>
+        <macro id="858" name="BEACON_RIGHT_ev3_Inputs" type="696"/>
+        <macro id="859" name="BLACK_COLOR_ev3_Inputs" type="696"/>
+        <macro id="860" name="BLUE_COLOR_ev3_Inputs" type="696"/>
+        <macro id="861" name="GREEN_COLOR_ev3_Inputs" type="696"/>
+        <macro id="862" name="YELLOW_COLOR_ev3_Inputs" type="696"/>
+        <macro id="863" name="RED_COLOR_ev3_Inputs" type="696"/>
+        <macro id="864" name="WHITE_COLOR_ev3_Inputs" type="696"/>
+        <macro id="865" name="NXTCOLOR_IDX_RED_ev3_Inputs" type="696"/>
+        <macro id="866" name="NXTCOLOR_IDX_GREEN_ev3_Inputs" type="696"/>
+        <macro id="867" name="NXTCOLOR_IDX_BLUE_ev3_Inputs" type="696"/>
+        <macro id="868" name="NXTCOLOR_IDX_BLANK_ev3_Inputs" type="696"/>
+        <macro id="869" name="LIGHT_MIN_ev3_Inputs" type="696"/>
+        <macro id="870" name="LIGHT_MAX_ev3_Inputs" type="696"/>
+        <macro id="871" name="SONAR_DISTANCE_MAX_ev3_Inputs" type="696"/>
+        <macro id="872" name="SONAR_DISTANCE_MIN_ev3_Inputs" type="696"/>
+        <macro id="873" name="MIN_PROX_ev3_Inputs" type="696"/>
+        <macro id="874" name="MAX_PROX_ev3_Inputs" type="696"/>
+        <macro id="875" name="NEG_SEEK_BEACON_MIN_ev3_Inputs" type="696"/>
+        <macro id="876" name="NEG_SEEK_BEACON_MAX_ev3_Inputs" type="696"/>
+        <macro id="877" name="POS_SEEK_BEACON_MAX_ev3_Inputs" type="696"/>
+        <macro id="878" name="POS_SEEK_BEACON_MIN_ev3_Inputs" type="696"/>
       </file>
-      <file id="814" name="kcg_sensors.h"/>
-      <file id="815" name="kcg_imported_functions.h">
-        <function id="816" name="readSensor_ev3_Inputs" returnType="632">
-          <parameter id="817" name="chain" type="632" pointer="false"/>
-          <parameter id="818" name="input" type="632" pointer="false"/>
+      <file id="879" name="kcg_sensors.h"/>
+      <file id="880" name="kcg_imported_functions.h">
+        <function id="881" name="readSensor_ev3_Inputs" returnType="696">
+          <parameter id="882" name="chain" type="696" pointer="false"/>
+          <parameter id="883" name="input" type="696" pointer="false"/>
         </function>
-        <function id="819" name="setAllSensorMode_ev3_Inputs" returnType="632">
-          <parameter id="820" name="mode_1" type="632" pointer="false"/>
-          <parameter id="821" name="mode_2" type="632" pointer="false"/>
-          <parameter id="822" name="mode_3" type="632" pointer="false"/>
-          <parameter id="823" name="mode_4" type="632" pointer="false"/>
+        <function id="884" name="setAllSensorMode_ev3_Inputs" returnType="696">
+          <parameter id="885" name="mode_1" type="696" pointer="false"/>
+          <parameter id="886" name="mode_2" type="696" pointer="false"/>
+          <parameter id="887" name="mode_3" type="696" pointer="false"/>
+          <parameter id="888" name="mode_4" type="696" pointer="false"/>
         </function>
-        <function id="824" name="OnFwdSync_ev3_Outputs">
-          <parameter id="825" name="output" type="632" pointer="false"/>
-          <parameter id="826" name="speed" type="634" pointer="false"/>
+        <function id="889" name="OnFwdSync_ev3_Outputs">
+          <parameter id="890" name="output" type="696" pointer="false"/>
+          <parameter id="891" name="speed" type="698" pointer="false"/>
         </function>
-        <function id="827" name="OnRevSync_ev3_Outputs">
-          <parameter id="828" name="output" type="632" pointer="false"/>
-          <parameter id="829" name="speed" type="634" pointer="false"/>
+        <function id="892" name="OnRevSync_ev3_Outputs">
+          <parameter id="893" name="output" type="696" pointer="false"/>
+          <parameter id="894" name="speed" type="698" pointer="false"/>
         </function>
-        <function id="830" name="Off_ev3_Outputs">
-          <parameter id="831" name="output" type="632" pointer="false"/>
+        <function id="895" name="Off_ev3_Outputs">
+          <parameter id="896" name="output" type="696" pointer="false"/>
         </function>
       </file>
     </c>
-    <map srcId="639" dstId="628" role="wrapped-lit"/>
-    <map srcId="640" dstId="629" role="wrapped-lit"/>
-    <map srcId="638" dstId="627" role="wrapped-lit"/>
-    <map srcId="637" dstId="626" role="wrapped-lit"/>
-    <map srcId="637" dstId="612" role="wrapped-lnot"/>
-    <map srcId="637" dstId="616" role="wrapped-lsl"/>
-    <map srcId="636" dstId="625" role="wrapped-lit"/>
-    <map srcId="636" dstId="611" role="wrapped-lnot"/>
-    <map srcId="636" dstId="615" role="wrapped-lsl"/>
-    <map srcId="635" dstId="624" role="wrapped-lit"/>
-    <map srcId="635" dstId="610" role="wrapped-lnot"/>
-    <map srcId="635" dstId="614" role="wrapped-lsl"/>
-    <map srcId="634" dstId="623" role="wrapped-lit"/>
-    <map srcId="634" dstId="609" role="wrapped-lnot"/>
-    <map srcId="634" dstId="613" role="wrapped-lsl"/>
-    <map srcId="633" dstId="622" role="wrapped-lit"/>
-    <map srcId="632" dstId="621" role="wrapped-lit"/>
-    <map srcId="631" dstId="620" role="wrapped-lit"/>
-    <map srcId="630" dstId="619" role="wrapped-lit"/>
-    <map srcId="570" dstId="557" role="type-use"/>
-    <map srcId="570" dstId="558" role="type-comparison"/>
-    <map srcId="570" dstId="565" role="type-copy"/>
-    <map srcId="567" dstId="561" role="type-use"/>
-    <map srcId="567" dstId="562" role="type-comparison"/>
-    <map srcId="567" dstId="566" role="type-copy"/>
+    <map srcId="703" dstId="692" role="wrapped-lit"/>
+    <map srcId="704" dstId="693" role="wrapped-lit"/>
+    <map srcId="702" dstId="691" role="wrapped-lit"/>
+    <map srcId="701" dstId="690" role="wrapped-lit"/>
+    <map srcId="701" dstId="676" role="wrapped-lnot"/>
+    <map srcId="701" dstId="680" role="wrapped-lsl"/>
+    <map srcId="700" dstId="689" role="wrapped-lit"/>
+    <map srcId="700" dstId="675" role="wrapped-lnot"/>
+    <map srcId="700" dstId="679" role="wrapped-lsl"/>
+    <map srcId="699" dstId="688" role="wrapped-lit"/>
+    <map srcId="699" dstId="674" role="wrapped-lnot"/>
+    <map srcId="699" dstId="678" role="wrapped-lsl"/>
+    <map srcId="698" dstId="687" role="wrapped-lit"/>
+    <map srcId="698" dstId="673" role="wrapped-lnot"/>
+    <map srcId="698" dstId="677" role="wrapped-lsl"/>
+    <map srcId="697" dstId="686" role="wrapped-lit"/>
+    <map srcId="696" dstId="685" role="wrapped-lit"/>
+    <map srcId="695" dstId="684" role="wrapped-lit"/>
+    <map srcId="694" dstId="683" role="wrapped-lit"/>
+    <map srcId="616" dstId="603" role="type-use"/>
+    <map srcId="616" dstId="604" role="type-comparison"/>
+    <map srcId="616" dstId="611" role="type-copy"/>
+    <map srcId="613" dstId="607" role="type-use"/>
+    <map srcId="613" dstId="608" role="type-comparison"/>
+    <map srcId="613" dstId="612" role="type-copy"/>
+    <map srcId="593" dstId="589" role="clock"/>
+    <map srcId="593" dstId="631" role="clock-value"/>
+    <map srcId="592" dstId="589" role="clock"/>
+    <map srcId="592" dstId="631" role="clock-value"/>
+    <map srcId="591" dstId="589" role="clock"/>
+    <map srcId="591" dstId="631" role="clock-value"/>
+    <map srcId="590" dstId="589" role="clock"/>
+    <map srcId="590" dstId="631" role="clock-value"/>
+    <map srcId="588" dstId="589" role="clock"/>
+    <map srcId="588" dstId="631" role="clock-value"/>
+    <map srcId="587" dstId="589" role="clock"/>
+    <map srcId="587" dstId="631" role="clock-value"/>
+    <map srcId="580" dstId="589" role="clock"/>
+    <map srcId="580" dstId="631" role="clock-value"/>
   </generated>
-  <map modelId="189" generatedId="606"/>
-  <map modelId="188" generatedId="605"/>
-  <map modelId="187" generatedId="604"/>
-  <map modelId="186" generatedId="603"/>
-  <map modelId="185" generatedId="602"/>
-  <map modelId="184" generatedId="601"/>
-  <map modelId="183" generatedId="600"/>
-  <map modelId="193" generatedId="586"/>
-  <map modelId="205" generatedId="598"/>
-  <map modelId="204" generatedId="597"/>
-  <map modelId="203" generatedId="596"/>
-  <map modelId="202" generatedId="595"/>
-  <map modelId="201" generatedId="594"/>
-  <map modelId="200" generatedId="593"/>
-  <map modelId="199" generatedId="592"/>
-  <map modelId="198" generatedId="591"/>
-  <map modelId="197" generatedId="590"/>
-  <map modelId="196" generatedId="589"/>
-  <map modelId="195" generatedId="588"/>
-  <map modelId="194" generatedId="587"/>
-  <map modelId="191" generatedId="584"/>
-  <map modelId="192" generatedId="585"/>
-  <map modelId="170" generatedId="578"/>
-  <map modelId="168" generatedId="577"/>
-  <map modelId="175" generatedId="580"/>
-  <map modelId="173" generatedId="579"/>
-  <map modelId="165" generatedId="576" role="autom-no-trans-enum"/>
-  <map modelId="180" generatedId="582"/>
-  <map modelId="178" generatedId="581"/>
-  <map modelId="176" generatedId="574"/>
-  <map modelId="166" generatedId="572"/>
-  <map modelId="171" generatedId="573"/>
-  <map modelId="20" generatedId="408" role="context-parameter"/>
-  <map modelId="20" generatedId="407" role="init-method"/>
-  <map modelId="20" generatedId="410" role="context-parameter"/>
-  <map modelId="20" generatedId="409" role="reset-method"/>
-  <map modelId="20" generatedId="412" role="context-parameter"/>
-  <map modelId="30" generatedId="533"/>
-  <map modelId="29" generatedId="532"/>
-  <map modelId="28" generatedId="531"/>
-  <map modelId="27" generatedId="530"/>
-  <map modelId="26" generatedId="529"/>
-  <map modelId="25" generatedId="528"/>
-  <map modelId="24" generatedId="527"/>
-  <map modelId="23" generatedId="526"/>
-  <map modelId="22" generatedId="525"/>
-  <map modelId="21" generatedId="524"/>
-  <map modelId="150" generatedId="523"/>
-  <map modelId="151" generatedId="522"/>
-  <map modelId="152" generatedId="521"/>
-  <map modelId="153" generatedId="520"/>
-  <map modelId="148" generatedId="519"/>
-  <map modelId="149" generatedId="518"/>
-  <map modelId="127" generatedId="517"/>
-  <map modelId="126" generatedId="516"/>
-  <map modelId="144" generatedId="515"/>
-  <map modelId="143" generatedId="514"/>
-  <map modelId="142" generatedId="513"/>
-  <map modelId="141" generatedId="512"/>
-  <map modelId="140" generatedId="511"/>
-  <map modelId="139" generatedId="510"/>
-  <map modelId="138" generatedId="509"/>
-  <map modelId="137" generatedId="508"/>
-  <map modelId="136" generatedId="507"/>
-  <map modelId="135" generatedId="506"/>
-  <map modelId="134" generatedId="505"/>
-  <map modelId="133" generatedId="504"/>
-  <map modelId="132" generatedId="503"/>
-  <map modelId="131" generatedId="502"/>
-  <map modelId="130" generatedId="501"/>
-  <map modelId="129" generatedId="500"/>
-  <map modelId="128" generatedId="499"/>
-  <map modelId="107" generatedId="498"/>
-  <map modelId="106" generatedId="497"/>
-  <map modelId="124" generatedId="496"/>
-  <map modelId="123" generatedId="495"/>
-  <map modelId="122" generatedId="494"/>
-  <map modelId="121" generatedId="493"/>
-  <map modelId="120" generatedId="492"/>
-  <map modelId="119" generatedId="491"/>
-  <map modelId="118" generatedId="490"/>
-  <map modelId="117" generatedId="489"/>
-  <map modelId="116" generatedId="488"/>
-  <map modelId="115" generatedId="487"/>
-  <map modelId="114" generatedId="486"/>
-  <map modelId="113" generatedId="485"/>
-  <map modelId="112" generatedId="484"/>
-  <map modelId="111" generatedId="483"/>
-  <map modelId="110" generatedId="482"/>
-  <map modelId="109" generatedId="481"/>
-  <map modelId="108" generatedId="480"/>
-  <map modelId="87" generatedId="479"/>
-  <map modelId="86" generatedId="478"/>
-  <map modelId="104" generatedId="477"/>
-  <map modelId="103" generatedId="476"/>
-  <map modelId="102" generatedId="475"/>
-  <map modelId="101" generatedId="474"/>
-  <map modelId="100" generatedId="473"/>
-  <map modelId="99" generatedId="472"/>
-  <map modelId="98" generatedId="471"/>
-  <map modelId="97" generatedId="470"/>
-  <map modelId="96" generatedId="469"/>
-  <map modelId="95" generatedId="468"/>
-  <map modelId="94" generatedId="467"/>
-  <map modelId="93" generatedId="466"/>
-  <map modelId="92" generatedId="465"/>
-  <map modelId="91" generatedId="464"/>
-  <map modelId="90" generatedId="463"/>
-  <map modelId="89" generatedId="462"/>
-  <map modelId="88" generatedId="461"/>
-  <map modelId="67" generatedId="460"/>
-  <map modelId="66" generatedId="459"/>
-  <map modelId="84" generatedId="458"/>
-  <map modelId="83" generatedId="457"/>
-  <map modelId="82" generatedId="456"/>
-  <map modelId="81" generatedId="455"/>
-  <map modelId="80" generatedId="454"/>
-  <map modelId="79" generatedId="453"/>
-  <map modelId="78" generatedId="452"/>
-  <map modelId="77" generatedId="451"/>
-  <map modelId="76" generatedId="450"/>
-  <map modelId="75" generatedId="449"/>
-  <map modelId="74" generatedId="448"/>
-  <map modelId="73" generatedId="447"/>
-  <map modelId="72" generatedId="446"/>
-  <map modelId="71" generatedId="445"/>
-  <map modelId="70" generatedId="444"/>
-  <map modelId="69" generatedId="443"/>
-  <map modelId="68" generatedId="442"/>
-  <map modelId="56" generatedId="441"/>
-  <map modelId="57" generatedId="440"/>
-  <map modelId="58" generatedId="439"/>
-  <map modelId="59" generatedId="438"/>
-  <map modelId="60" generatedId="437"/>
-  <map modelId="48" generatedId="436"/>
-  <map modelId="49" generatedId="435"/>
-  <map modelId="50" generatedId="434"/>
-  <map modelId="51" generatedId="433"/>
-  <map modelId="52" generatedId="432"/>
-  <map modelId="53" generatedId="431"/>
-  <map modelId="54" generatedId="430"/>
-  <map modelId="55" generatedId="429"/>
-  <map modelId="39" generatedId="428"/>
-  <map modelId="40" generatedId="427"/>
-  <map modelId="41" generatedId="426"/>
-  <map modelId="42" generatedId="425"/>
-  <map modelId="43" generatedId="424"/>
-  <map modelId="44" generatedId="423"/>
-  <map modelId="45" generatedId="422"/>
-  <map modelId="32" generatedId="421"/>
-  <map modelId="33" generatedId="420"/>
-  <map modelId="34" generatedId="419"/>
-  <map modelId="35" generatedId="418"/>
-  <map modelId="36" generatedId="417"/>
-  <map modelId="37" generatedId="416"/>
-  <map modelId="38" generatedId="415"/>
-  <map modelId="46" generatedId="414"/>
-  <map modelId="20" generatedId="413" role="context-type"/>
-  <map modelId="20" generatedId="406" role="interface-file"/>
-  <map modelId="20" generatedId="411" role="cycle-method"/>
-  <map modelId="337" generatedId="831"/>
-  <map modelId="336" generatedId="830" role="cycle-method"/>
-  <map modelId="335" generatedId="829"/>
-  <map modelId="334" generatedId="828"/>
-  <map modelId="333" generatedId="827" role="cycle-method"/>
-  <map modelId="332" generatedId="826"/>
-  <map modelId="331" generatedId="825"/>
-  <map modelId="330" generatedId="824" role="cycle-method"/>
-  <map modelId="398" generatedId="823"/>
-  <map modelId="397" generatedId="822"/>
-  <map modelId="396" generatedId="821"/>
-  <map modelId="395" generatedId="820"/>
-  <map modelId="394" generatedId="819" role="cycle-method"/>
-  <map modelId="402" generatedId="818"/>
-  <map modelId="401" generatedId="817"/>
-  <map modelId="400" generatedId="816" role="cycle-method"/>
-  <map modelId="157" generatedId="536" role="context-parameter"/>
-  <map modelId="157" generatedId="535" role="init-method"/>
-  <map modelId="157" generatedId="538" role="context-parameter"/>
-  <map modelId="157" generatedId="537" role="reset-method"/>
-  <map modelId="159" generatedId="541"/>
-  <map modelId="158" generatedId="540"/>
-  <map modelId="157" generatedId="542" role="context-parameter"/>
-  <map modelId="165" generatedId="555" role="autom-weak-transition"/>
-  <map modelId="165" generatedId="554" role="autom-strong-transition"/>
-  <map modelId="165" generatedId="553" role="autom-active-state"/>
-  <map modelId="165" generatedId="552" role="autom-selected-state"/>
-  <map modelId="165" generatedId="551" role="autom-next-reset"/>
-  <map modelId="165" generatedId="550" role="autom-active-reset"/>
-  <map modelId="165" generatedId="549" role="autom-next-state"/>
-  <map modelId="164" generatedId="548"/>
-  <map modelId="163" generatedId="547"/>
-  <map modelId="162" generatedId="546"/>
-  <map modelId="161" generatedId="545"/>
-  <map modelId="160" generatedId="544"/>
-  <map modelId="157" generatedId="543" role="context-type"/>
-  <map modelId="157" generatedId="534" role="interface-file"/>
-  <map modelId="157" generatedId="539" role="cycle-method"/>
-  <map modelId="393" generatedId="813"/>
-  <map modelId="392" generatedId="812"/>
-  <map modelId="391" generatedId="811"/>
-  <map modelId="390" generatedId="810"/>
-  <map modelId="389" generatedId="809"/>
-  <map modelId="388" generatedId="808"/>
-  <map modelId="387" generatedId="807"/>
-  <map modelId="386" generatedId="806"/>
-  <map modelId="385" generatedId="805"/>
-  <map modelId="384" generatedId="804"/>
-  <map modelId="382" generatedId="803"/>
-  <map modelId="381" generatedId="802"/>
-  <map modelId="380" generatedId="801"/>
-  <map modelId="379" generatedId="800"/>
-  <map modelId="378" generatedId="799"/>
-  <map modelId="377" generatedId="798"/>
-  <map modelId="376" generatedId="797"/>
-  <map modelId="375" generatedId="796"/>
-  <map modelId="374" generatedId="795"/>
-  <map modelId="373" generatedId="794"/>
-  <map modelId="372" generatedId="793"/>
-  <map modelId="371" generatedId="792"/>
-  <map modelId="370" generatedId="791"/>
-  <map modelId="369" generatedId="790"/>
-  <map modelId="368" generatedId="789"/>
-  <map modelId="367" generatedId="788"/>
-  <map modelId="366" generatedId="787"/>
-  <map modelId="365" generatedId="786"/>
-  <map modelId="364" generatedId="785"/>
-  <map modelId="363" generatedId="784"/>
-  <map modelId="362" generatedId="783"/>
-  <map modelId="361" generatedId="782"/>
-  <map modelId="360" generatedId="781"/>
-  <map modelId="359" generatedId="780"/>
-  <map modelId="358" generatedId="779"/>
-  <map modelId="357" generatedId="778"/>
-  <map modelId="327" generatedId="777"/>
-  <map modelId="325" generatedId="776"/>
-  <map modelId="324" generatedId="775"/>
-  <map modelId="323" generatedId="774"/>
-  <map modelId="322" generatedId="773"/>
-  <map modelId="321" generatedId="772"/>
-  <map modelId="320" generatedId="771"/>
-  <map modelId="318" generatedId="770"/>
-  <map modelId="317" generatedId="769"/>
-  <map modelId="316" generatedId="768"/>
-  <map modelId="315" generatedId="767"/>
-  <map modelId="314" generatedId="766"/>
-  <map modelId="313" generatedId="765"/>
-  <map modelId="310" generatedId="764"/>
-  <map modelId="309" generatedId="763"/>
-  <map modelId="308" generatedId="762"/>
-  <map modelId="307" generatedId="761"/>
-  <map modelId="306" generatedId="760"/>
-  <map modelId="305" generatedId="759"/>
-  <map modelId="304" generatedId="758"/>
-  <map modelId="303" generatedId="757"/>
-  <map modelId="302" generatedId="756"/>
-  <map modelId="301" generatedId="755"/>
-  <map modelId="300" generatedId="754"/>
-  <map modelId="299" generatedId="753"/>
-  <map modelId="298" generatedId="752"/>
-  <map modelId="297" generatedId="751"/>
-  <map modelId="296" generatedId="750"/>
-  <map modelId="295" generatedId="749"/>
-  <map modelId="294" generatedId="748"/>
-  <map modelId="293" generatedId="747"/>
-  <map modelId="292" generatedId="746"/>
-  <map modelId="291" generatedId="745"/>
-  <map modelId="290" generatedId="744"/>
-  <map modelId="289" generatedId="743"/>
-  <map modelId="288" generatedId="742"/>
-  <map modelId="287" generatedId="741"/>
-  <map modelId="286" generatedId="740"/>
-  <map modelId="285" generatedId="739"/>
-  <map modelId="284" generatedId="738"/>
-  <map modelId="283" generatedId="737"/>
-  <map modelId="282" generatedId="736"/>
-  <map modelId="281" generatedId="735"/>
-  <map modelId="280" generatedId="734"/>
-  <map modelId="270" generatedId="733"/>
-  <map modelId="269" generatedId="732"/>
-  <map modelId="268" generatedId="731"/>
-  <map modelId="267" generatedId="730"/>
-  <map modelId="266" generatedId="729"/>
-  <map modelId="265" generatedId="728"/>
-  <map modelId="264" generatedId="727"/>
-  <map modelId="263" generatedId="726"/>
-  <map modelId="262" generatedId="725"/>
-  <map modelId="261" generatedId="724"/>
-  <map modelId="259" generatedId="723"/>
-  <map modelId="257" generatedId="722"/>
-  <map modelId="256" generatedId="721"/>
-  <map modelId="255" generatedId="720"/>
-  <map modelId="254" generatedId="719"/>
-  <map modelId="253" generatedId="718"/>
-  <map modelId="252" generatedId="717"/>
-  <map modelId="251" generatedId="716"/>
-  <map modelId="250" generatedId="715"/>
-  <map modelId="249" generatedId="714"/>
-  <map modelId="248" generatedId="713"/>
-  <map modelId="247" generatedId="712"/>
-  <map modelId="246" generatedId="711"/>
-  <map modelId="245" generatedId="710"/>
-  <map modelId="244" generatedId="709"/>
-  <map modelId="243" generatedId="708"/>
-  <map modelId="242" generatedId="707"/>
-  <map modelId="241" generatedId="706"/>
-  <map modelId="240" generatedId="705"/>
-  <map modelId="239" generatedId="704"/>
-  <map modelId="238" generatedId="703"/>
-  <map modelId="237" generatedId="702"/>
-  <map modelId="236" generatedId="701"/>
-  <map modelId="235" generatedId="700"/>
-  <map modelId="234" generatedId="699"/>
-  <map modelId="233" generatedId="698"/>
-  <map modelId="232" generatedId="697"/>
-  <map modelId="231" generatedId="696"/>
-  <map modelId="230" generatedId="695"/>
-  <map modelId="229" generatedId="694"/>
-  <map modelId="228" generatedId="693"/>
-  <map modelId="227" generatedId="692"/>
-  <map modelId="226" generatedId="691"/>
-  <map modelId="225" generatedId="690"/>
-  <map modelId="224" generatedId="689"/>
-  <map modelId="223" generatedId="688"/>
-  <map modelId="222" generatedId="687"/>
-  <map modelId="221" generatedId="686"/>
-  <map modelId="220" generatedId="685"/>
-  <map modelId="219" generatedId="684"/>
-  <map modelId="218" generatedId="683"/>
-  <map modelId="217" generatedId="682"/>
-  <map modelId="216" generatedId="681"/>
-  <map modelId="215" generatedId="680"/>
-  <map modelId="214" generatedId="679"/>
-  <map modelId="213" generatedId="678"/>
-  <map modelId="277" generatedId="677"/>
-  <map modelId="276" generatedId="676"/>
-  <map modelId="275" generatedId="675"/>
-  <map modelId="274" generatedId="674"/>
-  <map modelId="273" generatedId="673"/>
-  <map modelId="272" generatedId="672"/>
-  <map modelId="271" generatedId="671"/>
-  <map modelId="18" generatedId="670"/>
-  <map modelId="356" generatedId="669"/>
-  <map modelId="355" generatedId="668"/>
-  <map modelId="354" generatedId="667"/>
-  <map modelId="353" generatedId="666"/>
-  <map modelId="383" generatedId="665"/>
-  <map modelId="352" generatedId="664"/>
-  <map modelId="351" generatedId="663"/>
-  <map modelId="350" generatedId="662"/>
-  <map modelId="349" generatedId="661"/>
-  <map modelId="348" generatedId="660"/>
-  <map modelId="347" generatedId="659"/>
-  <map modelId="346" generatedId="658"/>
-  <map modelId="345" generatedId="657"/>
-  <map modelId="344" generatedId="656"/>
-  <map modelId="343" generatedId="655"/>
-  <map modelId="342" generatedId="654"/>
-  <map modelId="341" generatedId="653"/>
-  <map modelId="340" generatedId="652"/>
-  <map modelId="339" generatedId="651"/>
-  <map modelId="329" generatedId="650"/>
-  <map modelId="328" generatedId="649"/>
-  <map modelId="326" generatedId="648"/>
-  <map modelId="319" generatedId="647"/>
-  <map modelId="312" generatedId="646"/>
-  <map modelId="19" generatedId="645"/>
-  <map modelId="182" generatedId="599"/>
-  <map modelId="190" generatedId="583"/>
-  <map modelId="165" generatedId="575" role="autom-transitions-type"/>
-  <map modelId="165" generatedId="571" role="autom-states-type"/>
-  <map modelId="405" generatedId="570"/>
-  <map modelId="4" generatedId="570"/>
-  <map modelId="3" generatedId="569"/>
-  <map modelId="2" generatedId="568"/>
-  <map modelId="404" generatedId="567"/>
-  <map modelId="1" generatedId="567"/>
-  <map modelId="6" generatedId="642"/>
-  <map modelId="5" generatedId="641"/>
-  <map modelId="16" generatedId="639"/>
-  <map modelId="15" generatedId="640"/>
-  <map modelId="17" generatedId="638"/>
-  <map modelId="14" generatedId="637"/>
-  <map modelId="13" generatedId="636"/>
-  <map modelId="12" generatedId="635"/>
-  <map modelId="11" generatedId="634"/>
-  <map modelId="10" generatedId="633"/>
-  <map modelId="9" generatedId="632"/>
-  <map modelId="8" generatedId="631"/>
-  <map modelId="7" generatedId="630"/>
+  <map modelId="214" generatedId="670"/>
+  <map modelId="213" generatedId="669"/>
+  <map modelId="212" generatedId="668"/>
+  <map modelId="211" generatedId="667"/>
+  <map modelId="210" generatedId="666"/>
+  <map modelId="209" generatedId="665"/>
+  <map modelId="208" generatedId="664"/>
+  <map modelId="218" generatedId="650"/>
+  <map modelId="230" generatedId="662"/>
+  <map modelId="229" generatedId="661"/>
+  <map modelId="228" generatedId="660"/>
+  <map modelId="227" generatedId="659"/>
+  <map modelId="226" generatedId="658"/>
+  <map modelId="225" generatedId="657"/>
+  <map modelId="224" generatedId="656"/>
+  <map modelId="223" generatedId="655"/>
+  <map modelId="222" generatedId="654"/>
+  <map modelId="221" generatedId="653"/>
+  <map modelId="220" generatedId="652"/>
+  <map modelId="219" generatedId="651"/>
+  <map modelId="216" generatedId="648"/>
+  <map modelId="217" generatedId="649"/>
+  <map modelId="180" generatedId="624"/>
+  <map modelId="178" generatedId="623"/>
+  <map modelId="185" generatedId="626"/>
+  <map modelId="183" generatedId="625"/>
+  <map modelId="175" generatedId="622" role="autom-no-trans-enum"/>
+  <map modelId="190" generatedId="628"/>
+  <map modelId="188" generatedId="627"/>
+  <map modelId="186" generatedId="620"/>
+  <map modelId="181" generatedId="619"/>
+  <map modelId="176" generatedId="618"/>
+  <map modelId="173" generatedId="634"/>
+  <map modelId="170" generatedId="633" role="autom-no-trans-enum"/>
+  <map modelId="192" generatedId="635"/>
+  <map modelId="174" generatedId="631"/>
+  <map modelId="171" generatedId="630"/>
+  <map modelId="196" generatedId="643"/>
+  <map modelId="199" generatedId="644"/>
+  <map modelId="197" generatedId="638"/>
+  <map modelId="202" generatedId="645"/>
+  <map modelId="200" generatedId="639"/>
+  <map modelId="193" generatedId="642" role="autom-no-trans-enum"/>
+  <map modelId="205" generatedId="646"/>
+  <map modelId="203" generatedId="640"/>
+  <map modelId="194" generatedId="637"/>
+  <map modelId="21" generatedId="433" role="context-parameter"/>
+  <map modelId="21" generatedId="432" role="init-method"/>
+  <map modelId="21" generatedId="435" role="context-parameter"/>
+  <map modelId="21" generatedId="434" role="reset-method"/>
+  <map modelId="21" generatedId="437" role="context-parameter"/>
+  <map modelId="31" generatedId="560"/>
+  <map modelId="30" generatedId="559"/>
+  <map modelId="29" generatedId="558"/>
+  <map modelId="28" generatedId="557"/>
+  <map modelId="27" generatedId="556"/>
+  <map modelId="26" generatedId="555"/>
+  <map modelId="25" generatedId="554"/>
+  <map modelId="24" generatedId="553"/>
+  <map modelId="23" generatedId="552"/>
+  <map modelId="22" generatedId="551"/>
+  <map modelId="153" generatedId="550"/>
+  <map modelId="154" generatedId="549"/>
+  <map modelId="155" generatedId="548"/>
+  <map modelId="156" generatedId="547"/>
+  <map modelId="151" generatedId="546"/>
+  <map modelId="152" generatedId="545"/>
+  <map modelId="130" generatedId="544"/>
+  <map modelId="129" generatedId="543"/>
+  <map modelId="147" generatedId="542"/>
+  <map modelId="146" generatedId="541"/>
+  <map modelId="145" generatedId="540"/>
+  <map modelId="144" generatedId="539"/>
+  <map modelId="143" generatedId="538"/>
+  <map modelId="142" generatedId="537"/>
+  <map modelId="141" generatedId="536"/>
+  <map modelId="140" generatedId="535"/>
+  <map modelId="139" generatedId="534"/>
+  <map modelId="138" generatedId="533"/>
+  <map modelId="137" generatedId="532"/>
+  <map modelId="136" generatedId="531"/>
+  <map modelId="135" generatedId="530"/>
+  <map modelId="134" generatedId="529"/>
+  <map modelId="133" generatedId="528"/>
+  <map modelId="132" generatedId="527"/>
+  <map modelId="131" generatedId="526"/>
+  <map modelId="110" generatedId="525"/>
+  <map modelId="109" generatedId="524"/>
+  <map modelId="127" generatedId="523"/>
+  <map modelId="126" generatedId="522"/>
+  <map modelId="125" generatedId="521"/>
+  <map modelId="124" generatedId="520"/>
+  <map modelId="123" generatedId="519"/>
+  <map modelId="122" generatedId="518"/>
+  <map modelId="121" generatedId="517"/>
+  <map modelId="120" generatedId="516"/>
+  <map modelId="119" generatedId="515"/>
+  <map modelId="118" generatedId="514"/>
+  <map modelId="117" generatedId="513"/>
+  <map modelId="116" generatedId="512"/>
+  <map modelId="115" generatedId="511"/>
+  <map modelId="114" generatedId="510"/>
+  <map modelId="113" generatedId="509"/>
+  <map modelId="112" generatedId="508"/>
+  <map modelId="111" generatedId="507"/>
+  <map modelId="90" generatedId="506"/>
+  <map modelId="89" generatedId="505"/>
+  <map modelId="107" generatedId="504"/>
+  <map modelId="106" generatedId="503"/>
+  <map modelId="105" generatedId="502"/>
+  <map modelId="104" generatedId="501"/>
+  <map modelId="103" generatedId="500"/>
+  <map modelId="102" generatedId="499"/>
+  <map modelId="101" generatedId="498"/>
+  <map modelId="100" generatedId="497"/>
+  <map modelId="99" generatedId="496"/>
+  <map modelId="98" generatedId="495"/>
+  <map modelId="97" generatedId="494"/>
+  <map modelId="96" generatedId="493"/>
+  <map modelId="95" generatedId="492"/>
+  <map modelId="94" generatedId="491"/>
+  <map modelId="93" generatedId="490"/>
+  <map modelId="92" generatedId="489"/>
+  <map modelId="91" generatedId="488"/>
+  <map modelId="70" generatedId="487"/>
+  <map modelId="69" generatedId="486"/>
+  <map modelId="87" generatedId="485"/>
+  <map modelId="86" generatedId="484"/>
+  <map modelId="85" generatedId="483"/>
+  <map modelId="84" generatedId="482"/>
+  <map modelId="83" generatedId="481"/>
+  <map modelId="82" generatedId="480"/>
+  <map modelId="81" generatedId="479"/>
+  <map modelId="80" generatedId="478"/>
+  <map modelId="79" generatedId="477"/>
+  <map modelId="78" generatedId="476"/>
+  <map modelId="77" generatedId="475"/>
+  <map modelId="76" generatedId="474"/>
+  <map modelId="75" generatedId="473"/>
+  <map modelId="74" generatedId="472"/>
+  <map modelId="73" generatedId="471"/>
+  <map modelId="72" generatedId="470"/>
+  <map modelId="71" generatedId="469"/>
+  <map modelId="59" generatedId="468"/>
+  <map modelId="60" generatedId="467"/>
+  <map modelId="61" generatedId="466"/>
+  <map modelId="62" generatedId="465"/>
+  <map modelId="63" generatedId="464"/>
+  <map modelId="51" generatedId="463"/>
+  <map modelId="52" generatedId="462"/>
+  <map modelId="53" generatedId="461"/>
+  <map modelId="54" generatedId="460"/>
+  <map modelId="55" generatedId="459"/>
+  <map modelId="56" generatedId="458"/>
+  <map modelId="57" generatedId="457"/>
+  <map modelId="58" generatedId="456"/>
+  <map modelId="41" generatedId="455"/>
+  <map modelId="42" generatedId="454"/>
+  <map modelId="43" generatedId="453"/>
+  <map modelId="44" generatedId="452"/>
+  <map modelId="45" generatedId="451"/>
+  <map modelId="46" generatedId="450"/>
+  <map modelId="47" generatedId="449"/>
+  <map modelId="48" generatedId="448"/>
+  <map modelId="33" generatedId="447"/>
+  <map modelId="34" generatedId="446"/>
+  <map modelId="35" generatedId="445"/>
+  <map modelId="36" generatedId="444"/>
+  <map modelId="37" generatedId="443"/>
+  <map modelId="38" generatedId="442"/>
+  <map modelId="39" generatedId="441"/>
+  <map modelId="40" generatedId="440"/>
+  <map modelId="49" generatedId="439"/>
+  <map modelId="21" generatedId="438" role="context-type"/>
+  <map modelId="21" generatedId="431" role="interface-file"/>
+  <map modelId="21" generatedId="436" role="cycle-method"/>
+  <map modelId="362" generatedId="896"/>
+  <map modelId="361" generatedId="895" role="cycle-method"/>
+  <map modelId="360" generatedId="894"/>
+  <map modelId="359" generatedId="893"/>
+  <map modelId="358" generatedId="892" role="cycle-method"/>
+  <map modelId="357" generatedId="891"/>
+  <map modelId="356" generatedId="890"/>
+  <map modelId="355" generatedId="889" role="cycle-method"/>
+  <map modelId="423" generatedId="888"/>
+  <map modelId="422" generatedId="887"/>
+  <map modelId="421" generatedId="886"/>
+  <map modelId="420" generatedId="885"/>
+  <map modelId="419" generatedId="884" role="cycle-method"/>
+  <map modelId="427" generatedId="883"/>
+  <map modelId="426" generatedId="882"/>
+  <map modelId="425" generatedId="881" role="cycle-method"/>
+  <map modelId="160" generatedId="563" role="context-parameter"/>
+  <map modelId="160" generatedId="562" role="init-method"/>
+  <map modelId="160" generatedId="565" role="context-parameter"/>
+  <map modelId="160" generatedId="564" role="reset-method"/>
+  <map modelId="163" generatedId="569"/>
+  <map modelId="162" generatedId="568"/>
+  <map modelId="161" generatedId="567"/>
+  <map modelId="160" generatedId="570" role="context-parameter"/>
+  <map modelId="169" generatedId="601"/>
+  <map modelId="193" generatedId="600" role="autom-weak-transition"/>
+  <map modelId="193" generatedId="599" role="autom-strong-transition"/>
+  <map modelId="193" generatedId="598" role="autom-active-state"/>
+  <map modelId="193" generatedId="597" role="autom-selected-state"/>
+  <map modelId="170" generatedId="596" role="autom-weak-transition"/>
+  <map modelId="170" generatedId="595" role="autom-strong-transition"/>
+  <map modelId="170" generatedId="594" role="autom-selected-state"/>
+  <map modelId="175" generatedId="593" role="autom-selected-state"/>
+  <map modelId="175" generatedId="592" role="autom-active-state"/>
+  <map modelId="175" generatedId="591" role="autom-strong-transition"/>
+  <map modelId="175" generatedId="590" role="autom-weak-transition"/>
+  <map modelId="170" generatedId="589" role="autom-active-state"/>
+  <map modelId="193" generatedId="586" role="autom-next-reset"/>
+  <map modelId="193" generatedId="585" role="autom-active-reset"/>
+  <map modelId="193" generatedId="584" role="autom-next-state"/>
+  <map modelId="170" generatedId="583" role="autom-next-reset"/>
+  <map modelId="170" generatedId="582" role="autom-active-reset"/>
+  <map modelId="170" generatedId="581" role="autom-next-state"/>
+  <map modelId="175" generatedId="580" role="autom-next-state"/>
+  <map modelId="175" generatedId="579" role="autom-active-reset"/>
+  <map modelId="175" generatedId="578" role="autom-next-reset"/>
+  <map modelId="175" generatedId="577" role="init"/>
+  <map modelId="168" generatedId="576"/>
+  <map modelId="167" generatedId="575"/>
+  <map modelId="166" generatedId="574"/>
+  <map modelId="165" generatedId="573"/>
+  <map modelId="164" generatedId="572"/>
+  <map modelId="160" generatedId="571" role="context-type"/>
+  <map modelId="160" generatedId="561" role="interface-file"/>
+  <map modelId="160" generatedId="566" role="cycle-method"/>
+  <map modelId="418" generatedId="878"/>
+  <map modelId="417" generatedId="877"/>
+  <map modelId="416" generatedId="876"/>
+  <map modelId="415" generatedId="875"/>
+  <map modelId="414" generatedId="874"/>
+  <map modelId="413" generatedId="873"/>
+  <map modelId="412" generatedId="872"/>
+  <map modelId="411" generatedId="871"/>
+  <map modelId="410" generatedId="870"/>
+  <map modelId="409" generatedId="869"/>
+  <map modelId="407" generatedId="868"/>
+  <map modelId="406" generatedId="867"/>
+  <map modelId="405" generatedId="866"/>
+  <map modelId="404" generatedId="865"/>
+  <map modelId="403" generatedId="864"/>
+  <map modelId="402" generatedId="863"/>
+  <map modelId="401" generatedId="862"/>
+  <map modelId="400" generatedId="861"/>
+  <map modelId="399" generatedId="860"/>
+  <map modelId="398" generatedId="859"/>
+  <map modelId="397" generatedId="858"/>
+  <map modelId="396" generatedId="857"/>
+  <map modelId="395" generatedId="856"/>
+  <map modelId="394" generatedId="855"/>
+  <map modelId="393" generatedId="854"/>
+  <map modelId="392" generatedId="853"/>
+  <map modelId="391" generatedId="852"/>
+  <map modelId="390" generatedId="851"/>
+  <map modelId="389" generatedId="850"/>
+  <map modelId="388" generatedId="849"/>
+  <map modelId="387" generatedId="848"/>
+  <map modelId="386" generatedId="847"/>
+  <map modelId="385" generatedId="846"/>
+  <map modelId="384" generatedId="845"/>
+  <map modelId="383" generatedId="844"/>
+  <map modelId="382" generatedId="843"/>
+  <map modelId="353" generatedId="842"/>
+  <map modelId="352" generatedId="841"/>
+  <map modelId="350" generatedId="840"/>
+  <map modelId="349" generatedId="839"/>
+  <map modelId="348" generatedId="838"/>
+  <map modelId="347" generatedId="837"/>
+  <map modelId="346" generatedId="836"/>
+  <map modelId="345" generatedId="835"/>
+  <map modelId="343" generatedId="834"/>
+  <map modelId="342" generatedId="833"/>
+  <map modelId="341" generatedId="832"/>
+  <map modelId="340" generatedId="831"/>
+  <map modelId="335" generatedId="830"/>
+  <map modelId="334" generatedId="829"/>
+  <map modelId="333" generatedId="828"/>
+  <map modelId="332" generatedId="827"/>
+  <map modelId="331" generatedId="826"/>
+  <map modelId="330" generatedId="825"/>
+  <map modelId="329" generatedId="824"/>
+  <map modelId="328" generatedId="823"/>
+  <map modelId="327" generatedId="822"/>
+  <map modelId="326" generatedId="821"/>
+  <map modelId="325" generatedId="820"/>
+  <map modelId="324" generatedId="819"/>
+  <map modelId="323" generatedId="818"/>
+  <map modelId="322" generatedId="817"/>
+  <map modelId="321" generatedId="816"/>
+  <map modelId="320" generatedId="815"/>
+  <map modelId="319" generatedId="814"/>
+  <map modelId="318" generatedId="813"/>
+  <map modelId="317" generatedId="812"/>
+  <map modelId="316" generatedId="811"/>
+  <map modelId="315" generatedId="810"/>
+  <map modelId="314" generatedId="809"/>
+  <map modelId="313" generatedId="808"/>
+  <map modelId="312" generatedId="807"/>
+  <map modelId="311" generatedId="806"/>
+  <map modelId="310" generatedId="805"/>
+  <map modelId="309" generatedId="804"/>
+  <map modelId="308" generatedId="803"/>
+  <map modelId="307" generatedId="802"/>
+  <map modelId="306" generatedId="801"/>
+  <map modelId="305" generatedId="800"/>
+  <map modelId="295" generatedId="799"/>
+  <map modelId="294" generatedId="798"/>
+  <map modelId="293" generatedId="797"/>
+  <map modelId="292" generatedId="796"/>
+  <map modelId="291" generatedId="795"/>
+  <map modelId="290" generatedId="794"/>
+  <map modelId="289" generatedId="793"/>
+  <map modelId="288" generatedId="792"/>
+  <map modelId="287" generatedId="791"/>
+  <map modelId="286" generatedId="790"/>
+  <map modelId="284" generatedId="789"/>
+  <map modelId="282" generatedId="788"/>
+  <map modelId="281" generatedId="787"/>
+  <map modelId="280" generatedId="786"/>
+  <map modelId="279" generatedId="785"/>
+  <map modelId="278" generatedId="784"/>
+  <map modelId="277" generatedId="783"/>
+  <map modelId="276" generatedId="782"/>
+  <map modelId="275" generatedId="781"/>
+  <map modelId="274" generatedId="780"/>
+  <map modelId="273" generatedId="779"/>
+  <map modelId="272" generatedId="778"/>
+  <map modelId="271" generatedId="777"/>
+  <map modelId="270" generatedId="776"/>
+  <map modelId="269" generatedId="775"/>
+  <map modelId="268" generatedId="774"/>
+  <map modelId="267" generatedId="773"/>
+  <map modelId="266" generatedId="772"/>
+  <map modelId="265" generatedId="771"/>
+  <map modelId="264" generatedId="770"/>
+  <map modelId="263" generatedId="769"/>
+  <map modelId="262" generatedId="768"/>
+  <map modelId="261" generatedId="767"/>
+  <map modelId="260" generatedId="766"/>
+  <map modelId="259" generatedId="765"/>
+  <map modelId="258" generatedId="764"/>
+  <map modelId="257" generatedId="763"/>
+  <map modelId="256" generatedId="762"/>
+  <map modelId="255" generatedId="761"/>
+  <map modelId="254" generatedId="760"/>
+  <map modelId="253" generatedId="759"/>
+  <map modelId="252" generatedId="758"/>
+  <map modelId="251" generatedId="757"/>
+  <map modelId="250" generatedId="756"/>
+  <map modelId="249" generatedId="755"/>
+  <map modelId="248" generatedId="754"/>
+  <map modelId="247" generatedId="753"/>
+  <map modelId="246" generatedId="752"/>
+  <map modelId="245" generatedId="751"/>
+  <map modelId="244" generatedId="750"/>
+  <map modelId="243" generatedId="749"/>
+  <map modelId="242" generatedId="748"/>
+  <map modelId="241" generatedId="747"/>
+  <map modelId="240" generatedId="746"/>
+  <map modelId="239" generatedId="745"/>
+  <map modelId="238" generatedId="744"/>
+  <map modelId="302" generatedId="743"/>
+  <map modelId="301" generatedId="742"/>
+  <map modelId="300" generatedId="741"/>
+  <map modelId="299" generatedId="740"/>
+  <map modelId="298" generatedId="739"/>
+  <map modelId="297" generatedId="738"/>
+  <map modelId="296" generatedId="737"/>
+  <map modelId="19" generatedId="736"/>
+  <map modelId="18" generatedId="735"/>
+  <map modelId="381" generatedId="734"/>
+  <map modelId="380" generatedId="733"/>
+  <map modelId="379" generatedId="732"/>
+  <map modelId="378" generatedId="731"/>
+  <map modelId="408" generatedId="730"/>
+  <map modelId="377" generatedId="729"/>
+  <map modelId="376" generatedId="728"/>
+  <map modelId="375" generatedId="727"/>
+  <map modelId="374" generatedId="726"/>
+  <map modelId="373" generatedId="725"/>
+  <map modelId="372" generatedId="724"/>
+  <map modelId="371" generatedId="723"/>
+  <map modelId="370" generatedId="722"/>
+  <map modelId="369" generatedId="721"/>
+  <map modelId="368" generatedId="720"/>
+  <map modelId="367" generatedId="719"/>
+  <map modelId="366" generatedId="718"/>
+  <map modelId="365" generatedId="717"/>
+  <map modelId="364" generatedId="716"/>
+  <map modelId="354" generatedId="715"/>
+  <map modelId="351" generatedId="714"/>
+  <map modelId="344" generatedId="713"/>
+  <map modelId="339" generatedId="712"/>
+  <map modelId="338" generatedId="711"/>
+  <map modelId="337" generatedId="710"/>
+  <map modelId="20" generatedId="709"/>
+  <map modelId="207" generatedId="663"/>
+  <map modelId="215" generatedId="647"/>
+  <map modelId="193" generatedId="641" role="autom-transitions-type"/>
+  <map modelId="193" generatedId="636" role="autom-states-type"/>
+  <map modelId="170" generatedId="632" role="autom-transitions-type"/>
+  <map modelId="170" generatedId="629" role="autom-states-type"/>
+  <map modelId="175" generatedId="621" role="autom-transitions-type"/>
+  <map modelId="175" generatedId="617" role="autom-states-type"/>
+  <map modelId="430" generatedId="616"/>
+  <map modelId="4" generatedId="616"/>
+  <map modelId="3" generatedId="615"/>
+  <map modelId="2" generatedId="614"/>
+  <map modelId="429" generatedId="613"/>
+  <map modelId="1" generatedId="613"/>
+  <map modelId="6" generatedId="706"/>
+  <map modelId="5" generatedId="705"/>
+  <map modelId="16" generatedId="703"/>
+  <map modelId="15" generatedId="704"/>
+  <map modelId="17" generatedId="702"/>
+  <map modelId="14" generatedId="701"/>
+  <map modelId="13" generatedId="700"/>
+  <map modelId="12" generatedId="699"/>
+  <map modelId="11" generatedId="698"/>
+  <map modelId="10" generatedId="697"/>
+  <map modelId="9" generatedId="696"/>
+  <map modelId="8" generatedId="695"/>
+  <map modelId="7" generatedId="694"/>
 </mapping>
 <!--$********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** mapping.xml
-** Generation date: 2026-12-14T15:47:12
+** Generation date: 2026-12-15T15:07:42
 *************************************************************$-->

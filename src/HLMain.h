@@ -1,6 +1,6 @@
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-14T15:47:12
+** Generation date: 2026-12-15T15:07:42
 *************************************************************$ */
 #ifndef _HLMain_H_
 #define _HLMain_H_
@@ -28,14 +28,16 @@ typedef struct {
   kcg_int32 /* @1/o_ports_rev/ */ o_ports_rev_Controller_1;
   kcg_uint8 /* @1/o_speed_fw/ */ o_speed_fw_Controller_1;
   kcg_int32 /* @1/o_ports_fw/ */ o_ports_fw_Controller_1;
-  kcg_int32 /* @1/i_ss/ */ i_ss_Controller_1;
+  kcg_int32 /* @1/i_cd/ */ i_cd_Controller_1;
+  kcg_int32 /* @1/i_cg/ */ i_cg_Controller_1;
   kcg_bool /* @1/i_ts/ */ i_ts_Controller_1;
+  kcg_int32 /* @1/_L11/ */ _L11_Controller_1;
+  kcg_int32 /* @1/_L10/ */ _L10_Controller_1;
   kcg_int32 /* @1/_L1/ */ _L1_Controller_1;
   kcg_uint8 /* @1/_L2/ */ _L2_Controller_1;
   kcg_int32 /* @1/_L8/ */ _L8_Controller_1;
   kcg_uint8 /* @1/_L7/ */ _L7_Controller_1;
   kcg_int32 /* @1/_L9/ */ _L9_Controller_1;
-  kcg_int32 /* @1/_L4/ */ _L4_Controller_1;
   kcg_bool /* @1/_L3/ */ _L3_Controller_1;
   kcg_int32 /* @2/S4/ */ S4_ReadSensors_1;
   kcg_int32 /* @2/S3/ */ S3_ReadSensors_1;
@@ -170,6 +172,6 @@ extern void HLMain_init(outC_HLMain *outC);
 #endif /* _HLMain_H_ */
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** HLMain.h
-** Generation date: 2026-12-14T15:47:12
+** Generation date: 2026-12-15T15:07:42
 *************************************************************$ */
 

@@ -1,6 +1,6 @@
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-14T15:47:12
+** Generation date: 2026-12-15T15:07:42
 *************************************************************$ */
 #ifndef _KCG_CONSTS_H_
 #define _KCG_CONSTS_H_
@@ -115,6 +115,9 @@
 /* ev3::Inputs::BEACON_CH_1/ */
 #define BEACON_CH_1_ev3_Inputs (kcg_lit_int32(0))
 
+/* ev3::Outputs::MAX_SPEED/ */
+#define MAX_SPEED_ev3_Outputs (kcg_lit_uint8(95))
+
 /* ev3::Outputs::MIN_SPEED/ */
 #define MIN_SPEED_ev3_Outputs (kcg_lit_uint8(10))
 
@@ -147,12 +150,6 @@
 
 /* ev3::Outputs::OUT_D/ */
 #define OUT_D_ev3_Outputs (kcg_lit_int32(8))
-
-/* ev3::Outputs::OUT_C/ */
-#define OUT_C_ev3_Outputs (kcg_lit_int32(4))
-
-/* ev3::Outputs::OUT_B/ */
-#define OUT_B_ev3_Outputs (kcg_lit_int32(2))
 
 /* ev3::Sounds::M1/ */
 #define M1_ev3_Sounds (kcg_lit_uint8(2))
@@ -436,6 +433,9 @@
 /* ev3::ButtonLED::BTN_EXIT/ */
 #define BTN_EXIT_ev3_ButtonLED (kcg_lit_uint8(0x20))
 
+/* SONAR_DISTANCE_MED/ */
+#define SONAR_DISTANCE_MED (kcg_lit_int32(100))
+
 /* SONAR_DISTANCE_MED_NXT/ */
 #define SONAR_DISTANCE_MED_NXT (kcg_lit_int32(1275))
 
@@ -499,24 +499,27 @@
 /* ev3::Outputs::AVG_SPEED/ */
 #define AVG_SPEED_ev3_Outputs (kcg_lit_uint8(50))
 
-/* ev3::Outputs::MAX_SPEED/ */
-#define MAX_SPEED_ev3_Outputs (kcg_lit_uint8(95))
-
 /* ev3::Outputs::NO_SPEED/ */
 #define NO_SPEED_ev3_Outputs (kcg_lit_uint8(0))
 
 /* ev3::Outputs::OUT_BC/ */
 #define OUT_BC_ev3_Outputs (kcg_lit_int32(6))
 
+/* ev3::Outputs::OUT_C/ */
+#define OUT_C_ev3_Outputs (kcg_lit_int32(4))
+
+/* ev3::Outputs::OUT_B/ */
+#define OUT_B_ev3_Outputs (kcg_lit_int32(2))
+
 /* ev3::Outputs::OUT_A/ */
 #define OUT_A_ev3_Outputs (kcg_lit_int32(1))
 
-/* SONAR_DISTANCE_MED/ */
-#define SONAR_DISTANCE_MED (kcg_lit_int32(100))
+/* SEUIL_NOIR/ */
+#define SEUIL_NOIR (kcg_lit_int32(30))
 
 #endif /* _KCG_CONSTS_H_ */
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** kcg_consts.h
-** Generation date: 2026-12-14T15:47:12
+** Generation date: 2026-12-15T15:07:42
 *************************************************************$ */
 

@@ -1,6 +1,6 @@
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** Command: kcg662.exe -config C:/Users/tsafa/eclipse-workspace/GOR/src/config.txt
-** Generation date: 2026-12-14T15:47:12
+** Generation date: 2026-12-15T15:07:42
 *************************************************************$ */
 #ifndef _KCG_TYPES_H_
 #define _KCG_TYPES_H_
@@ -204,22 +204,48 @@ typedef enum kcg_tag_SensorMode_HL {
   NXT_TEMP_C_HL,
   NXT_TEMP_F_HL
 } SensorMode_HL;
+/* Drive/SM3: */
+typedef enum kcg_tag_SSM_TR_SM3 {
+  SSM_TR_no_trans_SM3,
+  SSM_TR_ARRET_R_MARCHE_P_1_ARRET_R_SM3,
+  SSM_TR_MARCHE_P_MARCHE_R_1_MARCHE_P_SM3,
+  SSM_TR_MARCHE_R_ARRET_P_1_MARCHE_R_SM3,
+  SSM_TR_ARRET_P_ARRET_R_1_ARRET_P_SM3
+} SSM_TR_SM3;
+/* Drive/SM3: */
+typedef enum kcg_tag_SSM_ST_SM3 {
+  SSM_st_ARRET_R_SM3,
+  SSM_st_MARCHE_P_SM3,
+  SSM_st_MARCHE_R_SM3,
+  SSM_st_ARRET_P_SM3
+} SSM_ST_SM3;
 /* Drive/State_Machine: */
 typedef enum kcg_tag_SSM_TR_State_Machine {
   SSM_TR_no_trans_State_Machine,
   SSM_TR_ARRET_FORWARD_1_ARRET_State_Machine,
-  SSM_TR_ARRET_REVERSE_2_ARRET_State_Machine,
-  SSM_TR_REVERSE_FORWARD_1_REVERSE_State_Machine,
-  SSM_TR_REVERSE_ARRET_2_REVERSE_State_Machine,
-  SSM_TR_FORWARD_REVERSE_1_FORWARD_State_Machine,
-  SSM_TR_FORWARD_ARRET_2_FORWARD_State_Machine
+  SSM_TR_FORWARD_ARRET_1_FORWARD_State_Machine
 } SSM_TR_State_Machine;
 /* Drive/State_Machine: */
 typedef enum kcg_tag_SSM_ST_State_Machine {
   SSM_st_ARRET_State_Machine,
-  SSM_st_REVERSE_State_Machine,
   SSM_st_FORWARD_State_Machine
 } SSM_ST_State_Machine;
+/* Drive/State_Machine:FORWARD:SM2: */
+typedef enum kcg_tag_SSM_TR_SM2_FORWARD_State_Machine {
+  SSM_TR_no_trans_SM2_FORWARD_State_Machine,
+  SSM_TR_RIGHT_LEFT_1_RIGHT_SM2_FORWARD_State_Machine,
+  SSM_TR_RIGHT_RIGHT_BLACK_2_RIGHT_SM2_FORWARD_State_Machine,
+  SSM_TR_LEFT_RIGHT_BLACK_1_LEFT_SM2_FORWARD_State_Machine,
+  SSM_TR_LEFT_RIGHT_2_LEFT_SM2_FORWARD_State_Machine,
+  SSM_TR_RIGHT_BLACK_LEFT_1_RIGHT_BLACK_SM2_FORWARD_State_Machine,
+  SSM_TR_RIGHT_BLACK_RIGHT_2_RIGHT_BLACK_SM2_FORWARD_State_Machine
+} SSM_TR_SM2_FORWARD_State_Machine;
+/* Drive/State_Machine:FORWARD:SM2: */
+typedef enum kcg_tag_SSM_ST_SM2_FORWARD_State_Machine {
+  SSM_st_RIGHT_SM2_FORWARD_State_Machine,
+  SSM_st_LEFT_SM2_FORWARD_State_Machine,
+  SSM_st_RIGHT_BLACK_SM2_FORWARD_State_Machine
+} SSM_ST_SM2_FORWARD_State_Machine;
 /* ev3::te_char8/ */
 typedef kcg_char te_char8_ev3[8];
 
@@ -256,6 +282,6 @@ extern kcg_bool kcg_comp_te_char8_ev3(
 #endif /* _KCG_TYPES_H_ */
 /* $********** SCADE Suite KCG 32-bit 6.6.2 (build i4) **********
 ** kcg_types.h
-** Generation date: 2026-12-14T15:47:12
+** Generation date: 2026-12-15T15:07:42
 *************************************************************$ */
 
